@@ -5,7 +5,7 @@ local SOUNDS_BASE_PATH  = "Interface\\AddOns\\Beamladen_SharedMedia\\sounds\\"
 local FONTS_BASE_PATH  = "Interface\\AddOns\\Beamladen_SharedMedia\\fonts\\"
 local TEXTURES_BASE_PATH = "Interface\\AddOns\\Beamladen_SharedMedia\\textures\\"
 
-function BuildLabel(label)
+function AddPrefixBeamladen(label)
     return "|cFFFF7C0ABeamladen - " .. label .. "|r"
 end
 
@@ -25,53 +25,53 @@ local FONTS = {
 }
 for _, entry in ipairs(FONTS) do
     local label, file, locale_bit = entry[1], entry[2], entry[3]
-    LSM:Register("font", BuildLabel(label), FONTS_BASE_PATH .. file, locale_bit)
+    LSM:Register("font", AddPrefixBeamladen(label), FONTS_BASE_PATH .. file, locale_bit)
 end
 
 -- -----
 --   SOUND
 -- -----
 local SOUNDS = {
+    { "Add", "add.ogg" },
     { "Adds", "adds.ogg" },
     { "AOE", "aoe.ogg" },
+    { "Bait", "bait.ogg" },
     { "Beam", "beam.ogg" },
+    { "Bloodlust", "bloodlust.ogg" },
+    { "Bomb", "bomb.ogg" },
     { "Bombs", "bombs.ogg" },
+    { "Clear", "clear.ogg" },
     { "Collect", "collect.ogg" },
-    { "Deffensive", "deffensive.ogg" },
+    { "Dance", "dance.ogg" },
     { "Debuff", "debuff.ogg" },
+    { "Deffensive", "deffensive.ogg" },
     { "Dispell", "dispell.ogg" },
+    { "Damage Phase", "dmg.ogg" },
     { "Dodge", "dodge.ogg" },
     { "Don't Move", "dontmove.ogg" },
     { "Feet", "feet.ogg" },
-    { "Dance", "dance.ogg" },
+    { "Fixate", "fixate.ogg" },
     { "Frontal", "frontal.ogg" },
     { "Gate", "gate.ogg" },
+    { "Hide", "hide.ogg" },
     { "Intermission", "intermission.ogg" },
     { "Interrupt", "interrupt.ogg" },
+    { "Jump", "jump.ogg" },
+    { "Knockback", "knockback.ogg" },
+    { "Move", "move.ogg" },
     { "Run", "run.ogg" },
     { "Soak", "soak.ogg" },
     { "Spread", "spread.ogg" },
-    { "Switch", "switch.ogg" },
-    { "Wave", "wave.ogg" },
-    { "Knockback", "knockback.ogg" },
-    { "Fixate", "fixate.ogg" },
-    { "Stopcast", "stopcast.ogg" },
-    { "Move", "move.ogg" },
-    { "Time Spiral", "timespiral.ogg" },
-    { "Bait", "bait.ogg" },
-    { "Hide", "hide.ogg" },
-    { "Add", "add.ogg" },
-    { "Clear", "clear.ogg" },
-    { "Bloodlust", "bloodlust.ogg" },
-    { "Damage Phase", "dmg.ogg" },
-    { "Targeted", "targeted.ogg" },
-    { "Bomb", "bomb.ogg" },
-    { "Jump", "jump.ogg" },
     { "Stack", "stack.ogg" },
+    { "Stopcast", "stopcast.ogg" },
+    { "Switch", "switch.ogg" },
+    { "Targeted", "targeted.ogg" },
+    { "Time Spiral", "timespiral.ogg" },
+    { "Wave", "wave.ogg" },
 }
 for _, entry in ipairs(SOUNDS) do
     local label, file = entry[1], entry[2]
-    LSM:Register("sound", BuildLabel(label), SOUNDS_BASE_PATH .. file)
+    LSM:Register("sound", AddPrefixBeamladen(label), SOUNDS_BASE_PATH .. file)
 end
 
 -- -----
@@ -83,5 +83,5 @@ local STATUS_BARS = {
 }
 for _, entry in ipairs(STATUS_BARS) do
     local label, file = entry[1], entry[2]
-    LSM:Register("statusbar", BuildLabel(label), TEXTURES_BASE_PATH .. file)
+    LSM:Register("statusbar", AddPrefixBeamladen(label), TEXTURES_BASE_PATH .. file)
 end

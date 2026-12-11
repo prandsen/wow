@@ -1,4 +1,4 @@
-## Interface: 120000
+## Interface: 120107
 ## Title: |cFFFF7C0BBeamladen SharedMedia|r
 ## Category: BeamladenUI
 ## IconTexture: Interface\AddOns\Beamladen_SharedMedia\logo
