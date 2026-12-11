@@ -1,5 +1,12 @@
 {
+    ["datatexts"] = {
+        ["settings"] = {
+            ["Talent/Loot Specialization"] = {
+                ["displayStyle"] = "SPEC",
+            },
+        },
+    },
     ["general"] = {
-        ["mapAlphaWhenMoving"] = 0.7,
+        ["mapAlphaWhenMoving"] = 0.5,
     },
 }::global
