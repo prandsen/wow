@@ -55,9 +55,10 @@ RaiderIO_Config = {
 ["enableCombatLogTracking"] = false,
 ["showClientGuildBest"] = true,
 }
-RaiderIO_LastCharacter = "eu-Вантачмэн-howling-fjord"
+RaiderIO_LastCharacter = "eu-Бимладен-howling-fjord"
 RaiderIO_MissingCharacters = {
-["eu-Парящийносок-howling-fjord"] = true,
+["eu-Химэй-howling-fjord"] = true,
+["eu-Бупубупу-howling-fjord"] = true,
 }
 RaiderIO_MissingServers = {
 }

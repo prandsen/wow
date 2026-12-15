@@ -1,2 +1,0 @@
-
-RaslUIDB = nil

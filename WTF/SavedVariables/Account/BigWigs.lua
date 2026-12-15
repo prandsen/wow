@@ -1,12 +1,13 @@
 
 BigWigs3DB = {
 ["profileKeys"] = {
+["Прециза - Свежеватель Душ"] = "Default",
 ["Мальдика - Свежеватель Душ"] = "All classes",
 ["Вантачмэн - Ревущий фьорд"] = "All classes",
 ["Дракобес - Свежеватель Душ"] = "Default",
 ["Сэйвмэн - Свежеватель Душ"] = "All classes",
 ["Вольтчара - Свежеватель Душ"] = "Default",
-["Прециза - Свежеватель Душ"] = "Default",
+["Крафтерорды - Ревущий фьорд"] = "Default",
 ["Топмэн - Свежеватель Душ"] = "Default",
 ["Алианкано - Свежеватель Душ"] = "Default",
 ["Джуставар - Свежеватель Душ"] = "Default",
@@ -69,8 +70,8 @@ true,
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[1253510] = 3129573,
 [159382] = 3129589,
+[1253510] = 3129573,
 },
 },
 },
@@ -127,23 +128,23 @@ nil,
 },
 ["All classes"] = {
 ["disabled"] = false,
-["size"] = 36,
+["durationFontSize"] = 15,
+["durationAlign"] = "CENTER",
 ["fontName"] = "ITCAvantGardeGothicDemi",
 ["textXPositionDuration"] = 1,
+["chargesAlign"] = "CENTER",
 ["textYPositionDuration"] = -8,
+["borderSize"] = 1,
 ["position"] = {
 nil,
 nil,
 -432,
 -242,
 },
-["durationFontSize"] = 15,
-["borderSize"] = 1,
-["chargesNoneFontSize"] = 15,
-["durationAlign"] = "CENTER",
 ["chargesAvailableFontSize"] = 15,
+["chargesNoneFontSize"] = 15,
 ["textYPositionCharges"] = 24,
-["chargesAlign"] = "CENTER",
+["size"] = 36,
 },
 },
 },
@@ -220,7 +221,7 @@ nil,
 48,
 -24,
 },
-["instanceKeysFontSize"] = 18,
+["instanceKeysFontSize"] = 26,
 ["instanceKeysFontName"] = "ITCAvantGardeGothicDemi",
 },
 },
@@ -264,26 +265,28 @@ nil,
 },
 ["All classes"] = {
 ["outline"] = "OUTLINE",
-["emphFontName"] = "ITCAvantGardeGothicDemi",
-["emphFontSize"] = 30,
 ["emphPosition"] = {
 nil,
 nil,
 nil,
 214,
 },
+["emphFontSize"] = 30,
+["emphFontName"] = "ITCAvantGardeGothicDemi",
 ["fontName"] = "ITCAvantGardeGothicDemi",
 ["displaytime"] = 3,
 },
 },
 },
-["BigWigs_Bosses_Seranel Sunlash"] = {
+["BigWigs_Plugins_Victory"] = {
 ["profiles"] = {
-["All classes"] = {
-["toggles"] = {
-[1225193] = 3129573,
-[1225205] = 7323893,
+["Default"] = {
+["soundName"] = "None",
+["bigwigsVictory"] = false,
 },
+["All classes"] = {
+["soundName"] = "None",
+["bigwigsVictory"] = false,
 },
 },
 },
@@ -297,12 +300,12 @@ nil,
 },
 },
 },
-["BigWigs_Bosses_Araknath"] = {
+["BigWigs_Bosses_Ranjit"] = {
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[154135] = 3129573,
-[154110] = 3064037,
+[153757] = 3129573,
+[1258152] = 3064037,
 },
 },
 },
@@ -323,10 +326,10 @@ nil,
 ["All classes"] = {
 ["player"] = {
 ["disabled"] = true,
-["growthDirection"] = "RIGHT",
-["cooldownTextScale"] = 1.6,
 ["anchorYOffset"] = -60,
+["cooldownTextScale"] = 1.6,
 ["anchorXOffset"] = -212,
+["growthDirection"] = "RIGHT",
 },
 },
 },
@@ -435,8 +438,8 @@ nil,
 },
 },
 ["media"] = {
-["Warning"] = "None",
 ["privateaura"] = "|cFFFF0000Targeted|r",
+["Warning"] = "None",
 },
 ["Alarm"] = {
 ["BigWigs_Bosses_Scourgelord Tyrannus"] = {
@@ -700,12 +703,12 @@ nil,
 },
 },
 },
-["BigWigs_Bosses_Ranjit"] = {
+["BigWigs_Bosses_Saprish"] = {
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[153757] = 3129573,
-[1258152] = 3064037,
+[1248219] = 3064037,
+[1263523] = 3129573,
 },
 },
 },
@@ -727,13 +730,13 @@ nil,
 ["All classes"] = {
 ["outline"] = "OUTLINE",
 ["fontSize"] = 60,
-["voice"] = "English: Amy",
 ["position"] = {
 "CENTER",
 "CENTER",
 nil,
-100,
+318,
 },
+["voice"] = "English: Amy",
 ["fontName"] = "ITCAvantGardeGothicDemi",
 },
 },
@@ -748,11 +751,11 @@ nil,
 },
 },
 },
-["BigWigs_Bosses_L'ura"] = {
+["BigWigs_Bosses_Overgrown Ancient"] = {
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[1265463] = 3129573,
+[388923] = 3129573,
 },
 },
 },
@@ -818,8 +821,8 @@ nil,
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[1263542] = 3129589,
 [1263528] = 3129573,
+[1263542] = 3129589,
 },
 },
 },
@@ -855,31 +858,31 @@ nil,
 ["spellIndicators"] = 1,
 },
 ["All classes"] = {
-["expWidth"] = 270,
-["spellIndicatorsOffset"] = 1,
-["growup"] = true,
-["normalHeight"] = 20,
-["visibleBarLimitEmph"] = 3,
-["fontSize"] = 12,
-["spellIndicatorsSize"] = 1,
-["texture"] = "Melli",
 ["barStyle"] = "MonoUI",
-["normalPosition"] = {
-"BOTTOMRIGHT",
-"BOTTOMRIGHT",
--289,
-4,
-},
+["fontSize"] = 12,
+["spellIndicatorsOffset"] = 1,
+["texture"] = "Melli",
+["growup"] = true,
 ["fontSizeEmph"] = 12,
-["normalWidth"] = 220,
-["expHeight"] = 20,
 ["expPosition"] = {
 "BOTTOM",
 "BOTTOM",
 315,
 243,
 },
+["spellIndicatorsSize"] = 1,
 ["fontName"] = "ITCAvantGardeGothicDemi",
+["normalWidth"] = 220,
+["visibleBarLimitEmph"] = 3,
+["expWidth"] = 270,
+["expHeight"] = 20,
+["normalHeight"] = 20,
+["normalPosition"] = {
+"BOTTOMRIGHT",
+"BOTTOMRIGHT",
+-289,
+4,
+},
 ["spellIndicators"] = 1,
 },
 },
@@ -940,12 +943,21 @@ nil,
 },
 },
 },
-["BigWigs_Bosses_Saprish"] = {
+["BigWigs_Bosses_L'ura"] = {
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[1248219] = 3064037,
-[1263523] = 3129573,
+[1265463] = 3129573,
+},
+},
+},
+},
+["BigWigs_Bosses_Araknath"] = {
+["profiles"] = {
+["All classes"] = {
+["toggles"] = {
+[154135] = 3129573,
+[154110] = 3064037,
 },
 },
 },
@@ -960,24 +972,13 @@ nil,
 },
 },
 },
-["BigWigs_Bosses_Overgrown Ancient"] = {
+["BigWigs_Bosses_Seranel Sunlash"] = {
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[388923] = 3129573,
+[1225193] = 3129573,
+[1225205] = 7323893,
 },
-},
-},
-},
-["BigWigs_Plugins_Victory"] = {
-["profiles"] = {
-["Default"] = {
-["soundName"] = "None",
-["bigwigsVictory"] = false,
-},
-["All classes"] = {
-["soundName"] = "None",
-["bigwigsVictory"] = false,
 },
 },
 },
@@ -1007,8 +1008,8 @@ nil,
 ["endPullSound"] = "None",
 },
 ["All classes"] = {
-["endPullSound"] = "None",
 ["voice"] = "English: Amy",
+["endPullSound"] = "None",
 },
 },
 },
@@ -1024,24 +1025,24 @@ nil,
 },
 },
 ["myKeystones"] = {
-["Player-1615-0B39792F"] = {
-["playerRating"] = 3742,
+["Player-1615-0B536A51"] = {
+["playerRating"] = 3825,
+["specId"] = 102,
+["keyMap"] = 0,
+["name"] = "Бимладен",
+["keyLevel"] = 0,
+["realm"] = "Ревущий фьорд",
+},
+["Player-1615-0BB53006"] = {
+["playerRating"] = 3981,
 ["specId"] = 270,
-["keyMap"] = 559,
+["keyMap"] = 161,
 ["name"] = "Вантачмэн",
 ["keyLevel"] = 20,
 ["realm"] = "Ревущий фьорд",
 },
-["Player-1615-0B536A51"] = {
-["playerRating"] = 3825,
-["specId"] = 105,
-["keyMap"] = 558,
-["name"] = "Бимладен",
-["keyLevel"] = 19,
-["realm"] = "Ревущий фьорд",
 },
-},
-["prevWeeklyReset"] = 1778644800,
+["prevWeeklyReset"] = 1781064000,
 ["profiles"] = {
 ["Default"] = {
 ["bossModMessagesDisabled"] = true,
@@ -1055,72 +1056,6 @@ BigWigsIconDB = {
 ["hide"] = true,
 }
 BigWigsStatsDB = {
-[2939] = {
-[2795] = {
-["normal"] = {
-["kills"] = 3,
-["fkDuration"] = 511.9479999999999,
-["wipes"] = 4,
-["fkWipes"] = 2,
-["best"] = 132.7129999999961,
-["bestDate"] = "2026/05/13",
-["fkDate"] = "2026/03/20",
-},
-["mythic"] = {
-["kills"] = 8,
-["fkDuration"] = 393.5319999999992,
-["wipes"] = 130,
-["fkWipes"] = 49,
-["best"] = 369.9269999999997,
-["bestDate"] = "2026/05/08",
-["fkDate"] = "2026/04/12",
-},
-["heroic"] = {
-["kills"] = 6,
-["fkDuration"] = 615.0880000000034,
-["wipes"] = 19,
-["fkWipes"] = 13,
-["best"] = 264.4850000000442,
-["bestDate"] = "2026/04/22",
-["fkDate"] = "2026/03/20",
-},
-["LFR"] = {
-["kills"] = 4,
-["fkDuration"] = 374.0929999999935,
-["best"] = 257.2390000000014,
-["bestDate"] = "2026/03/29",
-["wipes"] = 2,
-["fkDate"] = "2026/03/18",
-},
-},
-},
-[2913] = {
-[2740] = {
-["LFR"] = {
-["kills"] = 1,
-["fkDate"] = "2026/04/23",
-["bestDate"] = "2026/04/23",
-["best"] = 313.7439999999988,
-["fkDuration"] = 313.7439999999988,
-},
-["story"] = {
-["kills"] = 1,
-["fkDate"] = "2026/04/23",
-["bestDate"] = "2026/04/23",
-["best"] = 355.2569999999978,
-["fkDuration"] = 355.2569999999978,
-},
-},
-[2739] = {
-["LFR"] = {
-["kills"] = 1,
-["fkDate"] = "2026/04/23",
-["bestDate"] = "2026/04/23",
-["best"] = 314.8919999999998,
-["fkDuration"] = 314.8919999999998,
-},
-},
-},
 [2912] = {
 [2735] = {
 ["heroic"] = {
@@ -1158,12 +1093,12 @@ BigWigsStatsDB = {
 ["fkDate"] = "2026/03/19",
 },
 ["mythic"] = {
-["kills"] = 3,
+["kills"] = 7,
 ["fkDuration"] = 371.2309999999998,
-["wipes"] = 13,
+["wipes"] = 18,
 ["fkWipes"] = 9,
-["best"] = 324.7459999999992,
-["bestDate"] = "2026/05/08",
+["best"] = 272.6019999999553,
+["bestDate"] = "2026/06/04",
 ["fkDate"] = "2026/04/25",
 },
 ["heroic"] = {
@@ -1242,11 +1177,11 @@ BigWigsStatsDB = {
 ["fkDate"] = "2026/03/19",
 },
 ["mythic"] = {
-["kills"] = 8,
+["kills"] = 12,
 ["fkDate"] = "2026/04/12",
-["bestDate"] = "2026/05/08",
+["bestDate"] = "2026/06/04",
 ["fkWipes"] = 6,
-["best"] = 315.1699999999983,
+["best"] = 274.0910000000149,
 ["wipes"] = 28,
 ["fkDuration"] = 420.5,
 },
@@ -1280,12 +1215,12 @@ BigWigsStatsDB = {
 ["fkDate"] = "2026/03/19",
 },
 ["mythic"] = {
-["kills"] = 6,
+["kills"] = 10,
 ["fkDuration"] = 359.7189999999973,
-["wipes"] = 16,
+["wipes"] = 19,
 ["fkWipes"] = 4,
-["best"] = 330.3820000000014,
-["bestDate"] = "2026/05/08",
+["best"] = 290.6469999999972,
+["bestDate"] = "2026/05/22",
 ["fkDate"] = "2026/04/16",
 },
 ["heroic"] = {
@@ -1306,6 +1241,33 @@ BigWigsStatsDB = {
 },
 },
 },
+[2913] = {
+[2740] = {
+["LFR"] = {
+["kills"] = 1,
+["fkDate"] = "2026/04/23",
+["bestDate"] = "2026/04/23",
+["best"] = 313.7439999999988,
+["fkDuration"] = 313.7439999999988,
+},
+["story"] = {
+["kills"] = 1,
+["fkDate"] = "2026/04/23",
+["bestDate"] = "2026/04/23",
+["best"] = 355.2569999999978,
+["fkDuration"] = 355.2569999999978,
+},
+},
+[2739] = {
+["LFR"] = {
+["kills"] = 1,
+["fkDate"] = "2026/04/23",
+["bestDate"] = "2026/04/23",
+["best"] = 314.8919999999998,
+["fkDuration"] = 314.8919999999998,
+},
+},
+},
 [2966] = {
 [-3372] = {
 ["solotier11"] = {
@@ -1319,7 +1281,44 @@ BigWigsStatsDB = {
 },
 },
 },
+[2939] = {
+[2795] = {
+["normal"] = {
+["kills"] = 3,
+["fkDuration"] = 511.9479999999999,
+["wipes"] = 4,
+["fkWipes"] = 2,
+["best"] = 132.7129999999961,
+["bestDate"] = "2026/05/13",
+["fkDate"] = "2026/03/20",
+},
+["mythic"] = {
+["kills"] = 12,
+["fkDuration"] = 393.5319999999992,
+["wipes"] = 144,
+["fkWipes"] = 49,
+["best"] = 348.8620000000228,
+["bestDate"] = "2026/05/27",
+["fkDate"] = "2026/04/12",
+},
+["heroic"] = {
+["kills"] = 6,
+["fkDuration"] = 615.0880000000034,
+["wipes"] = 19,
+["fkWipes"] = 13,
+["best"] = 264.4850000000442,
+["bestDate"] = "2026/04/22",
+["fkDate"] = "2026/03/20",
+},
+["LFR"] = {
+["kills"] = 4,
+["fkDuration"] = 374.0929999999935,
+["best"] = 257.2390000000014,
+["bestDate"] = "2026/03/29",
+["wipes"] = 2,
+["fkDate"] = "2026/03/18",
+},
+},
+},
 }
-BW_FEAT_SHARE = nil
-BW_FEAT_SHARE2 = true
-BW_FEAT_M_PERCENT = true
+BW_FEAT_RENAMES = true
