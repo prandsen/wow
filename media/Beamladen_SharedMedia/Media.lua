@@ -6,7 +6,7 @@ local FONTS_BASE_PATH  = "Interface\\AddOns\\Beamladen_SharedMedia\\fonts\\"
 local TEXTURES_BASE_PATH = "Interface\\AddOns\\Beamladen_SharedMedia\\textures\\"
 
 function AddPrefixBeamladen(label)
-    return "|cFFFF7C0ABeamladen - " .. label .. "|r"
+    return "|cFFFF7C0A" .. label .. "|r"
 end
 
 -- ----- 
