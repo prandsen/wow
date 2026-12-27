@@ -1,12 +1,12 @@
 
 BugSackDB = {
-["soundMedia"] = "BugSack: Fatality",
 ["altwipe"] = true,
-["useMaster"] = false,
+["soundMedia"] = "BugSack: Fatality",
 ["fontSize"] = "GameFontHighlight",
 ["mute"] = false,
 ["auto"] = false,
 ["chatframe"] = false,
+["useMaster"] = false,
 }
 BugSackLDBIconDB = {
 }
