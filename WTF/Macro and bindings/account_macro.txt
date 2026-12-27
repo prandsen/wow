@@ -26,17 +26,25 @@ VER 3 0000000000000069 "ShF_G" "132276"
 /stopmacro [form:1,combat]
 /cast Облик медведя
 END
-VER 3 000000000000008A "ShM5_G" "136036"
-/stopmacro [form:1,combat]
-/cast Облик лунного совуха
+VER 3 000000000000008C "ShM3" "132212"
+/clearfocus
+/use Осколок управления вратами
 END
-VER 3 000000000000008B "SM4_B" "132115"
+VER 3 000000000000008F "ShM4_B" "132115"
 /stopmacro [form:4,combat]
 /cast Облик кошки
 END
-VER 3 0000000000000087 "SM4_F" "132115"
+VER 3 0000000000000090 "ShM4_F" "132115"
 /stopmacro [form:2,combat]
 /cast Облик кошки
+END
+VER 3 000000000000008E "ShM5_B" "136036"
+/stopmacro [form:4,combat]
+/cast Облик лунного совуха
+END
+VER 3 000000000000008A "ShM5_G" "136036"
+/stopmacro [form:1,combat]
+/cast Облик лунного совуха
 END
 VER 3 0000000000000065 "SM4_G" "132115"
 /stopmacro [form:1,combat]
