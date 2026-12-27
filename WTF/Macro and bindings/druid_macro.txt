@@ -30,7 +30,7 @@ END
 VER 3 0100000000000028 "E_R" "135753"
 /cast [mod:alt,@player][@mouseover,exists,help,nodead][@target,exists,help,nodead] Омоложение
 /cast [form:1] Взбучка
-/cast [form:0/2,harm] Полоснуть
+/cast [form:2,harm] Полоснуть
 /cast [form:0/4/6/7,harm] Звездный огонь
 END
 VER 3 010000000000002B "M4" "135730"
