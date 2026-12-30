@@ -35,11 +35,11 @@ RaiderIO_Config = {
 ["allowClientToControlCombatLog"] = true,
 ["showSimpleScoreColors"] = false,
 ["enableCombatLogTracking"] = false,
-["enableWhoTooltips"] = true,
+["replaySelection"] = "user_best_replay",
 ["showScoreModifier"] = false,
 ["showOtherWarbandScore"] = true,
 ["showMyWarbandScore"] = false,
-["inverseProfileModifier"] = false,
+["enableWhoTooltips"] = true,
 ["enableProfileModifier"] = true,
 ["enableGuildTooltips"] = true,
 ["showWarbandScore"] = true,
@@ -53,19 +53,18 @@ RaiderIO_Config = {
 ["hidePersonalRaiderIOProfile"] = false,
 ["enableLFGTooltips"] = true,
 ["enableClientEnhancements"] = true,
-["replaySelection"] = "user_best_replay",
+["inverseProfileModifier"] = false,
 ["lockProfile"] = false,
 ["showScoreInCombat"] = true,
 ["mplusHeadlineMode"] = 0,
 ["showClientGuildBest"] = true,
 }
-RaiderIO_LastCharacter = "eu-Вантачмэн-howling-fjord"
+RaiderIO_LastCharacter = "eu-Бимладен-howling-fjord"
 RaiderIO_MissingCharacters = {
-["eu-Вантачмэн-howling-fjord"] = true,
-["eu-Киллемо-howling-fjord"] = true,
-["eu-Эксэс-howling-fjord"] = true,
-["eu-Крашмаш-howling-fjord"] = true,
-["eu-Думро-howling-fjord"] = true,
+["eu-Скорбьвдуше-howling-fjord"] = true,
+["eu-Хельдетрал-howling-fjord"] = true,
+["eu-Пальчиквпепе-howling-fjord"] = true,
+["eu-Леггос-howling-fjord"] = true,
 }
 RaiderIO_MissingServers = {
 }
@@ -78,52 +77,52 @@ RaiderIO_GameData = nil
 RaiderIO_ActivityCharacterContext = nil
 RaiderIO_BeaconDebug = nil
 RaiderIO_BeaconSummary = {
-["evicted"] = 64,
+["evicted"] = 116,
 ["loads"] = {
 {
-["lastAt"] = 1798395386,
-["startedAt"] = 1798394987,
-["logoutAt"] = 1798395389,
+["lastAt"] = 1798638544,
+["startedAt"] = 1798638525,
+["logoutAt"] = 1798638544,
 },
 {
-["lastAt"] = 1798398331,
-["startedAt"] = 1798397824,
-["logoutAt"] = 1798398332,
+["lastAt"] = 1798640078,
+["startedAt"] = 1798638548,
+["logoutAt"] = 1798640079,
 },
 {
-["lastAt"] = 1798402327,
-["startedAt"] = 1798400289,
-["logoutAt"] = 1798402326,
+["lastAt"] = 1798641436,
+["startedAt"] = 1798640088,
+["logoutAt"] = 1798641437,
 },
 {
-["lastAt"] = 1798403072,
-["startedAt"] = 1798402330,
-["logoutAt"] = 1798403073,
+["lastAt"] = 1798643665,
+["startedAt"] = 1798641447,
+["logoutAt"] = 1798643666,
 },
 {
-["lastAt"] = 1798405019,
-["startedAt"] = 1798404338,
-["logoutAt"] = 1798405020,
+["lastAt"] = 1798645742,
+["startedAt"] = 1798645371,
+["logoutAt"] = 1798645743,
 },
 {
-["lastAt"] = 1798405095,
-["startedAt"] = 1798405023,
-["logoutAt"] = 1798405095,
+["lastAt"] = 1798648929,
+["startedAt"] = 1798647275,
+["logoutAt"] = 1798648930,
 },
 {
-["lastAt"] = 1798407650,
-["startedAt"] = 1798405098,
-["logoutAt"] = 1798407650,
+["lastAt"] = 1798670201,
+["startedAt"] = 1798665557,
+["logoutAt"] = 1798670203,
 },
 {
-["lastAt"] = 1798409586,
-["startedAt"] = 1798407653,
-["logoutAt"] = 1798409587,
+["lastAt"] = 1798670633,
+["startedAt"] = 1798670212,
+["logoutAt"] = 1798670634,
 },
 },
 ["version"] = 1,
-["savedAt"] = 1798409587,
+["savedAt"] = 1798670634,
 }
-RaiderIO_BeaconSummaryExport = "{\"evicted\":64,\"loads\":[{\"lastAt\":1798395386,\"logoutAt\":1798395389,\"startedAt\":1798394987},{\"lastAt\":1798398331,\"logoutAt\":1798398332,\"startedAt\":1798397824},{\"lastAt\":1798402327,\"logoutAt\":1798402326,\"startedAt\":1798400289},{\"lastAt\":1798403072,\"logoutAt\":1798403073,\"startedAt\":1798402330},{\"lastAt\":1798405019,\"logoutAt\":1798405020,\"startedAt\":1798404338},{\"lastAt\":1798405095,\"logoutAt\":1798405095,\"startedAt\":1798405023},{\"lastAt\":1798407650,\"logoutAt\":1798407650,\"startedAt\":1798405098},{\"lastAt\":1798409586,\"logoutAt\":1798409587,\"startedAt\":1798407653}],\"savedAt\":1798409587,\"version\":1}"
+RaiderIO_BeaconSummaryExport = "{\"evicted\":116,\"loads\":[{\"lastAt\":1798638544,\"logoutAt\":1798638544,\"startedAt\":1798638525},{\"lastAt\":1798640078,\"logoutAt\":1798640079,\"startedAt\":1798638548},{\"lastAt\":1798641436,\"logoutAt\":1798641437,\"startedAt\":1798640088},{\"lastAt\":1798643665,\"logoutAt\":1798643666,\"startedAt\":1798641447},{\"lastAt\":1798645742,\"logoutAt\":1798645743,\"startedAt\":1798645371},{\"lastAt\":1798648929,\"logoutAt\":1798648930,\"startedAt\":1798647275},{\"lastAt\":1798670201,\"logoutAt\":1798670203,\"startedAt\":1798665557},{\"lastAt\":1798670633,\"logoutAt\":1798670634,\"startedAt\":1798670212}],\"savedAt\":1798670634,\"version\":1}"
 RaiderIO_SafetyLog = nil
 RaiderIO_JourneyEvidenceProbe = nil

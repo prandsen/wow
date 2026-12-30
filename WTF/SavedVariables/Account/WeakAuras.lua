@@ -3,18 +3,8 @@ WeakAurasSaved = {
 ["dynamicIconCache"] = {
 },
 ["editor_tab_spaces"] = 4,
-["login_squelch_time"] = 10,
-["registered"] = {
-},
 ["editor_font_size"] = 12,
-["lastArchiveClear"] = 1798321225,
-["minimap"] = {
-["hide"] = false,
-},
-["lastUpgrade"] = 1798321226,
-["dbVersion"] = 89,
-["migrationCutoff"] = 730,
-["features"] = {
+["registered"] = {
 },
 ["displays"] = {
 ["Druid autoshift"] = {
@@ -30,11 +20,11 @@ WeakAurasSaved = {
 ["actions"] = {
 ["start"] = {
 },
-["finish"] = {
-},
 ["init"] = {
 ["do_custom"] = true,
-["custom"] = "local protectedSpecs = {\n    [102] = true, -- Balance\n    [103] = true, -- Feral\n    [104] = true, -- Guardian\n}\n\nfunction UpdateAutoUnshift()\n    local _, class = UnitClass(\"player\")\n    \n    if class ~= \"DRUID\" then\n        return\n    end\n    \n    local specIndex = GetSpecialization()\n    if not specIndex then\n        return\n    end\n    \n    local specID = GetSpecializationInfo(specIndex)\n    local inCombat = UnitAffectingCombat(\"player\")\n    \n    local value = (inCombat and protectedSpecs[specID]) and 0 or 1\n    \n    if GetCVar(\"autoUnshift\") ~= tostring(value) then\n        C_CVar.SetCVar(\"autoUnshift\", value)\n    end\nend",
+["custom"] = "local protectedSpecs = {\n    --[102] = true, -- Balance\n    --[103] = true, -- Feral\n    [104] = true, -- Guardian\n}\n\nfunction UpdateAutoUnshift()\n    local _, class = UnitClass(\"player\")\n    \n    if class ~= \"DRUID\" then\n        return\n    end\n    \n    local specIndex = GetSpecialization()\n    if not specIndex then\n        return\n    end\n    \n    local specID = GetSpecializationInfo(specIndex)\n    local inCombat = UnitAffectingCombat(\"player\")\n    \n    local value = (inCombat and protectedSpecs[specID]) and 0 or 1\n    \n    if GetCVar(\"autoUnshift\") ~= tostring(value) then\n        C_CVar.SetCVar(\"autoUnshift\", value)\n    end\nend",
+},
+["finish"] = {
 },
 },
 ["triggers"] = {
@@ -44,16 +34,16 @@ WeakAurasSaved = {
 ["subeventSuffix"] = "_CAST_START",
 ["event"] = "Health",
 ["subeventPrefix"] = "SPELL",
-["debuffType"] = "HELPFUL",
-["unit"] = "player",
+["custom_hide"] = "timed",
 ["custom"] = "function(event, unit)\n    if event == \"PLAYER_SPECIALIZATION_CHANGED\"\n        and unit ~= \"player\" then\n        return\n    end\n\n    UpdateAutoUnshift()\nend",
-["names"] = {
-},
-["custom_type"] = "event",
-["events"] = "PLAYER_ENTERING_WORLD,PLAYER_SPECIALIZATION_CHANGED,PLAYER_REGEN_DISABLED,PLAYER_REGEN_ENABLED",
 ["spellIds"] = {
 },
-["custom_hide"] = "timed",
+["events"] = "PLAYER_ENTERING_WORLD,PLAYER_SPECIALIZATION_CHANGED,PLAYER_REGEN_DISABLED,PLAYER_REGEN_ENABLED",
+["custom_type"] = "event",
+["names"] = {
+},
+["unit"] = "player",
+["debuffType"] = "HELPFUL",
 },
 ["untrigger"] = {
 },
@@ -71,7 +61,7 @@ WeakAurasSaved = {
 },
 },
 ["load"] = {
-["talent"] = {
+["size"] = {
 ["multi"] = {
 },
 },
@@ -83,7 +73,7 @@ WeakAurasSaved = {
 ["multi"] = {
 },
 },
-["size"] = {
+["talent"] = {
 ["multi"] = {
 },
 },
@@ -91,30 +81,10 @@ WeakAurasSaved = {
 ["fontSize"] = 12,
 ["shadowXOffset"] = 1,
 ["regionType"] = "text",
-["animation"] = {
-["start"] = {
-["easeStrength"] = 3,
-["type"] = "none",
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["main"] = {
-["easeStrength"] = 3,
-["type"] = "none",
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["finish"] = {
-["easeStrength"] = 3,
-["type"] = "none",
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-},
+["displayText_format_p_time_legacy_floor"] = false,
 ["displayText_format_p_time_precision"] = 1,
 ["displayText_format_p_time_mod_rate"] = true,
-["conditions"] = {
-},
+["fixedWidth"] = 200,
 ["color"] = {
 1,
 1,
@@ -122,26 +92,46 @@ WeakAurasSaved = {
 1,
 },
 ["justify"] = "LEFT",
-["displayText_format_p_time_dynamic_threshold"] = 60,
+["xOffset"] = 0,
 ["id"] = "Druid autoshift",
-["yOffset"] = 0,
+["wordWrap"] = "WordWrap",
 ["frameStrata"] = 1,
 ["anchorFrameType"] = "SCREEN",
+["uid"] = "jiT8Su7ABJF",
 ["config"] = {
 },
-["uid"] = "jiT8Su7ABJF",
-["wordWrap"] = "WordWrap",
-["xOffset"] = 0,
+["yOffset"] = 0,
+["displayText_format_p_time_dynamic_threshold"] = 60,
 ["shadowColor"] = {
 0,
 0,
 0,
 1,
 },
-["fixedWidth"] = 200,
+["conditions"] = {
+},
 ["information"] = {
 },
-["displayText_format_p_time_legacy_floor"] = false,
+["animation"] = {
+["start"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["main"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["finish"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+},
 },
 ["Disable talking head"] = {
 ["outline"] = "OUTLINE",
@@ -156,34 +146,34 @@ WeakAurasSaved = {
 ["actions"] = {
 ["start"] = {
 },
+["finish"] = {
+},
 ["init"] = {
 ["do_custom"] = true,
 ["custom"] = "if not TalkingHeadFrame then\n    C_AddOns.LoadAddOn(\"Blizzard_TalkingHeadUI\")\nend\n\nif TalkingHeadFrame and not aura_env.hooked then\n    aura_env.hooked = true\n    \n    hooksecurefunc(TalkingHeadFrame, \"PlayCurrent\", function()\n            TalkingHeadFrame:Hide()\n    end)\nend",
-},
-["finish"] = {
 },
 },
 ["triggers"] = {
 {
 ["trigger"] = {
-["custom_hide"] = "timed",
+["debuffType"] = "HELPFUL",
 ["type"] = "unit",
 ["use_alwaystrue"] = true,
 ["subeventSuffix"] = "_CAST_START",
-["spellIds"] = {
-},
+["use_unit"] = true,
 ["use_absorbMode"] = true,
 ["event"] = "Conditions",
-["use_unit"] = true,
-["custom"] = "function(event)\n    TalkingHeadFrame:Hide()\n    return true\nend",
-["custom_type"] = "status",
-["events"] = "PLAYER_ENTERING_WORLD",
+["subeventPrefix"] = "SPELL",
+["use_absorbHealMode"] = true,
+["unit"] = "player",
+["spellIds"] = {
+},
 ["names"] = {
 },
-["unit"] = "player",
-["use_absorbHealMode"] = true,
-["subeventPrefix"] = "SPELL",
-["debuffType"] = "HELPFUL",
+["events"] = "PLAYER_ENTERING_WORLD",
+["custom"] = "function(event)\n    TalkingHeadFrame:Hide()\n    return true\nend",
+["custom_type"] = "status",
+["custom_hide"] = "timed",
 },
 ["untrigger"] = {
 },
@@ -200,7 +190,7 @@ WeakAurasSaved = {
 },
 },
 ["load"] = {
-["size"] = {
+["talent"] = {
 ["multi"] = {
 },
 },
@@ -212,7 +202,7 @@ WeakAurasSaved = {
 ["multi"] = {
 },
 },
-["talent"] = {
+["size"] = {
 ["multi"] = {
 },
 },
@@ -220,10 +210,30 @@ WeakAurasSaved = {
 ["fontSize"] = 12,
 ["shadowXOffset"] = 1,
 ["regionType"] = "text",
-["displayText_format_p_time_legacy_floor"] = false,
+["animation"] = {
+["start"] = {
+["easeStrength"] = 3,
+["type"] = "none",
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["main"] = {
+["easeStrength"] = 3,
+["type"] = "none",
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["finish"] = {
+["easeStrength"] = 3,
+["type"] = "none",
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+},
 ["displayText_format_p_time_precision"] = 1,
 ["displayText_format_p_time_mod_rate"] = true,
-["fixedWidth"] = 200,
+["conditions"] = {
+},
 ["color"] = {
 1,
 1,
@@ -231,48 +241,38 @@ WeakAurasSaved = {
 1,
 },
 ["justify"] = "LEFT",
-["xOffset"] = 0,
+["displayText_format_p_time_dynamic_threshold"] = 60,
 ["id"] = "Disable talking head",
-["wordWrap"] = "WordWrap",
+["yOffset"] = 0,
 ["frameStrata"] = 1,
 ["anchorFrameType"] = "SCREEN",
-["uid"] = "JyxOmtYoeY3",
 ["config"] = {
 },
-["yOffset"] = 0,
-["displayText_format_p_time_dynamic_threshold"] = 60,
+["uid"] = "JyxOmtYoeY3",
+["wordWrap"] = "WordWrap",
+["xOffset"] = 0,
 ["shadowColor"] = {
 0,
 0,
 0,
 1,
 },
-["conditions"] = {
-},
+["fixedWidth"] = 200,
 ["information"] = {
 },
-["animation"] = {
-["start"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["main"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["finish"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
+["displayText_format_p_time_legacy_floor"] = false,
 },
 },
-},
+["lastArchiveClear"] = 1798321225,
+["minimap"] = {
+["hide"] = false,
 },
 ["historyCutoff"] = 730,
+["dbVersion"] = 89,
+["migrationCutoff"] = 730,
+["features"] = {
+},
+["login_squelch_time"] = 10,
+["lastUpgrade"] = 1798321226,
 ["editor_theme"] = "Monokai",
 }

@@ -17,23 +17,13 @@ BigWigs3DB = {
 ["Прециза - Свежеватель Душ"] = "Default",
 },
 ["namespaces"] = {
-["LFGTimer"] = {
+["BigWigs_Bosses_Emberdawn"] = {
 ["profiles"] = {
 ["All classes"] = {
-["fontSize"] = 16,
-["texture"] = "Smooth v2",
-["backgroundColor"] = {
-0.06666667014360428,
-0.06666667014360428,
-0.06666667014360428,
-1,
+["toggles"] = {
+[465904] = 3129573,
+[466556] = 4112613,
 },
-["emphasizeSound"] = "|cFFFF7C0ARun|r",
-["sound"] = "None",
-["emphasizeTime"] = 10,
-["borderOffset"] = 1,
-["fontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
-["emphasizeFontSize"] = 16,
 },
 },
 },
@@ -42,18 +32,18 @@ BigWigs3DB = {
 ["tableNeedsCopied"] = false,
 ["watchedMovies"] = {
 [-2516] = true,
-[1049] = true,
-[1050] = true,
-[682] = true,
+[-1004] = true,
 [-2529] = true,
+[1049] = true,
+[682] = true,
+[1050] = true,
+[-2669] = true,
+[1065] = true,
 },
 },
 ["profiles"] = {
 ["Default"] = {
 ["blockTalkingHeads"] = {
-true,
-nil,
-nil,
 true,
 },
 },
@@ -80,7 +70,6 @@ true,
 ["disabled"] = false,
 ["durationFontSize"] = 15,
 ["durationAlign"] = "CENTER",
-["fontName"] = "ITCAvantGardeGothicDemi",
 ["chargesAlign"] = "CENTER",
 ["textYPositionDuration"] = -9,
 ["borderSize"] = 1,
@@ -148,14 +137,14 @@ nil,
 ["instanceKeysHideTitle"] = true,
 ["instanceKeysAlign"] = "LEFT",
 ["instanceKeysPosition"] = {
-"TOP",
-nil,
-48,
--24,
+"CENTER",
+"CENTER",
+-190,
+126,
 },
-["instanceKeysFontSize"] = 26,
-["instanceKeysFontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
+["instanceKeysFontSize"] = 24,
 ["countVoice"] = "English: Amy",
+["instanceKeysFontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
 },
 },
 },
@@ -206,8 +195,8 @@ nil,
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[1253709] = 3064037,
 [1284954] = 3129573,
+[1253709] = 3064037,
 },
 },
 },
@@ -239,20 +228,7 @@ nil,
 ["profiles"] = {
 ["All classes"] = {
 ["player"] = {
-["showDispelType"] = false,
-["countTextFontSize"] = 18,
-["cooldownTextFontSize"] = 20,
-["spacing"] = 10,
-["anchorXOffset"] = -258,
-["cooldownTextSlug"] = false,
-["showTooltip"] = false,
-["countTextAnchorYOffset"] = -10,
-["countTextFontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
-["growthDirection"] = "UP",
-["countTextAnchorPoint"] = "BOTTOM",
-["anchorYOffset"] = -39,
-["countTextSlug"] = false,
-["cooldownTextFontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
+["disabled"] = true,
 },
 },
 },
@@ -275,15 +251,6 @@ nil,
 ["All classes"] = {
 ["endPullSound"] = "None",
 ["voice"] = "English: Amy",
-},
-},
-},
-["BigWigs_Bosses_L'ura"] = {
-["profiles"] = {
-["All classes"] = {
-["toggles"] = {
-[1265463] = 3129573,
-},
 },
 },
 },
@@ -378,8 +345,6 @@ nil,
 nil,
 214,
 },
-["fontName"] = "ITCAvantGardeGothicDemi",
-["emphFontName"] = "ITCAvantGardeGothicDemi",
 ["emphFontSize"] = 30,
 ["displaytime"] = 3,
 },
@@ -440,11 +405,6 @@ nil,
 },
 ["BigWigs_Plugins_Sounds"] = {
 ["profiles"] = {
-["Default"] = {
-["media"] = {
-["privateaura"] = "|cFFFF0000Debuff|r",
-},
-},
 ["All classes"] = {
 ["Long"] = {
 ["BigWigs_Bosses_Commander Kroluk"] = {
@@ -541,13 +501,28 @@ nil,
 },
 },
 },
-["BigWigs_Bosses_Saprish"] = {
+["LFGTimer"] = {
 ["profiles"] = {
 ["All classes"] = {
-["toggles"] = {
-[1248219] = 3064037,
-[1263523] = 3129573,
+["sound"] = "None",
+["fontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
+["position"] = {
+nil,
+nil,
+nil,
+0,
 },
+["emphasizeFontSize"] = 16,
+["fontSize"] = 16,
+["emphasizeTime"] = 10,
+["borderOffset"] = 1,
+["backgroundColor"] = {
+0.06666667014360428,
+0.06666667014360428,
+0.06666667014360428,
+1,
+},
+["texture"] = "Smooth v2",
 },
 },
 },
@@ -575,14 +550,13 @@ nil,
 ["Default"] = {
 ["outline"] = "OUTLINE",
 ["fontSize"] = 60,
+["voice"] = "English: Amy",
 ["position"] = {
 "CENTER",
 "CENTER",
 nil,
 100,
 },
-["fontName"] = "ITCAvantGardeGothicDemi",
-["voice"] = "English: Amy",
 },
 ["All classes"] = {
 ["outline"] = "OUTLINE",
@@ -591,23 +565,22 @@ nil,
 ["g"] = 0.2000000029802322,
 ["b"] = 0.2000000029802322,
 },
-["voice"] = "English: Amy",
+["fontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
 ["position"] = {
 "CENTER",
 "CENTER",
 nil,
 318,
 },
-["fontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
+["voice"] = "English: Amy",
 },
 },
 },
-["BigWigs_Bosses_Emberdawn"] = {
+["BigWigs_Bosses_L'ura"] = {
 ["profiles"] = {
 ["All classes"] = {
 ["toggles"] = {
-[465904] = 3129573,
-[466556] = 4112613,
+[1265463] = 3129573,
 },
 },
 },
@@ -637,6 +610,15 @@ nil,
 },
 },
 },
+["BigWigs_Bosses_Overgrown Ancient"] = {
+["profiles"] = {
+["All classes"] = {
+["toggles"] = {
+[388923] = 3129573,
+},
+},
+},
+},
 ["BigWigs_Bosses_Viceroy Nezhar"] = {
 ["profiles"] = {
 ["All classes"] = {
@@ -650,23 +632,38 @@ nil,
 ["BigWigs_Plugins_Bars"] = {
 ["profiles"] = {
 ["Default"] = {
-["barStyle"] = "MonoUI",
 ["normalWidth"] = 220,
-["spellIndicatorsOffset"] = 1,
-["spellIndicators"] = 1,
-["growup"] = true,
-["fontSizeEmph"] = 12,
-["normalHeight"] = 20,
+["borderName"] = "Solid",
 ["spellIndicatorsSize"] = 1,
-["fontName"] = "ITCAvantGardeGothicDemi",
+["timeOffsetY"] = 12,
+["normalBarHeightOffset"] = -10,
+["expWidth"] = 270,
+["iconOffset"] = 6,
+["backgroundColor"] = {
+0.1,
+0.1,
+0.1,
+},
+["spellIndicators"] = 1,
+["barStyle"] = "MonoUI",
+["borderOffset"] = 2,
+["spellIndicatorsOffset"] = 1,
+["backgroundName"] = "Solid",
+["growup"] = true,
+["expBarHeightOffset"] = -11,
 ["expPosition"] = {
 "BOTTOM",
 "BOTTOM",
 315,
 243,
 },
+["barStyleMigrated"] = true,
+["fontSizeEmph"] = 12,
+["textOffsetY"] = 12,
 ["visibleBarLimitEmph"] = 3,
-["expWidth"] = 270,
+["detachedIcon"] = true,
+["fontSize"] = 12,
+["normalHeight"] = 20,
 ["expHeight"] = 20,
 ["normalPosition"] = {
 "BOTTOMRIGHT",
@@ -674,8 +671,6 @@ nil,
 -289,
 4,
 },
-["fontSize"] = 12,
-["texture"] = "Melli",
 },
 ["All classes"] = {
 ["outline"] = "OUTLINE",
@@ -687,7 +682,7 @@ nil,
 0.06666667014360428,
 },
 ["spellIndicatorsOffset"] = 5,
-["expHeight"] = 24,
+["spellIndicatorsSize"] = 1,
 ["growup"] = true,
 ["expPosition"] = {
 nil,
@@ -698,11 +693,11 @@ nil,
 ["barStyleMigrated"] = true,
 ["iconOffset"] = 4,
 ["visibleBarLimitEmph"] = 3,
-["textOffsetY"] = 6,
+["detachedIcon"] = true,
 ["normalWidth"] = 312,
 ["fontSize"] = 14,
 ["borderName"] = "Solid",
-["spellIndicatorsSize"] = 1,
+["expHeight"] = 24,
 ["timeOffsetY"] = 6,
 ["normalBarHeightOffset"] = -12,
 ["spacing"] = 4,
@@ -710,12 +705,12 @@ nil,
 ["texture"] = "Smooth",
 ["barStyle"] = "NaowhUI",
 ["borderOffset"] = 1,
-["expBarHeightOffset"] = -12,
+["fontSizeEmph"] = 14,
 ["spellIndicators"] = 257,
 ["normalHeight"] = 23,
-["fontSizeEmph"] = 14,
-["detachedIcon"] = true,
+["expBarHeightOffset"] = -12,
 ["fontName"] = "|cFFFF7C0AITCAvantGardeGothicDemi|r",
+["textOffsetY"] = 6,
 ["normalPosition"] = {
 "RIGHT",
 "RIGHT",
@@ -731,15 +726,6 @@ nil,
 ["toggles"] = {
 [1260643] = 3129573,
 [1243900] = 3064037,
-},
-},
-},
-},
-["BigWigs_Bosses_Overgrown Ancient"] = {
-["profiles"] = {
-["All classes"] = {
-["toggles"] = {
-[388923] = 3129573,
 },
 },
 },
@@ -762,26 +748,36 @@ nil,
 },
 },
 },
+["BigWigs_Bosses_Saprish"] = {
+["profiles"] = {
+["All classes"] = {
+["toggles"] = {
+[1248219] = 3064037,
+[1263523] = 3129573,
+},
+},
+},
+},
 },
 ["myKeystones"] = {
 ["Player-1615-0B536A51"] = {
-["playerRating"] = 0,
+["playerRating"] = 618,
 ["specId"] = 102,
-["keyMap"] = 0,
+["keyMap"] = 399,
 ["name"] = "Бимладен",
-["keyLevel"] = 0,
+["keyLevel"] = 10,
 ["realm"] = "Ревущий фьорд",
 },
 ["Player-1615-0BB53006"] = {
-["playerRating"] = 0,
+["playerRating"] = 426,
 ["specId"] = 270,
-["keyMap"] = 0,
+["keyMap"] = 250,
 ["name"] = "Вантачмэн",
-["keyLevel"] = 0,
+["keyLevel"] = 11,
 ["realm"] = "Ревущий фьорд",
 },
 },
-["prevWeeklyReset"] = 1797998400,
+["prevWeeklyReset"] = 1798603200,
 ["profiles"] = {
 ["Default"] = {
 ["bossModMessagesDisabled"] = true,
@@ -795,6 +791,19 @@ BigWigsIconDB = {
 ["hide"] = true,
 }
 BigWigsStatsDB = {
+[2966] = {
+[-3372] = {
+["solotier11"] = {
+["kills"] = 1,
+["fkDuration"] = 718.411999999953,
+["wipes"] = 19,
+["fkWipes"] = 6,
+["best"] = 718.411999999953,
+["bestDate"] = "2026/03/19",
+["fkDate"] = "2026/03/19",
+},
+},
+},
 [2939] = {
 [2795] = {
 ["normal"] = {
@@ -831,33 +840,6 @@ BigWigsStatsDB = {
 ["bestDate"] = "2026/03/29",
 ["best"] = 257.2390000000014,
 ["fkDuration"] = 374.0929999999935,
-},
-},
-},
-[2913] = {
-[2740] = {
-["story"] = {
-["kills"] = 1,
-["fkDuration"] = 355.2569999999978,
-["best"] = 355.2569999999978,
-["bestDate"] = "2026/04/23",
-["fkDate"] = "2026/04/23",
-},
-["LFR"] = {
-["kills"] = 1,
-["fkDuration"] = 313.7439999999988,
-["best"] = 313.7439999999988,
-["bestDate"] = "2026/04/23",
-["fkDate"] = "2026/04/23",
-},
-},
-[2739] = {
-["LFR"] = {
-["kills"] = 1,
-["fkDuration"] = 314.8919999999998,
-["best"] = 314.8919999999998,
-["bestDate"] = "2026/04/23",
-["fkDate"] = "2026/04/23",
 },
 },
 },
@@ -1046,16 +1028,74 @@ BigWigsStatsDB = {
 },
 },
 },
-[2966] = {
-[-3372] = {
-["solotier11"] = {
+[2913] = {
+[2740] = {
+["story"] = {
 ["kills"] = 1,
-["fkDuration"] = 718.411999999953,
-["wipes"] = 19,
-["fkWipes"] = 6,
-["best"] = 718.411999999953,
-["bestDate"] = "2026/03/19",
-["fkDate"] = "2026/03/19",
+["fkDuration"] = 355.2569999999978,
+["best"] = 355.2569999999978,
+["bestDate"] = "2026/04/23",
+["fkDate"] = "2026/04/23",
+},
+["LFR"] = {
+["kills"] = 1,
+["fkDuration"] = 313.7439999999988,
+["best"] = 313.7439999999988,
+["bestDate"] = "2026/04/23",
+["fkDate"] = "2026/04/23",
+},
+},
+[2739] = {
+["LFR"] = {
+["kills"] = 1,
+["fkDuration"] = 314.8919999999998,
+["best"] = 314.8919999999998,
+["bestDate"] = "2026/04/23",
+["fkDate"] = "2026/04/23",
+},
+},
+},
+[2987] = {
+[2849] = {
+["world"] = {
+["kills"] = 1,
+["fkDate"] = "2026/12/29",
+["bestDate"] = "2026/12/29",
+["fkWipes"] = 1,
+["best"] = 107.8329999999987,
+["wipes"] = 1,
+["fkDuration"] = 107.8329999999987,
+},
+},
+},
+[3004] = {
+[2883] = {
+["story"] = {
+["kills"] = 1,
+["fkDuration"] = 409.6620000000039,
+["best"] = 409.6620000000039,
+["bestDate"] = "2026/12/28",
+["fkDate"] = "2026/12/28",
+},
+},
+[2895] = {
+["story"] = {
+["kills"] = 1,
+["fkDuration"] = 302.8799999999974,
+["best"] = 302.8799999999974,
+["bestDate"] = "2026/12/28",
+["fkDate"] = "2026/12/28",
+},
+},
+},
+[3095] = {
+[2896] = {
+["story"] = {
+["kills"] = 1,
+["fkDuration"] = 203.8509999999951,
+["best"] = 203.8509999999951,
+["bestDate"] = "2026/12/29",
+["fkDate"] = "2026/12/29",
 },
 },
 },

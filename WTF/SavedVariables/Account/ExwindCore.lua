@@ -5,47 +5,52 @@ EXCORE12S2 = {
 },
 ["DBVersion"] = 1,
 ["PanelStylePresets"] = {
+["icon"] = {
+},
 ["timerbar"] = {
 },
 ["version"] = 1,
-["icon"] = {
-},
 },
 ["UnifiedPanel"] = {
 ["routes"] = {
 ["boss"] = {
-["tab"] = "about",
+["tab"] = "importexport",
 },
 },
-["x"] = 553.9998779296875,
+["x"] = 74.00051879882812,
 ["point"] = "TOPLEFT",
 ["relativePoint"] = "BOTTOMLEFT",
-["scale"] = 0.8,
-["y"] = 1641.999877929688,
+["scale"] = 0.9,
+["y"] = 1453.002319335938,
 ["lastProvider"] = "boss",
 },
 ["ModuleDB"] = {
 ["ExwindState"] = {
 ["encounter"] = {
 ["id"] = 0,
-["ts"] = 1798407655,
+["ts"] = 1798670223,
 ["inProgress"] = false,
-["instanceID"] = 0,
+["instanceID"] = 2813,
 },
 ["versaCalibration"] = {
-["specID"] = 270,
-["zeroValue"] = 123461.3488808271,
-["lastDescriptionValue"] = 144747,
+["specID"] = 105,
+["zeroValue"] = 114146.7983003289,
+["lastDescriptionValue"] = 119833,
 ["spellID"] = 1271074,
 },
 },
 },
 ["EditMode"] = {
 ["visibleByKey"] = {
+["EXBoss:iconalert"] = false,
+["EXBoss:bunbar"] = false,
+["EXBoss:mythiccast"] = false,
+["EXBoss:timerbar"] = false,
+["EXBoss:interrupttracker"] = false,
 },
 ["overlayVisible"] = true,
 },
 ["Minimap"] = {
-["hide"] = false,
+["hide"] = true,
 },
 }

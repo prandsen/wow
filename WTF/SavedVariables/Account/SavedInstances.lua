@@ -10,13 +10,13 @@ SavedInstancesDB = {
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -30,13 +30,13 @@ SavedInstancesDB = {
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -356,17 +356,17 @@ SavedInstancesDB = {
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798430399,
+["expiredTime"] = 1798689599,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798516799,
+["expiredTime"] = 1798775999,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798603199,
+["expiredTime"] = 1798862399,
 },
 ["unlocked"] = true,
 },
@@ -390,7 +390,7 @@ SavedInstancesDB = {
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["PlayedTotal"] = 10720059,
 ["Arena2v2rating"] = 0,
@@ -400,12 +400,12 @@ SavedInstancesDB = {
 ["lastboss"] = "Повелитель Плети Тираний: Эпохальный ключ",
 ["Order"] = 50,
 ["MythicPlusScore"] = 2440,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["PlayedLevel"] = 161577,
 ["MythicKey"] = {
 },
 ["Show"] = "saved",
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["IL"] = 266.8125,
 ["Progress"] = {
 ["tww-free-chett-list"] = {
@@ -830,10 +830,10 @@ SavedInstancesDB = {
 [70753] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 [70723] = {
@@ -842,7 +842,7 @@ SavedInstancesDB = {
 [70752] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 },
@@ -1716,13 +1716,13 @@ SavedInstancesDB = {
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -1736,13 +1736,13 @@ SavedInstancesDB = {
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -1766,17 +1766,17 @@ SavedInstancesDB = {
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798430399,
+["expiredTime"] = 1798689599,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798516799,
+["expiredTime"] = 1798775999,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798603199,
+["expiredTime"] = 1798862399,
 },
 ["unlocked"] = true,
 },
@@ -1786,7 +1786,7 @@ SavedInstancesDB = {
 ["Paragon"] = {
 },
 ["GUID"] = "Player-1604-0AA7EF3A",
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["LastSeen"] = 1774046747,
 ["SpecializationIDs"] = {
 256,
@@ -1796,7 +1796,7 @@ SavedInstancesDB = {
 ["Class"] = "PRIEST",
 ["Order"] = 50,
 ["ILPvp"] = 193.0625,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["currency"] = {
 [2917] = {
 ["amount"] = 0,
@@ -1839,10 +1839,17 @@ SavedInstancesDB = {
 ["totalMax"] = 100,
 ["amount"] = 5,
 },
-[3100] = {
-["amount"] = 0,
+[2533] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
 [2706] = {
+["amount"] = 0,
+},
+[1885] = {
+["amount"] = 1,
+},
+[3100] = {
 ["amount"] = 0,
 },
 [1822] = {
@@ -1851,13 +1858,6 @@ SavedInstancesDB = {
 },
 ["totalMax"] = 80,
 ["amount"] = 80,
-},
-[1755] = {
-["relatedItemCount"] = 0,
-["amount"] = 2290,
-},
-[3108] = {
-["amount"] = 0,
 },
 [3116] = {
 ["totalMax"] = 8,
@@ -1904,8 +1904,10 @@ SavedInstancesDB = {
 ["totalMax"] = 30,
 ["amount"] = 8,
 },
-[2000] = {
-["amount"] = 44,
+[3023] = {
+["totalEarned"] = 19,
+["totalMax"] = 28,
+["amount"] = 19,
 },
 [3284] = {
 ["amount"] = 0,
@@ -1961,15 +1963,15 @@ SavedInstancesDB = {
 [1560] = {
 ["amount"] = 5617,
 },
+[1820] = {
+["totalMax"] = 100,
+["amount"] = 3,
+},
 [2915] = {
 ["amount"] = 0,
 },
 [2009] = {
 ["amount"] = 47052,
-},
-[1820] = {
-["totalMax"] = 100,
-["amount"] = 3,
 },
 [1828] = {
 ["amount"] = 59010,
@@ -1997,26 +1999,24 @@ SavedInstancesDB = {
 [2774] = {
 ["amount"] = 17,
 },
-[3023] = {
-["totalEarned"] = 19,
-["totalMax"] = 28,
-["amount"] = 19,
+[3149] = {
+["amount"] = 193,
 },
 [3109] = {
 ["amount"] = 0,
 },
-[3149] = {
-["amount"] = 193,
+[2000] = {
+["amount"] = 44,
 },
-[1885] = {
-["amount"] = 1,
+[3108] = {
+["amount"] = 0,
 },
 [3090] = {
 ["amount"] = 6172,
 },
-[2533] = {
-["totalMax"] = 8,
-["amount"] = 8,
+[1755] = {
+["relatedItemCount"] = 0,
+["amount"] = 2290,
 },
 [1979] = {
 ["amount"] = 522,
@@ -2451,10 +2451,10 @@ SavedInstancesDB = {
 [70753] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 [70723] = {
@@ -2463,7 +2463,7 @@ SavedInstancesDB = {
 [70752] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 },
@@ -3080,23 +3080,29 @@ SavedInstancesDB = {
 ["delvers-bounty"] = {
 ["show"] = false,
 },
+["bfa-nzoth-assault"] = {
+["show"] = true,
+[55350] = {
+["show"] = false,
+},
+[57728] = {
+["show"] = false,
+},
+[56308] = {
+["show"] = false,
+},
+[57157] = {
+["show"] = false,
+},
+[57008] = {
+["show"] = false,
+},
+[56064] = {
+["show"] = false,
+},
+},
 ["tww-the-call-of-the-worldsoul"] = {
 ["show"] = false,
-},
-["tww-s3-weekly-cache"] = {
-["show"] = true,
-[91175] = {
-["show"] = false,
-},
-[91176] = {
-["show"] = false,
-},
-[91177] = {
-["show"] = false,
-},
-[91178] = {
-["show"] = false,
-},
 },
 ["tww-reduce-reuse-resell"] = {
 ["show"] = false,
@@ -3125,24 +3131,18 @@ SavedInstancesDB = {
 ["df-the-superbloom"] = {
 ["show"] = false,
 },
-["bfa-nzoth-assault"] = {
+["tww-s3-weekly-cache"] = {
 ["show"] = true,
-[55350] = {
+[91175] = {
 ["show"] = false,
 },
-[57728] = {
+[91176] = {
 ["show"] = false,
 },
-[56308] = {
+[91177] = {
 ["show"] = false,
 },
-[57157] = {
-["show"] = false,
-},
-[57008] = {
-["show"] = false,
-},
-[56064] = {
+[91178] = {
 ["show"] = false,
 },
 },
@@ -3345,7 +3345,7 @@ SavedInstancesDB = {
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["PlayedTotal"] = 5622242,
 ["Arena2v2rating"] = 0,
@@ -3373,20 +3373,20 @@ SavedInstancesDB = {
 ["unlocked"] = true,
 ["days"] = {
 {
+["isComplete"] = false,
+["questDone"] = 0,
+["isFinish"] = false,
 ["questReward"] = {
 ["money"] = 606600,
 },
-["questDone"] = 0,
-["isFinish"] = false,
-["isComplete"] = false,
 },
 {
+["isFinish"] = false,
+["questDone"] = 0,
+["isComplete"] = false,
 ["questReward"] = {
 ["money"] = 606600,
 },
-["questDone"] = 0,
-["isComplete"] = false,
-["isFinish"] = false,
 },
 {
 ["questReward"] = {
@@ -3402,27 +3402,29 @@ SavedInstancesDB = {
 ["unlocked"] = true,
 ["days"] = {
 {
-["questReward"] = {
-["money"] = 2000000,
-},
+["isComplete"] = false,
 ["questDone"] = 0,
 ["isFinish"] = false,
-["isComplete"] = false,
-},
-{
 ["questReward"] = {
-["itemName"] = "Заначка тортолланского торговца",
+["itemName"] = "Сундук со снаряжением адмиралтейства Праудмуров",
 ["itemLvl"] = 26,
 ["quality"] = 4,
 },
+},
+{
+["isFinish"] = false,
 ["questDone"] = 0,
 ["isComplete"] = false,
-["isFinish"] = false,
+["questReward"] = {
+["itemName"] = "Сундук с азеритовым доспехом",
+["itemLvl"] = 26,
+["quality"] = 4,
+},
 },
 {
 ["questReward"] = {
-["quantity"] = 3600,
 ["currencyID"] = 1553,
+["quantity"] = 600,
 },
 ["questDone"] = 0,
 ["isFinish"] = false,
@@ -3432,14 +3434,514 @@ SavedInstancesDB = {
 },
 },
 ["Race"] = "Ночная эльфийка",
-["LClass"] = "Монахиня",
+["BGBRating"] = {
+0,
+0,
+0,
+},
 ["RBGrating"] = 0,
 ["SoloShuffleRating"] = {
 0,
 0,
 0,
 },
-["lastbosstime"] = 1780778199,
+["lastbosstime"] = 1798634527,
+["Covenant"] = 4,
+["TimewornMythicKey"] = {
+},
+["Calling"] = {
+{
+["isCompleted"] = false,
+["title"] = "Буря в Утробе",
+["questID"] = 60455,
+["expiredTime"] = 1798689599,
+["isOnQuest"] = false,
+},
+{
+["isCompleted"] = false,
+["title"] = "Обучение в Бастионе",
+["questID"] = 60405,
+["expiredTime"] = 1798775999,
+["isOnQuest"] = false,
+},
+{
+["isCompleted"] = false,
+["title"] = "Призыв Арденвельда",
+["questID"] = 60423,
+["expiredTime"] = 1798862399,
+["isOnQuest"] = false,
+},
+["unlocked"] = true,
+},
+["ILe"] = 296.125,
+["Quests"] = {
+},
+["lastbossyell"] = "Тень Зула: Героический",
+["Paragon"] = {
+},
+["GUID"] = "Player-1615-0BB53006",
+["oRace"] = "NightElf",
+["Zone"] = "Луносвет",
+["Order"] = 50,
+["Class"] = "MONK",
+["Skills"] = {
+},
+["ILPvp"] = 296.125,
+["SpecializationIDs"] = {
+268,
+270,
+269,
+},
+["currency"] = {
+[1904] = {
+["totalEarned"] = 3510,
+["totalMax"] = 3510,
+["amount"] = 0,
+},
+[3316] = {
+["amount"] = 463,
+},
+[2777] = {
+["amount"] = 1,
+},
+[1508] = {
+["totalMax"] = 2000,
+["amount"] = 330,
+},
+[1810] = {
+["covenant"] = {
+[4] = 9,
+},
+["totalMax"] = 100,
+["amount"] = 9,
+},
+[1191] = {
+["amount"] = 0,
+},
+[3446] = {
+["totalEarned"] = 30,
+["amount"] = 30,
+},
+[3383] = {
+["amount"] = 0,
+},
+[1906] = {
+["amount"] = 0,
+},
+[2813] = {
+["totalMax"] = 8,
+["amount"] = 8,
+},
+[3259] = {
+["amount"] = 30,
+},
+[3418] = {
+["totalMax"] = 13,
+["amount"] = 0,
+},
+[2815] = {
+["amount"] = 400,
+},
+[2003] = {
+["amount"] = 2139,
+},
+[1273] = {
+["weeklyMax"] = 3,
+["totalMax"] = 6,
+["amount"] = 2,
+},
+[1813] = {
+["covenant"] = {
+[4] = 42597,
+},
+["totalMax"] = 200000,
+["amount"] = 42597,
+},
+[2245] = {
+["totalMax"] = 2000,
+["amount"] = 0,
+},
+[1718] = {
+["amount"] = 0,
+},
+[1226] = {
+["amount"] = 12160,
+},
+[3008] = {
+["totalMax"] = 2000,
+["amount"] = 0,
+},
+[1560] = {
+["amount"] = 39597,
+},
+[2533] = {
+["totalMax"] = 8,
+["amount"] = 8,
+},
+[1767] = {
+["amount"] = 15729,
+},
+[1275] = {
+["amount"] = 69,
+},
+[3392] = {
+["amount"] = 284,
+},
+[2409] = {
+["totalEarned"] = 160,
+["amount"] = 160,
+},
+[1721] = {
+["amount"] = 1,
+},
+[3363] = {
+["amount"] = 299,
+},
+[2411] = {
+["totalEarned"] = 186,
+["amount"] = 186,
+},
+[1166] = {
+["amount"] = 5830,
+},
+[3269] = {
+["totalMax"] = 8,
+["amount"] = 8,
+},
+[738] = {
+["amount"] = 2,
+},
+[2413] = {
+["amount"] = 27,
+},
+[1580] = {
+["weeklyMax"] = 2,
+["totalMax"] = 5,
+["amount"] = 5,
+},
+[1977] = {
+["amount"] = 51,
+},
+[1755] = {
+["relatedItemCount"] = 0,
+["amount"] = 18769,
+},
+[2796] = {
+["totalMax"] = 8,
+["amount"] = 8,
+},
+[1803] = {
+["amount"] = 2173,
+},
+[3400] = {
+["totalEarned"] = 1,
+["amount"] = 0,
+},
+[2650] = {
+["amount"] = 9,
+},
+[3256] = {
+["amount"] = 115,
+},
+[2912] = {
+["totalMax"] = 9,
+["amount"] = 9,
+},
+[1828] = {
+["amount"] = 21950,
+},
+[3465] = {
+["totalMax"] = 8,
+["amount"] = 6,
+},
+[1820] = {
+["totalMax"] = 100,
+["amount"] = 14,
+},
+[1719] = {
+["amount"] = 9929,
+},
+[2410] = {
+["totalEarned"] = 103,
+["amount"] = 103,
+},
+[3212] = {
+["totalEarned"] = 13,
+["totalMax"] = 40,
+["amount"] = 13,
+},
+[2914] = {
+["amount"] = 0,
+},
+[3116] = {
+["totalMax"] = 8,
+["amount"] = 8,
+},
+[3028] = {
+["relatedItemCount"] = 0,
+["amount"] = 0,
+},
+[1342] = {
+["totalMax"] = 1000,
+["amount"] = 93,
+},
+[1533] = {
+["amount"] = 915,
+},
+[3023] = {
+["totalEarned"] = 2,
+["totalMax"] = 28,
+["amount"] = 2,
+},
+[3310] = {
+["weeklyMax"] = 600,
+["amount"] = 0,
+},
+[3341] = {
+["amount"] = 0,
+},
+[1155] = {
+["totalMax"] = 300,
+["amount"] = 252,
+},
+[3278] = {
+["totalEarned"] = 15,
+["totalMax"] = 15,
+["amount"] = 15,
+},
+[3056] = {
+["amount"] = 450,
+},
+[2707] = {
+["amount"] = 0,
+},
+[1822] = {
+["covenant"] = {
+[4] = 80,
+},
+["totalMax"] = 80,
+["amount"] = 80,
+},
+[3343] = {
+["amount"] = 0,
+},
+[2803] = {
+["amount"] = 0,
+},
+[2708] = {
+["amount"] = 0,
+},
+[3405] = {
+["amount"] = 590,
+},
+[1931] = {
+["amount"] = 7485,
+},
+[2706] = {
+["amount"] = 0,
+},
+[2709] = {
+["amount"] = 0,
+},
+[3376] = {
+["weeklyMax"] = 8,
+["totalMax"] = 8,
+["amount"] = 2,
+},
+[1314] = {
+["weeklyMax"] = 20,
+["totalMax"] = 40,
+["amount"] = 0,
+},
+[1220] = {
+["amount"] = 20273,
+},
+[3345] = {
+["amount"] = 0,
+},
+[1710] = {
+["amount"] = 632,
+},
+[2774] = {
+["amount"] = 20,
+},
+[1792] = {
+["totalMax"] = 15000,
+["amount"] = 0,
+},
+[2412] = {
+["totalEarned"] = 580,
+["amount"] = 580,
+},
+[3378] = {
+["totalMax"] = 8,
+["amount"] = 8,
+},
+[824] = {
+["totalMax"] = 10000,
+["amount"] = 68,
+},
+[1602] = {
+["amount"] = 0,
+},
+[3347] = {
+["amount"] = 0,
+},
+[3379] = {
+["amount"] = 176,
+},
+[2915] = {
+["amount"] = 0,
+},
+},
+["IL"] = 296.125,
+["Warmode"] = false,
+["Show"] = "saved",
+["Level"] = 90,
+["Faction"] = "Alliance",
+["Warfront"] = {
+{
+["scenario"] = {
+false,
+false,
+},
+["boss"] = false,
+},
+{
+["scenario"] = {
+false,
+false,
+},
+["boss"] = false,
+},
+},
+["MythicKeyBest"] = {
+16,
+["threshold"] = {
+1,
+4,
+8,
+},
+["runHistory"] = {
+{
+["completionDate"] = {
+["monthDay"] = 30,
+["weekday"] = 4,
+["month"] = 12,
+["year"] = 2026,
+["hour"] = 12,
+["minute"] = 42,
+},
+["mapChallengeModeID"] = 249,
+["season"] = 2,
+["completed"] = true,
+["durationSec"] = 1910,
+["thisWeek"] = true,
+["runScore"] = 426,
+["level"] = 16,
+["name"] = "Гробница королей",
+["rewardLevel"] = 318,
+},
+},
+["ResetTime"] = 1799207999,
+["rewardWaiting"] = false,
+["lastCompletedIndex"] = 1,
+},
+["PlayedTotal"] = 9781621,
+["Arena2v2rating"] = 0,
+["lastbossyelltime"] = 1798639019,
+["MaxXP"] = 99999999,
+["lastboss"] = "Король Дазар: Эпохальный ключ",
+["MythicKey"] = {
+["level"] = 11,
+["mapID"] = 250,
+["ResetTime"] = 1799207999,
+["link"] = "|cnIQ4:|Hkeystone:180653:250:11:162:9:10:0:0|h[Ключ: Храм Сетралисс (11)]|h|r",
+},
+["Money"] = 230160033,
+["MythicPlusScore"] = 426,
+["BonusRoll"] = {
+{
+["item"] = "|cnIQ4:|Hitem:258514::::::::90:270::35:4:12801:13440:6652:12701::::::|h[Теневой шпиль Зураала]|h|r",
+["time"] = 1780595756,
+["name"] = "Престол Триумвирата: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["name"] = "Престол Триумвирата: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:151340::::::::90:270::35:4:12801:13440:41:12699::::::|h[Тень Л'уры]|h|r",
+["time"] = 1780498548,
+["costCurrencyID"] = 3418,
+},
+{
+["time"] = 1779908722,
+["name"] = "Престол Триумвирата: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:258523::::::::90:270::35:4:12801:13440:6652:12699::::::|h[Коготь Пустоты Незжара]|h|r",
+["costCurrencyID"] = 3418,
+},
+{
+["time"] = 1779907307,
+["name"] = "Престол Триумвирата: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:151308::::::::90:270::35:5:12801:13440:6652:13668:12699::::::|h[Печать благородства Эредата]|h|r",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:249337::::::::90:270::6:4:6652:13668:13335:12802::::::|h[Кольцо злобы]|h|r",
+["time"] = 1779467595,
+["name"] = "Павший король Салхадаар: Эпохальный",
+["costCurrencyID"] = 3418,
+},
+{
+["time"] = 1778698785,
+["name"] = "Пещеры Маисара: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:250258::::::::90:270::35:4:12801:13440:6652:12699::::::|h[Сосуд замученных душ]|h|r",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:251177::::::::90:270::35:6:12801:13440:6652:12667:13577:12699::::::|h[Смрадная корона тлена]|h|r",
+["time"] = 1778696370,
+["name"] = "Пещеры Маисара: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["name"] = "Яма Сарона: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:50228::::::::90:270::35:5:12801:13440:6652:13668:12699::::::|h[Имирхеймское шипастое колье]|h|r",
+["time"] = 1778098780,
+["costCurrencyID"] = 3418,
+},
+{
+["name"] = "Яма Сарона: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:50264::::::::90:270::35:6:12801:13440:6652:13534:13577:12699::::::|h[Нарукавники из пожеванной кожи]|h|r",
+["time"] = 1778096903,
+["costCurrencyID"] = 3418,
+},
+{
+["name"] = "Яма Сарона: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:50259::::::::90:270::35:4:12801:13440:6652:12699::::::|h[Нетающий кристалл льда]|h|r",
+["time"] = 1778094854,
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:49812::::::::90:270::35:5:12801:13440:6652:13668:12699::::::|h[Похищенное обручальное кольцо]|h|r",
+["time"] = 1777554731,
+["name"] = "Яма Сарона: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:49817::::::::90:270::35:5:12801:13440:6652:13577:12699::::::|h[Мохнатые поножи из кожи змея]|h|r",
+["time"] = 1777552974,
+["name"] = "Яма Сарона: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["name"] = "Химерий Неприснившийся Бог: Эпохальный",
+["item"] = "|cnIQ4:|Hitem:249348::::::::90:270::6:2:13335:13354::::::|h[Дубленый цветок из провала Альн]|h|r",
+["time"] = 1777119304,
+["costCurrencyID"] = 3418,
+},
+},
+["PlayedLevel"] = 795859,
+["LastSeen"] = 1798641439,
 ["Progress"] = {
 ["tww-free-chett-list"] = {
 ["show"] = false,
@@ -3757,15 +4259,15 @@ SavedInstancesDB = {
 ["show"] = false,
 },
 ["mn-harandar-daily-wanted"] = {
-"Удушающие лозы: 0/1",
+"Шипоклыки Дионеи: 0/1",
 ["show"] = true,
-["isFinish"] = false,
-["isComplete"] = false,
+["numFulfilled"] = 0,
 ["numRequired"] = 1,
+["isComplete"] = false,
 ["leaderboardCount"] = 1,
 ["text"] = "0/1",
 ["objectiveType"] = "item",
-["numFulfilled"] = 0,
+["isFinish"] = false,
 },
 ["mn-dungeon-quest"] = {
 ["show"] = false,
@@ -3880,10 +4382,10 @@ SavedInstancesDB = {
 [70753] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 [70723] = {
@@ -3892,7 +4394,7 @@ SavedInstancesDB = {
 [70752] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 },
@@ -4107,15 +4609,15 @@ SavedInstancesDB = {
 ["show"] = false,
 },
 ["bfa-lesser-vision"] = {
-"Темный созерцатель – убито: 0/6",
+"Врата Бездны уничтожены: 0/3",
 ["show"] = true,
-["isFinish"] = false,
-["isComplete"] = false,
-["numRequired"] = 6,
-["leaderboardCount"] = 1,
-["text"] = "0/6",
-["objectiveType"] = "monster",
 ["numFulfilled"] = 0,
+["numRequired"] = 3,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["text"] = "0/3",
+["objectiveType"] = "monster",
+["isFinish"] = false,
 },
 ["great-vault-world"] = {
 ["unlocked"] = true,
@@ -4137,7 +4639,15 @@ SavedInstancesDB = {
 ["show"] = true,
 },
 ["mn-purging-the-vaults"] = {
-["show"] = false,
+"Выполняйте задачи в хранилищах Атал'Утека (0%)",
+["show"] = true,
+["numFulfilled"] = 0,
+["numRequired"] = 100,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["isFinish"] = false,
 },
 ["df-siege-on-dragonbane-keep"] = {
 ["show"] = false,
@@ -4152,7 +4662,15 @@ SavedInstancesDB = {
 ["show"] = false,
 },
 ["mn-turn-back-the-surge"] = {
-["show"] = false,
+"Победите врага в проклятом натиске: 0/3",
+["show"] = true,
+["numFulfilled"] = 0,
+["numRequired"] = 3,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["text"] = "0/3",
+["objectiveType"] = "monster",
+["isFinish"] = false,
 },
 ["mn-prey-nightmare"] = {
 [91265] = {
@@ -4378,7 +4896,7 @@ SavedInstancesDB = {
 ["show"] = false,
 },
 ["sl-covenant-assault"] = {
-"Поговорите с лордом Герном: 0/1",
+"Поговорите с Дрекой у ворот цитадели Вечных Мук: 0/1",
 ["show"] = true,
 ["isFinish"] = false,
 ["isComplete"] = false,
@@ -4538,6 +5056,9 @@ SavedInstancesDB = {
 ["delvers-bounty"] = {
 ["show"] = false,
 },
+["tww-the-call-of-the-worldsoul"] = {
+["show"] = false,
+},
 ["tww-s3-weekly-cache"] = {
 ["show"] = true,
 [91175] = {
@@ -4551,43 +5072,6 @@ SavedInstancesDB = {
 },
 [91178] = {
 ["show"] = false,
-},
-},
-["bfa-nzoth-assault"] = {
-["show"] = true,
-[55350] = {
-"Заставьте аматетов отступить (0%)",
-["show"] = true,
-["isComplete"] = false,
-["leaderboardCount"] = 1,
-["numRequired"] = 100,
-["isFinish"] = false,
-["text"] = "0%",
-["objectiveType"] = "progressbar",
-["numFulfilled"] = 0,
-},
-[57728] = {
-["show"] = false,
-},
-[56308] = {
-["show"] = false,
-},
-[57157] = {
-["show"] = false,
-},
-[57008] = {
-["show"] = false,
-},
-[56064] = {
-"Устраните порчу Н'Зота (0%)",
-["show"] = true,
-["isComplete"] = false,
-["leaderboardCount"] = 1,
-["numRequired"] = 100,
-["isFinish"] = false,
-["text"] = "0%",
-["objectiveType"] = "progressbar",
-["numFulfilled"] = 0,
 },
 },
 ["tww-reduce-reuse-resell"] = {
@@ -4614,8 +5098,42 @@ SavedInstancesDB = {
 ["show"] = false,
 },
 },
-["tww-the-call-of-the-worldsoul"] = {
+["bfa-nzoth-assault"] = {
+["show"] = true,
+[55350] = {
 ["show"] = false,
+},
+[57728] = {
+"Рой богомолов прорежен (0%)",
+["show"] = true,
+["numFulfilled"] = 0,
+["numRequired"] = 100,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["isFinish"] = false,
+},
+[56308] = {
+["show"] = false,
+},
+[57157] = {
+"Отразите нападение армии Н'Зота (0%)",
+["show"] = true,
+["numFulfilled"] = 0,
+["numRequired"] = 100,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["isFinish"] = false,
+},
+[57008] = {
+["show"] = false,
+},
+[56064] = {
+["show"] = false,
+},
 },
 ["df-the-superbloom"] = {
 ["show"] = false,
@@ -4747,7 +5265,16 @@ SavedInstancesDB = {
 },
 },
 ["mn-stormarion-assault"] = {
-["show"] = false,
+"Пройдите событие \"Атака на Штормарион\" (0%)",
+"Активируйте оборонительную позицию: 0/1 (необязательно)",
+["show"] = true,
+["numFulfilled"] = 0,
+["numRequired"] = 100,
+["isComplete"] = false,
+["leaderboardCount"] = 2,
+["text"] = "0% 0/1",
+["objectiveType"] = "progressbar",
+["isFinish"] = false,
 },
 ["tww-pvp-weekly"] = {
 ["show"] = false,
@@ -4789,478 +5316,9 @@ SavedInstancesDB = {
 ["show"] = false,
 },
 },
-["Money"] = 235031557,
-["Calling"] = {
-{
-["isCompleted"] = false,
-["title"] = "Испытания Ревендрета",
-["questID"] = 60449,
-["expiredTime"] = 1798430399,
-["isOnQuest"] = false,
-},
-{
-["isCompleted"] = false,
-["title"] = "Обучение войск",
-["questID"] = 60408,
-["expiredTime"] = 1798516799,
-["isOnQuest"] = false,
-},
-{
-["isCompleted"] = false,
-["title"] = "Призыв Бастиона",
-["questID"] = 60426,
-["expiredTime"] = 1798603199,
-["isOnQuest"] = false,
-},
-["unlocked"] = true,
-},
-["Show"] = "saved",
-["TimewornMythicKey"] = {
-},
-["Faction"] = "Alliance",
-["ILe"] = 289.125,
-["Quests"] = {
-},
-["GUID"] = "Player-1615-0BB53006",
-["Paragon"] = {
-},
-["WeeklyResetTime"] = 1798603199,
-["LastSeen"] = 1798409587,
-["Order"] = 50,
-["Class"] = "MONK",
-["Skills"] = {
-},
-["ILPvp"] = 289.9375,
-["Covenant"] = 4,
-["currency"] = {
-[1904] = {
-["totalEarned"] = 3510,
-["amount"] = 0,
-["totalMax"] = 3510,
-},
-[3316] = {
-["amount"] = 463,
-},
-[2650] = {
-["amount"] = 9,
-},
-[1508] = {
-["totalMax"] = 2000,
-["amount"] = 330,
-},
-[1810] = {
-["covenant"] = {
-[4] = 9,
-},
-["amount"] = 9,
-["totalMax"] = 100,
-},
-[1191] = {
-["amount"] = 0,
-},
-[3383] = {
-["amount"] = 0,
-},
-[1906] = {
-["amount"] = 0,
-},
-[2813] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[1828] = {
-["amount"] = 21950,
-},
-[3418] = {
-["amount"] = 0,
-["totalMax"] = 12,
-},
-[2815] = {
-["amount"] = 400,
-},
-[2003] = {
-["amount"] = 2139,
-},
-[1273] = {
-["weeklyMax"] = 3,
-["totalMax"] = 6,
-["amount"] = 2,
-},
-[1813] = {
-["covenant"] = {
-[4] = 42597,
-},
-["amount"] = 42597,
-["totalMax"] = 200000,
-},
-[2245] = {
-["totalMax"] = 2000,
-["amount"] = 0,
-},
-[1718] = {
-["amount"] = 0,
-},
-[1226] = {
-["amount"] = 12160,
-},
-[3008] = {
-["totalMax"] = 2000,
-["amount"] = 0,
-},
-[1560] = {
-["amount"] = 39597,
-},
-[2533] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[824] = {
-["totalMax"] = 10000,
-["amount"] = 68,
-},
-[1275] = {
-["amount"] = 69,
-},
-[3392] = {
-["amount"] = 284,
-},
-[2409] = {
-["totalEarned"] = 160,
-["amount"] = 160,
-},
-[2410] = {
-["totalEarned"] = 103,
-["amount"] = 103,
-},
-[3363] = {
-["amount"] = 299,
-},
-[2411] = {
-["totalEarned"] = 186,
-["amount"] = 186,
-},
-[1166] = {
-["amount"] = 5830,
-},
-[3269] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[738] = {
-["amount"] = 2,
-},
-[1977] = {
-["amount"] = 51,
-},
-[2413] = {
-["amount"] = 27,
-},
-[3278] = {
-["totalEarned"] = 15,
-["amount"] = 15,
-["totalMax"] = 15,
-},
-[1580] = {
-["weeklyMax"] = 2,
-["totalMax"] = 5,
-["amount"] = 5,
-},
-[1342] = {
-["totalMax"] = 1000,
-["amount"] = 93,
-},
-[1755] = {
-["amount"] = 18769,
-["relatedItemCount"] = 0,
-},
-[1533] = {
-["amount"] = 915,
-},
-[1803] = {
-["amount"] = 2173,
-},
-[3400] = {
-["totalEarned"] = 1,
-["amount"] = 0,
-},
-[3310] = {
-["weeklyMax"] = 600,
-["amount"] = 0,
-},
-[2777] = {
-["amount"] = 1,
-},
-[3256] = {
-["amount"] = 115,
-},
-[2706] = {
-["amount"] = 0,
-},
-[2915] = {
-["amount"] = 0,
-},
-[3465] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[3116] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[3259] = {
-["amount"] = 30,
-},
-[2912] = {
-["totalMax"] = 9,
-["amount"] = 9,
-},
-[3212] = {
-["totalEarned"] = 13,
-["amount"] = 13,
-["totalMax"] = 40,
-},
-[1719] = {
-["amount"] = 9929,
-},
-[1767] = {
-["amount"] = 15729,
-},
-[2796] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[1721] = {
-["amount"] = 1,
-},
-[1710] = {
-["amount"] = 632,
-},
-[2412] = {
-["totalEarned"] = 580,
-["amount"] = 580,
-},
-[3341] = {
-["amount"] = 0,
-},
-[3405] = {
-["amount"] = 590,
-},
-[1155] = {
-["totalMax"] = 300,
-["amount"] = 252,
-},
-[2707] = {
-["amount"] = 0,
-},
-[1822] = {
-["covenant"] = {
-[4] = 80,
-},
-["amount"] = 80,
-["totalMax"] = 80,
-},
-[3056] = {
-["amount"] = 450,
-},
-[2803] = {
-["amount"] = 0,
-},
-[2708] = {
-["amount"] = 0,
-},
-[1931] = {
-["amount"] = 7485,
-},
-[1820] = {
-["totalMax"] = 100,
-["amount"] = 14,
-},
-[2914] = {
-["amount"] = 0,
-},
-[2709] = {
-["amount"] = 0,
-},
-[3376] = {
-["weeklyMax"] = 8,
-["totalMax"] = 8,
-["amount"] = 2,
-},
-[3023] = {
-["totalEarned"] = 2,
-["amount"] = 2,
-["totalMax"] = 28,
-},
-[1220] = {
-["amount"] = 20273,
-},
-[3345] = {
-["amount"] = 0,
-},
-[3028] = {
-["amount"] = 0,
-["relatedItemCount"] = 0,
-},
-[1792] = {
-["totalMax"] = 15000,
-["amount"] = 0,
-},
-[1314] = {
-["weeklyMax"] = 20,
-["totalMax"] = 40,
-["amount"] = 0,
-},
-[3378] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[3343] = {
-["amount"] = 0,
-},
-[1602] = {
-["amount"] = 0,
-},
-[3347] = {
-["amount"] = 0,
-},
-[3379] = {
-["amount"] = 176,
-},
-[2774] = {
-["amount"] = 20,
-},
-},
-["SpecializationIDs"] = {
-268,
-270,
-269,
-},
-["Warmode"] = false,
-["IL"] = 289.9375,
-["Level"] = 90,
-["Warfront"] = {
-{
-["scenario"] = {
-false,
-false,
-},
-["boss"] = false,
-},
-{
-["scenario"] = {
-false,
-false,
-},
-["boss"] = false,
-},
-},
-["MythicKeyBest"] = {
-["threshold"] = {
-1,
-4,
-8,
-},
-["ResetTime"] = 1798603199,
-["rewardWaiting"] = false,
-},
-["PlayedTotal"] = 9762754,
-["Arena2v2rating"] = 0,
-["lastbossyelltime"] = 1780778200,
-["MaxXP"] = 99999999,
-["lastboss"] = "Высший мудрец Вирикс: Эпохальный ключ",
-["MythicKey"] = {
-},
-["MythicPlusScore"] = 0,
-["BonusRoll"] = {
-{
-["name"] = "Престол Триумвирата: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:258514::::::::90:270::35:4:12801:13440:6652:12701::::::|h[Теневой шпиль Зураала]|h|r",
-["time"] = 1780595756,
-["costCurrencyID"] = 3418,
-},
-{
-["time"] = 1780498548,
-["name"] = "Престол Триумвирата: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:151340::::::::90:270::35:4:12801:13440:41:12699::::::|h[Тень Л'уры]|h|r",
-["costCurrencyID"] = 3418,
-},
-{
-["item"] = "|cnIQ4:|Hitem:258523::::::::90:270::35:4:12801:13440:6652:12699::::::|h[Коготь Пустоты Незжара]|h|r",
-["time"] = 1779908722,
-["name"] = "Престол Триумвирата: Эпохальный ключ",
-["costCurrencyID"] = 3418,
-},
-{
-["item"] = "|cnIQ4:|Hitem:151308::::::::90:270::35:5:12801:13440:6652:13668:12699::::::|h[Печать благородства Эредата]|h|r",
-["time"] = 1779907307,
-["name"] = "Престол Триумвирата: Эпохальный ключ",
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Павший король Салхадаар: Эпохальный",
-["item"] = "|cnIQ4:|Hitem:249337::::::::90:270::6:4:6652:13668:13335:12802::::::|h[Кольцо злобы]|h|r",
-["time"] = 1779467595,
-["costCurrencyID"] = 3418,
-},
-{
-["item"] = "|cnIQ4:|Hitem:250258::::::::90:270::35:4:12801:13440:6652:12699::::::|h[Сосуд замученных душ]|h|r",
-["time"] = 1778698785,
-["name"] = "Пещеры Маисара: Эпохальный ключ",
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Пещеры Маисара: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251177::::::::90:270::35:6:12801:13440:6652:12667:13577:12699::::::|h[Смрадная корона тлена]|h|r",
-["time"] = 1778696370,
-["costCurrencyID"] = 3418,
-},
-{
-["time"] = 1778098780,
-["name"] = "Яма Сарона: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:50228::::::::90:270::35:5:12801:13440:6652:13668:12699::::::|h[Имирхеймское шипастое колье]|h|r",
-["costCurrencyID"] = 3418,
-},
-{
-["time"] = 1778096903,
-["name"] = "Яма Сарона: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:50264::::::::90:270::35:6:12801:13440:6652:13534:13577:12699::::::|h[Нарукавники из пожеванной кожи]|h|r",
-["costCurrencyID"] = 3418,
-},
-{
-["time"] = 1778094854,
-["name"] = "Яма Сарона: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:50259::::::::90:270::35:4:12801:13440:6652:12699::::::|h[Нетающий кристалл льда]|h|r",
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Яма Сарона: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:49812::::::::90:270::35:5:12801:13440:6652:13668:12699::::::|h[Похищенное обручальное кольцо]|h|r",
-["time"] = 1777554731,
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Яма Сарона: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:49817::::::::90:270::35:5:12801:13440:6652:13577:12699::::::|h[Мохнатые поножи из кожи змея]|h|r",
-["time"] = 1777552974,
-["costCurrencyID"] = 3418,
-},
-{
-["time"] = 1777119304,
-["name"] = "Химерий Неприснившийся Бог: Эпохальный",
-["item"] = "|cnIQ4:|Hitem:249348::::::::90:270::6:2:13335:13354::::::|h[Дубленый цветок из провала Альн]|h|r",
-["costCurrencyID"] = 3418,
-},
-},
-["PlayedLevel"] = 776992,
-["oRace"] = "NightElf",
-["Zone"] = "Луносвет",
-["DailyResetTime"] = 1798430399,
-["lastbossyell"] = "Высший мудрец Вирикс: Эпохальный ключ",
-["BGBRating"] = {
-0,
-0,
-0,
-},
+["DailyResetTime"] = 1798689599,
+["WeeklyResetTime"] = 1799207999,
+["LClass"] = "Монахиня",
 },
 ["Дракобес - Свежеватель Душ"] = {
 ["Arena3v3rating"] = 0,
@@ -5563,10 +5621,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 [70723] = {
@@ -5575,7 +5633,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 },
@@ -5939,7 +5997,7 @@ false,
 ["MythicKey"] = {
 },
 ["Warmode"] = false,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Level"] = 80,
 ["XP"] = 0,
 ["Warfront"] = {
@@ -5960,7 +6018,7 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["PlayedTotal"] = 921272,
 ["Arena2v2rating"] = 0,
@@ -5974,24 +6032,24 @@ false,
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798430399,
+["expiredTime"] = 1798689599,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798516799,
+["expiredTime"] = 1798775999,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798603199,
+["expiredTime"] = 1798862399,
 },
 ["unlocked"] = true,
 },
 ["Order"] = 50,
 ["MaxXP"] = 403725,
 ["MythicPlusScore"] = 0,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["PlayedLevel"] = 4868,
 ["GUID"] = "Player-1604-0F4AC394",
 ["Covenant"] = 0,
@@ -6009,13 +6067,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -6029,13 +6087,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -6341,10 +6399,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 [70723] = {
@@ -6353,7 +6411,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 },
@@ -6674,16 +6732,16 @@ false,
 ["ILPvp"] = 123.5,
 ["LastSeen"] = 1772545389,
 ["currency"] = {
-[2912] = {
-["totalMax"] = 9,
-["amount"] = 9,
+[1220] = {
+["amount"] = 2368,
 },
 [2813] = {
 ["totalMax"] = 8,
 ["amount"] = 8,
 },
-[3107] = {
-["amount"] = 0,
+[2912] = {
+["totalMax"] = 9,
+["amount"] = 9,
 },
 [824] = {
 ["totalMax"] = 10000,
@@ -6731,8 +6789,8 @@ false,
 ["totalMax"] = 15,
 ["amount"] = 15,
 },
-[1220] = {
-["amount"] = 2368,
+[3107] = {
+["amount"] = 0,
 },
 },
 ["oRace"] = "BloodElf",
@@ -6761,7 +6819,7 @@ false,
 ["Money"] = 117412988,
 ["GUID"] = "Player-1604-0AA089D9",
 ["Order"] = 50,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["MythicPlusScore"] = 0,
 ["MaxXP"] = 403725,
 ["PlayedLevel"] = 70,
@@ -6772,14 +6830,14 @@ false,
 251,
 252,
 },
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["MythicKeyBest"] = {
 ["threshold"] = {
 1,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["LClass"] = "Рыцарь смерти",
 },
@@ -6792,13 +6850,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -6812,13 +6870,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -7124,10 +7182,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 [70723] = {
@@ -7136,7 +7194,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 },
@@ -7569,11 +7627,12 @@ false,
 [1560] = {
 ["amount"] = 3,
 },
+[1820] = {
+["totalMax"] = 100,
+["amount"] = 3,
+},
 [2009] = {
 ["amount"] = 38086,
-},
-[2915] = {
-["amount"] = 0,
 },
 [1977] = {
 ["amount"] = 16,
@@ -7609,9 +7668,8 @@ false,
 [3109] = {
 ["amount"] = 0,
 },
-[1820] = {
-["totalMax"] = 100,
-["amount"] = 3,
+[2915] = {
+["amount"] = 0,
 },
 [1931] = {
 ["amount"] = 1579,
@@ -7640,7 +7698,7 @@ false,
 ["MythicKey"] = {
 },
 ["Warmode"] = false,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Level"] = 80,
 ["XP"] = 0,
 ["Warfront"] = {
@@ -7661,7 +7719,7 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["PlayedTotal"] = 5939187,
 ["Arena2v2rating"] = 0,
@@ -7675,24 +7733,24 @@ false,
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798430399,
+["expiredTime"] = 1798689599,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798516799,
+["expiredTime"] = 1798775999,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798603199,
+["expiredTime"] = 1798862399,
 },
 ["unlocked"] = true,
 },
 ["Order"] = 50,
 ["MaxXP"] = 403725,
 ["MythicPlusScore"] = 3449,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["PlayedLevel"] = 1802017,
 ["GUID"] = "Player-1604-0AA824D2",
 ["Covenant"] = 1,
@@ -8132,10 +8190,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 [70723] = {
@@ -8144,7 +8202,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 },
@@ -8683,18 +8741,24 @@ false,
 ["tww-urge-to-surge"] = {
 ["show"] = false,
 },
-["tww-s3-weekly-cache"] = {
-["show"] = true,
-[91175] = {
+["bfa-nzoth-assault"] = {
+["show"] = false,
+[55350] = {
 ["show"] = false,
 },
-[91176] = {
+[56064] = {
 ["show"] = false,
 },
-[91177] = {
+[56308] = {
 ["show"] = false,
 },
-[91178] = {
+[57157] = {
+["show"] = false,
+},
+[57008] = {
+["show"] = false,
+},
+[57728] = {
 ["show"] = false,
 },
 },
@@ -8791,29 +8855,23 @@ false,
 ["df-the-superbloom"] = {
 ["show"] = false,
 },
-["bfa-nzoth-assault"] = {
-["show"] = false,
-[55350] = {
-["show"] = false,
-},
-[56064] = {
-["show"] = false,
-},
-[56308] = {
-["show"] = false,
-},
-[57157] = {
-["show"] = false,
-},
-[57008] = {
-["show"] = false,
-},
-[57728] = {
-["show"] = false,
-},
-},
 ["tww-the-call-of-the-worldsoul"] = {
 ["show"] = false,
+},
+["tww-s3-weekly-cache"] = {
+["show"] = true,
+[91175] = {
+["show"] = false,
+},
+[91176] = {
+["show"] = false,
+},
+[91177] = {
+["show"] = false,
+},
+[91178] = {
+["show"] = false,
+},
 },
 ["sl-return-lost-souls"] = {
 ["show"] = false,
@@ -9012,7 +9070,7 @@ false,
 },
 ["Covenant"] = 0,
 ["Warmode"] = false,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Level"] = 10,
 ["XP"] = 435,
 ["PlayedTotal"] = 356,
@@ -9026,7 +9084,7 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["MaxXP"] = 10590,
 ["Money"] = 10000,
@@ -9042,7 +9100,7 @@ false,
 ["Order"] = 50,
 ["PlayedLevel"] = 356,
 ["GUID"] = "Player-1615-0BB57F36",
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["Skills"] = {
 },
 ["Calling"] = {
@@ -9058,13 +9116,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -9078,13 +9136,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -9111,7 +9169,7 @@ false,
 },
 ["Paragon"] = {
 },
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["Zone"] = "Дорногал",
 ["Order"] = 50,
 ["Class"] = "WARLOCK",
@@ -9219,7 +9277,7 @@ false,
 },
 ["oRace"] = "BloodElf",
 ["Warmode"] = false,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Level"] = 80,
 ["XP"] = 0,
 ["Warfront"] = {
@@ -9520,10 +9578,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 [70723] = {
@@ -9532,7 +9590,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 },
@@ -9862,7 +9920,7 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["IL"] = 118.5,
 ["Skills"] = {
@@ -9879,13 +9937,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -9899,13 +9957,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -10211,10 +10269,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 [70723] = {
@@ -10223,7 +10281,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 },
@@ -10619,7 +10677,7 @@ false,
 ["MythicKey"] = {
 },
 ["Warmode"] = false,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Level"] = 80,
 ["XP"] = 0,
 ["Warfront"] = {
@@ -10640,7 +10698,7 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["PlayedTotal"] = 1311493,
 ["Arena2v2rating"] = 0,
@@ -10655,7 +10713,7 @@ false,
 ["Order"] = 50,
 ["MaxXP"] = 403725,
 ["MythicPlusScore"] = 0,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["PlayedLevel"] = 90,
 ["GUID"] = "Player-1604-0AA6A2F6",
 ["Covenant"] = 1,
@@ -10673,13 +10731,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -10693,13 +10751,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -11005,10 +11063,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 [70723] = {
@@ -11017,7 +11075,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 },
@@ -11415,10 +11473,10 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["Warmode"] = true,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Level"] = 80,
 ["XP"] = 0,
 ["Warfront"] = {
@@ -11448,7 +11506,7 @@ false,
 ["Order"] = 50,
 ["MaxXP"] = 403725,
 ["MythicPlusScore"] = 0,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["PlayedLevel"] = 768,
 ["GUID"] = "Player-1604-0AA7EEAA",
 ["Covenant"] = 1,
@@ -11459,20 +11517,23 @@ false,
 },
 ["Топмэн - Свежеватель Душ"] = {
 ["Arena3v3rating"] = 0,
-["isResting"] = true,
+["isResting"] = false,
 ["Emissary"] = {
 [6] = {
 ["unlocked"] = true,
 ["days"] = {
 {
+["questReward"] = {
+["money"] = 606600,
+},
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -11485,14 +11546,17 @@ false,
 ["unlocked"] = true,
 ["days"] = {
 {
+["questReward"] = {
+["money"] = 2000000,
+},
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -11505,10 +11569,12 @@ false,
 ["Race"] = "Эльф крови",
 ["BGBRating"] = {
 [3] = 0,
+[2] = 0,
 },
 ["RBGrating"] = 0,
 ["SoloShuffleRating"] = {
 [3] = 0,
+[2] = 0,
 },
 ["Show"] = "saved",
 ["TimewornMythicKey"] = {
@@ -11519,8 +11585,10 @@ false,
 },
 ["Paragon"] = {
 },
-["IL"] = 118.5,
+["IL"] = 79.875,
 ["Zone"] = "Дорногал",
+["Order"] = 50,
+["Class"] = "MAGE",
 ["Progress"] = {
 ["tww-free-chett-list"] = {
 ["show"] = false,
@@ -11537,6 +11605,99 @@ false,
 ["show"] = false,
 },
 [78428] = {
+["show"] = false,
+},
+},
+["mn-prey-normal"] = {
+[91110] = {
+["show"] = false,
+},
+[91112] = {
+["show"] = false,
+},
+[91114] = {
+["show"] = false,
+},
+[91116] = {
+["show"] = false,
+},
+[91118] = {
+["show"] = false,
+},
+[91120] = {
+["show"] = false,
+},
+[91122] = {
+["show"] = false,
+},
+[91124] = {
+["show"] = false,
+},
+[91095] = {
+["show"] = false,
+},
+[91097] = {
+["show"] = false,
+},
+[91099] = {
+["show"] = false,
+},
+[91101] = {
+["show"] = false,
+},
+[91103] = {
+["show"] = false,
+},
+[91105] = {
+["show"] = false,
+},
+[91107] = {
+["show"] = false,
+},
+[91109] = {
+["show"] = false,
+},
+[91111] = {
+["show"] = false,
+},
+[91113] = {
+["show"] = false,
+},
+[91115] = {
+["show"] = false,
+},
+[91117] = {
+["show"] = false,
+},
+[91119] = {
+["show"] = false,
+},
+[91121] = {
+["show"] = false,
+},
+[91123] = {
+["show"] = false,
+},
+["show"] = true,
+[91098] = {
+["show"] = false,
+},
+[91100] = {
+["show"] = false,
+},
+[91102] = {
+["show"] = false,
+},
+[91104] = {
+["show"] = false,
+},
+[91106] = {
+["show"] = false,
+},
+[91108] = {
+["show"] = false,
+},
+[91096] = {
 ["show"] = false,
 },
 },
@@ -11650,10 +11811,57 @@ false,
 },
 },
 ["df-blooming-dreamseeds"] = {
-["show"] = false,
+"Посадите семена Сна: 0/3",
+["show"] = true,
+["isFinish"] = false,
+["isComplete"] = false,
+["numRequired"] = 3,
+["leaderboardCount"] = 1,
+["text"] = "0/3",
+["objectiveType"] = "monster",
+["numFulfilled"] = 0,
 },
 ["call-to-battle"] = {
 ["show"] = false,
+},
+["mn-preparing-for-battle"] = {
+["show"] = false,
+},
+["mn-thalassian-treatise"] = {
+[95127] = {
+["show"] = false,
+},
+[95128] = {
+["show"] = false,
+},
+[95129] = {
+["show"] = false,
+},
+[95130] = {
+["show"] = false,
+},
+[95131] = {
+["show"] = false,
+},
+[95133] = {
+["show"] = false,
+},
+[95134] = {
+["show"] = false,
+},
+["show"] = true,
+[95136] = {
+["show"] = false,
+},
+[95137] = {
+["show"] = false,
+},
+[95138] = {
+["show"] = false,
+},
+[95135] = {
+["show"] = false,
+},
 },
 ["df-a-worthy-ally-loamm-niffen"] = {
 ["show"] = false,
@@ -11686,6 +11894,12 @@ false,
 ["show"] = true,
 },
 ["tww-gearing-up-for-trouble"] = {
+["show"] = false,
+},
+["mn-harandar-daily-wanted"] = {
+["show"] = false,
+},
+["mn-dungeon-quest"] = {
 ["show"] = false,
 },
 ["call-to-delves"] = {
@@ -11798,10 +12012,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 [70723] = {
@@ -11810,14 +12024,31 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 },
 ["sl-shaping-fate"] = {
-["show"] = false,
+"Помешайте Тюремщику (0%)",
+["show"] = true,
+["isFinish"] = false,
+["isComplete"] = false,
+["numRequired"] = 100,
+["leaderboardCount"] = 1,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["numFulfilled"] = 0,
 },
 ["df-trial-of-flood"] = {
+["show"] = false,
+},
+["mn-sparks-of-war"] = {
+["show"] = false,
+},
+["sl-patterns-within-patterns"] = {
+["show"] = false,
+},
+["mn-void-assaults"] = {
 ["show"] = false,
 },
 ["tww-chett-list"] = {
@@ -11866,10 +12097,59 @@ false,
 ["show"] = false,
 },
 ["tww-ecological-succession"] = {
-["show"] = false,
+"Помогите \"Оазису\" (0%)",
+"Выполните повторяющиеся задания: 0/1 (необязательно)",
+"Верните аниму, похищенную пожирателями: 0/1 (необязательно)",
+["show"] = true,
+["isFinish"] = false,
+["isComplete"] = false,
+["numRequired"] = 100,
+["leaderboardCount"] = 3,
+["text"] = "0% 0/1 0/1",
+["objectiveType"] = "progressbar",
+["numFulfilled"] = 0,
 },
 ["df-time-rift"] = {
 ["show"] = false,
+},
+["mn-special-assignments"] = {
+[93013] = {
+["show"] = false,
+},
+[92145] = {
+["show"] = false,
+},
+[93438] = {
+["show"] = false,
+},
+[93244] = {
+["show"] = false,
+},
+["show"] = true,
+[92063] = {
+["show"] = false,
+},
+[92139] = {
+["show"] = false,
+},
+[91390] = {
+["show"] = false,
+},
+[91796] = {
+["show"] = false,
+},
+},
+["df-grand-hunt"] = {
+["show"] = true,
+[70906] = {
+["show"] = false,
+},
+[71137] = {
+["show"] = false,
+},
+[71136] = {
+["show"] = false,
+},
 },
 ["tww-nightfall-daily"] = {
 [87475] = {
@@ -11898,6 +12178,9 @@ false,
 ["emissary-of-war"] = {
 ["show"] = false,
 },
+["df-the-superbloom"] = {
+["show"] = false,
+},
 ["bfa-lesser-vision"] = {
 ["show"] = false,
 },
@@ -11920,35 +12203,250 @@ false,
 },
 ["show"] = true,
 },
+["mn-purging-the-vaults"] = {
+["show"] = false,
+},
 ["df-a-worthy-ally-dream-wardens"] = {
 ["show"] = false,
 },
+["mn-prey-nightmare"] = {
+[91265] = {
+["show"] = false,
+},
+[91267] = {
+["show"] = false,
+},
+[91269] = {
+["show"] = false,
+},
+[91211] = {
+["show"] = false,
+},
+[91213] = {
+["show"] = false,
+},
+[91215] = {
+["show"] = false,
+},
+[91217] = {
+["show"] = false,
+},
+[91219] = {
+["show"] = false,
+},
+[91221] = {
+["show"] = false,
+},
+[91223] = {
+["show"] = false,
+},
+[91256] = {
+["show"] = false,
+},
+[91258] = {
+["show"] = false,
+},
+[91260] = {
+["show"] = false,
+},
+[91262] = {
+["show"] = false,
+},
+[91264] = {
+["show"] = false,
+},
+[91266] = {
+["show"] = false,
+},
+[91268] = {
+["show"] = false,
+},
+[91239] = {
+["show"] = false,
+},
+[91241] = {
+["show"] = false,
+},
+[91225] = {
+["show"] = false,
+},
+[91227] = {
+["show"] = false,
+},
+[91229] = {
+["show"] = false,
+},
+[91231] = {
+["show"] = false,
+},
+["show"] = true,
+[91233] = {
+["show"] = false,
+},
+[91235] = {
+["show"] = false,
+},
+[91257] = {
+["show"] = false,
+},
+[91259] = {
+["show"] = false,
+},
+[91261] = {
+["show"] = false,
+},
+[91263] = {
+["show"] = false,
+},
+[91237] = {
+["show"] = false,
+},
+},
+["mn-research-console-exploring-the-void"] = {
+["show"] = false,
+},
+["mn-meta-quest"] = {
+["show"] = false,
+},
+["mn-turn-back-the-surge"] = {
+["show"] = false,
+},
+["mn-saltherils-haven"] = {
+[92004] = {
+["show"] = false,
+},
+[91973] = {
+["show"] = false,
+},
+[91977] = {
+["show"] = false,
+},
+[91985] = {
+["show"] = false,
+},
+[91989] = {
+["show"] = false,
+},
+[91993] = {
+["show"] = false,
+},
+[91997] = {
+["show"] = false,
+},
+[92001] = {
+["show"] = false,
+},
+[92005] = {
+["show"] = false,
+},
+[91974] = {
+["show"] = false,
+},
+[91978] = {
+["show"] = false,
+},
+[89277] = {
+["show"] = false,
+},
+[91990] = {
+["show"] = false,
+},
+[91994] = {
+["show"] = false,
+},
+[92002] = {
+["show"] = false,
+},
+[92006] = {
+["show"] = false,
+},
+[91971] = {
+["show"] = false,
+},
+[91975] = {
+["show"] = false,
+},
+[91979] = {
+["show"] = false,
+},
+[91983] = {
+["show"] = false,
+},
+[91987] = {
+["show"] = false,
+},
+[91991] = {
+["show"] = false,
+},
+[91995] = {
+["show"] = false,
+},
+[91999] = {
+["show"] = false,
+},
+[92003] = {
+["show"] = false,
+},
+[92007] = {
+["show"] = false,
+},
+[89278] = {
+["show"] = false,
+},
+[91976] = {
+["show"] = false,
+},
+[91972] = {
+["show"] = false,
+},
+["show"] = true,
+[91986] = {
+["show"] = false,
+},
+[91984] = {
+["show"] = false,
+},
+[91988] = {
+["show"] = false,
+},
+[91992] = {
+["show"] = false,
+},
+[91996] = {
+["show"] = false,
+},
+[92000] = {
+["show"] = false,
+},
+[89276] = {
+["show"] = false,
+},
+},
+["mn-abundant-offerings"] = {
+["show"] = false,
+},
 ["tww-rollin-down-in-the-deeps"] = {
+["show"] = false,
+},
+["mn-fortify-the-runestones"] = {
+["show"] = false,
+},
+["mn-saltherils-soiree"] = {
 ["show"] = false,
 },
 ["sl-replenish-the-reservoir"] = {
 ["show"] = false,
 },
 ["tww-more-than-just-a-phase"] = {
-["show"] = false,
-},
-["df-sparks-of-life"] = {
-["show"] = false,
-},
-["sl-covenant-assault"] = {
-["show"] = false,
-},
-["tww-archives"] = {
-["show"] = false,
-},
-["sl-patterns-within-patterns"] = {
-["show"] = false,
-},
-["df-trial-of-elements"] = {
-["show"] = false,
-},
-["df-siege-on-dragonbane-keep"] = {
-["show"] = false,
+"Выполните задачи с фазовыми переходами (0%)",
+["show"] = true,
+["isFinish"] = false,
+["isComplete"] = false,
+["numRequired"] = 100,
+["leaderboardCount"] = 1,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["numFulfilled"] = 0,
 },
 ["df-researchers-under-fire"] = {
 ["show"] = true,
@@ -11964,6 +12462,189 @@ false,
 [75627] = {
 ["show"] = false,
 },
+},
+["sl-covenant-assault"] = {
+["show"] = false,
+},
+["df-sparks-of-life"] = {
+["show"] = false,
+},
+["tww-services-requested"] = {
+[82992] = {
+["show"] = false,
+},
+[82965] = {
+["show"] = false,
+},
+[84085] = {
+["show"] = false,
+},
+[83097] = {
+["show"] = false,
+},
+[82962] = {
+["show"] = false,
+},
+[83103] = {
+["show"] = false,
+},
+[83105] = {
+["show"] = false,
+},
+[84130] = {
+["show"] = false,
+},
+[84132] = {
+["show"] = false,
+},
+[82970] = {
+["show"] = false,
+},
+[82958] = {
+["show"] = false,
+},
+[83098] = {
+["show"] = false,
+},
+[82993] = {
+["show"] = false,
+},
+[83106] = {
+["show"] = false,
+},
+[83104] = {
+["show"] = false,
+},
+[84084] = {
+["show"] = false,
+},
+[84086] = {
+["show"] = false,
+},
+[82916] = {
+["show"] = false,
+},
+["show"] = true,
+[83100] = {
+["show"] = false,
+},
+[83102] = {
+["show"] = false,
+},
+[84127] = {
+["show"] = false,
+},
+[84129] = {
+["show"] = false,
+},
+[84131] = {
+["show"] = false,
+},
+[84133] = {
+["show"] = false,
+},
+[84128] = {
+["show"] = false,
+},
+},
+["mn-legends-of-the-haranir"] = {
+["show"] = false,
+},
+["tww-archives"] = {
+["show"] = false,
+},
+["brawl-weekly"] = {
+["show"] = false,
+},
+["mn-a-nightmarish-task"] = {
+["show"] = false,
+},
+["mn-profession-weeklies"] = {
+[93714] = {
+["show"] = false,
+},
+[93691] = {
+["show"] = false,
+},
+[93693] = {
+["show"] = false,
+},
+[93695] = {
+["show"] = false,
+},
+[93697] = {
+["show"] = false,
+},
+[93699] = {
+["show"] = false,
+},
+[93701] = {
+["show"] = false,
+},
+[93703] = {
+["show"] = false,
+},
+[93705] = {
+["show"] = false,
+},
+[93707] = {
+["show"] = false,
+},
+[93709] = {
+["show"] = false,
+},
+[93711] = {
+["show"] = false,
+},
+[93713] = {
+["show"] = false,
+},
+[93690] = {
+["show"] = false,
+},
+[93692] = {
+["show"] = false,
+},
+[93694] = {
+["show"] = false,
+},
+[93696] = {
+["show"] = false,
+},
+[93698] = {
+["show"] = false,
+},
+["show"] = true,
+[93702] = {
+["show"] = false,
+},
+[93704] = {
+["show"] = false,
+},
+[93706] = {
+["show"] = false,
+},
+[93708] = {
+["show"] = false,
+},
+[93710] = {
+["show"] = false,
+},
+[93712] = {
+["show"] = false,
+},
+[93700] = {
+["show"] = false,
+},
+},
+["df-trial-of-elements"] = {
+["show"] = false,
+},
+["df-siege-on-dragonbane-keep"] = {
+["show"] = false,
+},
+["delvers-bounty"] = {
+["show"] = false,
 },
 ["df-disciple-of-fyrakk"] = {
 ["show"] = false,
@@ -12042,26 +12723,110 @@ false,
 ["objectiveType"] = "monster",
 ["numFulfilled"] = 0,
 },
+["mn-carve-your-way"] = {
+["show"] = false,
+},
 ["df-secured-shipment"] = {
 ["show"] = false,
 },
-["df-grand-hunt"] = {
-["show"] = true,
-[70906] = {
-["show"] = false,
-},
-[71137] = {
-["show"] = false,
-},
-[71136] = {
-["show"] = false,
-},
-},
-["df-the-superbloom"] = {
+["mn-stormarion-assault"] = {
 ["show"] = false,
 },
 ["tww-pvp-weekly"] = {
 ["show"] = false,
+},
+["mn-prey-hard"] = {
+[91234] = {
+["show"] = false,
+},
+[91236] = {
+["show"] = false,
+},
+[91238] = {
+["show"] = false,
+},
+[91240] = {
+["show"] = false,
+},
+[91242] = {
+["show"] = false,
+},
+[91244] = {
+["show"] = false,
+},
+[91246] = {
+["show"] = false,
+},
+[91248] = {
+["show"] = false,
+},
+[91250] = {
+["show"] = false,
+},
+[91252] = {
+["show"] = false,
+},
+[91254] = {
+["show"] = false,
+},
+[91212] = {
+["show"] = false,
+},
+[91214] = {
+["show"] = false,
+},
+[91216] = {
+["show"] = false,
+},
+[91218] = {
+["show"] = false,
+},
+[91220] = {
+["show"] = false,
+},
+[91224] = {
+["show"] = false,
+},
+[91222] = {
+["show"] = false,
+},
+[91210] = {
+["show"] = false,
+},
+[91243] = {
+["show"] = false,
+},
+[91245] = {
+["show"] = false,
+},
+[91247] = {
+["show"] = false,
+},
+[91249] = {
+["show"] = false,
+},
+[91251] = {
+["show"] = false,
+},
+[91253] = {
+["show"] = false,
+},
+[91255] = {
+["show"] = false,
+},
+[91226] = {
+["show"] = false,
+},
+[91228] = {
+["show"] = false,
+},
+[91230] = {
+["show"] = false,
+},
+[91232] = {
+["show"] = false,
+},
+["show"] = true,
 },
 ["The Severed Threads"] = {
 ["show"] = false,
@@ -12123,13 +12888,9 @@ false,
 ["tww-many-jobs-handle-it"] = {
 ["show"] = false,
 },
-["tww-services-requested"] = {
-["show"] = false,
 },
-},
-["Class"] = "MAGE",
-["ILPvp"] = 118.5,
-["LastSeen"] = 1772545170,
+["ILPvp"] = 79.875,
+["LastSeen"] = 1798461620,
 ["currency"] = {
 [824] = {
 ["totalMax"] = 10000,
@@ -12148,9 +12909,10 @@ false,
 [2003] = {
 ["amount"] = 647,
 },
-[2533] = {
-["totalMax"] = 8,
-["amount"] = 8,
+[1314] = {
+["weeklyMax"] = 20,
+["totalMax"] = 40,
+["amount"] = 0,
 },
 [1822] = {
 ["covenant"] = {
@@ -12177,18 +12939,25 @@ false,
 ["totalMax"] = 9,
 ["amount"] = 9,
 },
-[1803] = {
-["amount"] = 4344,
+[2533] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
 [2413] = {
 ["amount"] = 27,
 },
-[2650] = {
-["amount"] = 50,
+[1803] = {
+["amount"] = 4344,
 },
-[3116] = {
-["totalMax"] = 8,
-["amount"] = 8,
+[1275] = {
+["amount"] = 190,
+},
+[2706] = {
+["amount"] = 0,
+},
+[1755] = {
+["relatedItemCount"] = 0,
+["amount"] = 9553,
 },
 [2409] = {
 ["totalEarned"] = 83,
@@ -12198,20 +12967,21 @@ false,
 ["totalMax"] = 2000,
 ["amount"] = 302,
 },
-[1755] = {
-["relatedItemCount"] = 0,
-["amount"] = 9553,
+[1885] = {
+["amount"] = 2,
 },
-[2118] = {
-["amount"] = 50,
+[3378] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
-[2706] = {
-["amount"] = 0,
+[3116] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
-[1314] = {
-["weeklyMax"] = 20,
-["totalMax"] = 40,
-["amount"] = 0,
+[3278] = {
+["totalEarned"] = 15,
+["totalMax"] = 15,
+["amount"] = 15,
 },
 [2709] = {
 ["amount"] = 0,
@@ -12234,8 +13004,9 @@ false,
 ["totalMax"] = 2000,
 ["amount"] = 0,
 },
-[1885] = {
-["amount"] = 2,
+[2813] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
 [3269] = {
 ["totalMax"] = 8,
@@ -12244,22 +13015,24 @@ false,
 [1560] = {
 ["amount"] = 1410,
 },
+[1155] = {
+["totalMax"] = 900,
+["amount"] = 204,
+},
+[1820] = {
+["totalMax"] = 100,
+["amount"] = 11,
+},
 [1718] = {
 ["amount"] = 0,
-},
-[2411] = {
-["totalEarned"] = 196,
-["amount"] = 196,
-},
-[1533] = {
-["amount"] = 1223,
 },
 [1828] = {
 ["amount"] = 30,
 },
-[2813] = {
-["totalMax"] = 8,
-["amount"] = 8,
+[1580] = {
+["weeklyMax"] = 2,
+["totalMax"] = 5,
+["amount"] = 2,
 },
 [1710] = {
 ["amount"] = 7,
@@ -12269,14 +13042,11 @@ false,
 ["totalMax"] = 6,
 ["amount"] = 6,
 },
-[3278] = {
-["totalEarned"] = 15,
-["totalMax"] = 15,
-["amount"] = 15,
+[2774] = {
+["amount"] = 3,
 },
-[1155] = {
-["totalMax"] = 900,
-["amount"] = 204,
+[1533] = {
+["amount"] = 1223,
 },
 [2412] = {
 ["totalEarned"] = 36,
@@ -12285,20 +13055,19 @@ false,
 [1226] = {
 ["amount"] = 23153,
 },
-[1580] = {
-["weeklyMax"] = 2,
-["totalMax"] = 5,
-["amount"] = 2,
+[2411] = {
+["totalEarned"] = 196,
+["amount"] = 196,
 },
-[1820] = {
-["totalMax"] = 100,
-["amount"] = 11,
+[3465] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
-[2774] = {
-["amount"] = 3,
+[2118] = {
+["amount"] = 50,
 },
-[1275] = {
-["amount"] = 190,
+[1220] = {
+["amount"] = 7992,
 },
 [1813] = {
 ["covenant"] = {
@@ -12307,27 +13076,31 @@ false,
 ["totalMax"] = 200000,
 ["amount"] = 124,
 },
-[1220] = {
-["amount"] = 7992,
-},
 [2707] = {
 ["amount"] = 0,
 },
+[2650] = {
+["amount"] = 50,
 },
-["oRace"] = "BloodElf",
-["Warmode"] = false,
+},
 ["Skills"] = {
 },
+["Warmode"] = false,
+["oRace"] = "BloodElf",
 ["Level"] = 80,
-["XP"] = 0,
+["XP"] = 11686,
 ["Warfront"] = {
 {
 ["scenario"] = {
+false,
+false,
 },
 ["boss"] = false,
 },
 {
 ["scenario"] = {
+false,
+false,
 },
 ["boss"] = false,
 },
@@ -12338,43 +13111,45 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
-["PlayedTotal"] = 4173254,
+["RestXP"] = 412360,
 ["Arena2v2rating"] = 0,
-["Covenant"] = 3,
+["PlayedTotal"] = 4173814,
 ["Money"] = 128002592,
+["Covenant"] = 3,
 ["GUID"] = "Player-1604-0A19BE08",
-["Order"] = 50,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["MythicPlusScore"] = 0,
 ["MaxXP"] = 403725,
-["PlayedLevel"] = 99,
+["PlayedLevel"] = 659,
 ["Calling"] = {
 {
 ["isCompleted"] = false,
+["title"] = "Буря в Утробе",
+["questID"] = 60452,
+["expiredTime"] = 1798689599,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798430399,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798516799,
+["expiredTime"] = 1798775999,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798603199,
+["expiredTime"] = 1798862399,
 },
 ["unlocked"] = true,
 },
+["MythicKey"] = {
+},
+["DailyResetTime"] = 1798689599,
 ["SpecializationIDs"] = {
 62,
 63,
 64,
-},
-["DailyResetTime"] = 1798430399,
-["MythicKey"] = {
 },
 ["LClass"] = "Маг",
 },
@@ -12387,13 +13162,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -12407,13 +13182,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -12719,10 +13494,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 [70723] = {
@@ -12731,7 +13506,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 },
@@ -13150,7 +13925,7 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["PlayedTotal"] = 811123,
 ["Arena2v2rating"] = 0,
@@ -13158,7 +13933,7 @@ false,
 ["Money"] = 112482720,
 ["GUID"] = "Player-1604-0AA7EEC3",
 ["Order"] = 50,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["MythicPlusScore"] = 0,
 ["MaxXP"] = 403725,
 ["PlayedLevel"] = 276,
@@ -13169,13 +13944,13 @@ false,
 260,
 261,
 },
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["MythicKey"] = {
 },
 ["LClass"] = "Разбойник",
 },
 ["Бимладен - Ревущий фьорд"] = {
-["lastbossyell"] = "Разъяренный берсерк: Соратник",
+["Arena3v3rating"] = 0,
 ["isResting"] = true,
 ["Emissary"] = {
 [6] = {
@@ -13190,20 +13965,20 @@ false,
 ["isComplete"] = false,
 },
 {
-["isComplete"] = false,
-["questDone"] = 0,
-["isFinish"] = false,
 ["questReward"] = {
 ["money"] = 606600,
 },
+["questDone"] = 0,
+["isFinish"] = false,
+["isComplete"] = false,
 },
 {
+["isFinish"] = false,
+["questDone"] = 1,
+["isComplete"] = false,
 ["questReward"] = {
 ["money"] = 606600,
 },
-["questDone"] = 0,
-["isFinish"] = false,
-["isComplete"] = false,
 },
 },
 },
@@ -13212,41 +13987,38 @@ false,
 ["days"] = {
 {
 ["questReward"] = {
-["money"] = 2000000,
-},
-["questDone"] = 0,
-["isFinish"] = false,
-["isComplete"] = false,
-},
-{
-["isComplete"] = false,
-["questDone"] = 0,
-["isFinish"] = false,
-["questReward"] = {
-["itemName"] = "Заначка тортолланского торговца",
+["itemName"] = "Сундук со снаряжением адмиралтейства Праудмуров",
 ["itemLvl"] = 26,
 ["quality"] = 4,
 },
+["questDone"] = 0,
+["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questReward"] = {
-["currencyID"] = 1553,
-["quantity"] = 3600,
+["itemName"] = "Сундук с азеритовым доспехом",
+["itemLvl"] = 26,
+["quality"] = 4,
 },
 ["questDone"] = 0,
 ["isFinish"] = false,
 ["isComplete"] = false,
+},
+{
+["isFinish"] = false,
+["questDone"] = 0,
+["isComplete"] = false,
+["questReward"] = {
+["quantity"] = 600,
+["currencyID"] = 1553,
+},
 },
 },
 },
 },
 ["Race"] = "Ночная эльфийка",
-["BGBRating"] = {
-0,
-0,
-0,
-0,
-},
+["LClass"] = "Друид",
 ["RBGrating"] = 0,
 ["SoloShuffleRating"] = {
 0,
@@ -13254,35 +14026,50 @@ false,
 0,
 0,
 },
-["lastbosstime"] = 1779810356,
-["Covenant"] = 4,
+["lastbosstime"] = 1798587712,
+["MaxXP"] = 99999999,
+["WeeklyResetTime"] = 1799207999,
+["lastboss"] = "Король Дазар: Эпохальный ключ",
+["Show"] = "saved",
 ["TimewornMythicKey"] = {
 },
 ["Faction"] = "Alliance",
-["ILe"] = 288,
+["ILe"] = 290.25,
 ["Quests"] = {
 },
-["Arena3v3rating"] = 0,
 ["Paragon"] = {
 2413,
 },
-["LClass"] = "Друид",
 ["oRace"] = "NightElf",
-["LastSeen"] = 1798395389,
-["Order"] = 50,
+["LastSeen"] = 1798670635,
+["SpecializationIDs"] = {
+102,
+103,
+104,
+105,
+},
 ["Class"] = "DRUID",
-["DailyResetTime"] = 1798430399,
-["ILPvp"] = 288,
-["Zone"] = "Дорногал",
+["BGBRating"] = {
+0,
+0,
+0,
+0,
+},
+["ILPvp"] = 290.8125,
+["Skills"] = {
+},
 ["currency"] = {
-[3284] = {
+[1904] = {
+["totalEarned"] = 3510,
 ["amount"] = 0,
+["totalMax"] = 3510,
 },
-[3316] = {
-["amount"] = 1487,
+[3443] = {
+["totalEarned"] = 40,
+["amount"] = 40,
 },
-[2777] = {
-["amount"] = 2,
+[2650] = {
+["amount"] = 659,
 },
 [2809] = {
 ["amount"] = 0,
@@ -13297,40 +14084,59 @@ false,
 [3286] = {
 ["amount"] = 0,
 },
+[3445] = {
+["totalEarned"] = 39,
+["amount"] = 49,
+},
 [1810] = {
 ["covenant"] = {
 [4] = 4,
 },
-["totalMax"] = 100,
 ["amount"] = 4,
+["totalMax"] = 100,
 },
-[1191] = {
+[3509] = {
+["totalEarned"] = 4,
+["amount"] = 4,
+["totalMax"] = 23,
+},
+[3446] = {
+["totalEarned"] = 12,
+["amount"] = 12,
+},
+[3256] = {
+["amount"] = 170,
+},
+[3288] = {
 ["amount"] = 0,
-},
-[3383] = {
-["amount"] = 0,
-},
-[1906] = {
-["amount"] = 740,
 },
 [2812] = {
 ["amount"] = 0,
 },
-[2813] = {
-["totalMax"] = 8,
-["amount"] = 8,
+[3448] = {
+["amount"] = 1729,
+},
+[3284] = {
+["amount"] = 0,
+},
+[3316] = {
+["amount"] = 7683,
 },
 [3290] = {
 ["amount"] = 0,
+},
+[1828] = {
+["amount"] = 45801,
 },
 [3100] = {
 ["amount"] = 0,
 },
 [3259] = {
-["amount"] = 20,
+["amount"] = 30,
 },
-[1717] = {
-["amount"] = 604,
+[3418] = {
+["amount"] = 0,
+["totalMax"] = 13,
 },
 [2815] = {
 ["amount"] = 38287,
@@ -13338,17 +14144,24 @@ false,
 [2003] = {
 ["amount"] = 24731,
 },
+[2777] = {
+["amount"] = 2,
+},
 [1273] = {
 ["weeklyMax"] = 3,
 ["totalMax"] = 6,
 ["amount"] = 1,
 },
+[3444] = {
+["totalEarned"] = 20,
+["amount"] = 50,
+},
 [1813] = {
 ["covenant"] = {
 [4] = 34350,
 },
-["totalMax"] = 200000,
 ["amount"] = 34350,
+["totalMax"] = 200000,
 },
 [2118] = {
 ["amount"] = 34197,
@@ -13357,60 +14170,60 @@ false,
 ["totalMax"] = 9,
 ["amount"] = 9,
 },
-[2650] = {
-["amount"] = 659,
-},
 [1889] = {
 ["amount"] = 18,
+},
+[1191] = {
+["amount"] = 0,
 },
 [3008] = {
 ["totalMax"] = 2000,
 ["amount"] = 0,
 },
-[3132] = {
-["totalMax"] = 28,
-["amount"] = 21,
-},
-[2807] = {
+[3383] = {
 ["amount"] = 0,
+},
+[1906] = {
+["amount"] = 740,
 },
 [1560] = {
 ["amount"] = 16525,
 },
-[2594] = {
-["amount"] = 3431,
+[2813] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
 [1719] = {
 ["amount"] = 7096,
+},
+[3132] = {
+["totalMax"] = 28,
+["amount"] = 21,
+},
+[1717] = {
+["amount"] = 604,
+},
+[1767] = {
+["amount"] = 13155,
+},
+[2915] = {
+["amount"] = 0,
+},
+[2594] = {
+["amount"] = 3431,
 },
 [2245] = {
 ["totalMax"] = 2000,
 ["amount"] = 0,
 },
-[1718] = {
-["amount"] = 0,
-},
-[1767] = {
-["amount"] = 13155,
-},
-[1275] = {
-["amount"] = 5,
-},
-[2806] = {
-["amount"] = 0,
-},
-[2774] = {
-["amount"] = 23,
-},
 [3392] = {
-["amount"] = 2097,
+["amount"] = 2561,
 },
 [2916] = {
 ["amount"] = 0,
 },
-[2533] = {
-["totalMax"] = 8,
-["amount"] = 8,
+[1718] = {
+["amount"] = 0,
 },
 [3107] = {
 ["amount"] = 0,
@@ -13418,32 +14231,35 @@ false,
 [2123] = {
 ["amount"] = 0,
 },
-[2917] = {
-["amount"] = 0,
+[2409] = {
+["totalEarned"] = 807,
+["amount"] = 807,
 },
-[3345] = {
+[2914] = {
 ["amount"] = 0,
 },
 [3108] = {
 ["amount"] = 0,
 },
+[3010] = {
+["totalEarned"] = 11,
+["amount"] = 11,
+["totalMax"] = 18,
+},
 [2410] = {
 ["totalEarned"] = 1364,
 ["amount"] = 1364,
 },
-[1721] = {
-["amount"] = 28,
-},
-[2915] = {
-["amount"] = 0,
+[1275] = {
+["amount"] = 5,
 },
 [3363] = {
 ["amount"] = 664,
 },
 [3141] = {
 ["totalEarned"] = 19,
-["totalMax"] = 30,
 ["amount"] = 19,
+["totalMax"] = 30,
 },
 [2411] = {
 ["totalEarned"] = 1498,
@@ -13459,47 +14275,45 @@ false,
 ["totalMax"] = 8,
 ["amount"] = 8,
 },
-[2412] = {
-["totalEarned"] = 3984,
-["amount"] = 3984,
+[738] = {
+["amount"] = 4,
 },
-[3256] = {
-["amount"] = 160,
+[2122] = {
+["amount"] = 19,
 },
-[2709] = {
+[2807] = {
 ["amount"] = 0,
 },
-[515] = {
-["amount"] = 15,
+[2917] = {
+["amount"] = 0,
 },
 [2413] = {
 ["amount"] = 28,
 },
-[738] = {
-["amount"] = 4,
+[3109] = {
+["amount"] = 0,
 },
-[3010] = {
-["totalEarned"] = 11,
-["totalMax"] = 18,
-["amount"] = 11,
+[2533] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
 [1580] = {
 ["weeklyMax"] = 2,
 ["totalMax"] = 5,
 ["amount"] = 5,
 },
-[1342] = {
-["totalMax"] = 1000,
-["amount"] = 25,
+[3303] = {
+["amount"] = 9,
 },
-[2708] = {
-["amount"] = 0,
+[1721] = {
+["amount"] = 28,
 },
 [2009] = {
 ["amount"] = 41885,
 },
-[3109] = {
-["amount"] = 0,
+[2412] = {
+["totalEarned"] = 3984,
+["amount"] = 3984,
 },
 [2796] = {
 ["totalMax"] = 8,
@@ -13508,90 +14322,91 @@ false,
 [1803] = {
 ["amount"] = 6102,
 },
-[1755] = {
-["relatedItemCount"] = 0,
-["amount"] = 6794,
+[824] = {
+["totalMax"] = 10000,
+["amount"] = 2645,
 },
 [3400] = {
 ["totalEarned"] = 2,
 ["amount"] = 1,
 },
-[1155] = {
-["totalMax"] = 300,
-["amount"] = 35,
+[1342] = {
+["totalMax"] = 1000,
+["amount"] = 25,
+},
+[515] = {
+["amount"] = 15,
+},
+[1755] = {
+["amount"] = 6794,
+["relatedItemCount"] = 0,
+},
+[1533] = {
+["amount"] = 3588,
+},
+[1977] = {
+["amount"] = 22,
 },
 [1931] = {
 ["amount"] = 9542,
-},
-[3056] = {
-["amount"] = 17326,
-},
-[3278] = {
-["totalEarned"] = 15,
-["totalMax"] = 15,
-["amount"] = 15,
-},
-[3116] = {
-["totalMax"] = 8,
-["amount"] = 8,
-},
-[3465] = {
-["totalMax"] = 8,
-["amount"] = 8,
 },
 [1820] = {
 ["totalMax"] = 100,
 ["amount"] = 3,
 },
-[2706] = {
-["amount"] = 0,
+[3056] = {
+["amount"] = 17326,
 },
 [1979] = {
 ["amount"] = 558,
 },
 [3212] = {
 ["totalEarned"] = 11,
-["totalMax"] = 40,
 ["amount"] = 11,
+["totalMax"] = 40,
 },
-[2409] = {
-["totalEarned"] = 807,
-["amount"] = 807,
+[3465] = {
+["totalMax"] = 8,
+["amount"] = 8,
 },
 [3149] = {
 ["amount"] = 2810,
 },
 [2800] = {
 ["totalEarned"] = 12,
-["totalMax"] = 30,
 ["amount"] = 12,
+["totalMax"] = 30,
+},
+[3116] = {
+["totalMax"] = 8,
+["amount"] = 8,
+},
+[1155] = {
+["totalMax"] = 300,
+["amount"] = 35,
 },
 [3023] = {
 ["totalEarned"] = 19,
-["totalMax"] = 28,
 ["amount"] = 19,
-},
-[3303] = {
-["amount"] = 9,
+["totalMax"] = 28,
 },
 [1710] = {
 ["amount"] = 945,
 },
-[1977] = {
-["amount"] = 22,
-},
-[3341] = {
+[2706] = {
 ["amount"] = 0,
 },
 [1885] = {
 ["amount"] = 13,
 },
-[3405] = {
-["amount"] = 314,
+[3278] = {
+["totalEarned"] = 15,
+["amount"] = 15,
+["totalMax"] = 15,
 },
 [3310] = {
 ["weeklyMax"] = 600,
-["amount"] = 0,
+["amount"] = 94,
 },
 [2707] = {
 ["amount"] = 0,
@@ -13600,38 +14415,38 @@ false,
 ["covenant"] = {
 [4] = 80,
 },
-["totalMax"] = 80,
 ["amount"] = 80,
+["totalMax"] = 80,
 },
-[1533] = {
-["amount"] = 3588,
+[3341] = {
+["amount"] = 0,
 },
 [2803] = {
-["amount"] = 0,
+["amount"] = 4000,
 },
 [3343] = {
 ["amount"] = 0,
 },
-[1828] = {
-["amount"] = 45801,
+[3405] = {
+["amount"] = 314,
 },
-[2122] = {
-["amount"] = 19,
+[1792] = {
+["totalMax"] = 15000,
+["amount"] = 33,
 },
-[2914] = {
+[2708] = {
 ["amount"] = 0,
 },
-[3090] = {
-["amount"] = 3207,
+[2709] = {
+["amount"] = 0,
 },
 [3376] = {
 ["weeklyMax"] = 8,
 ["totalMax"] = 8,
 ["amount"] = 8,
 },
-[824] = {
-["totalMax"] = 10000,
-["amount"] = 2645,
+[3090] = {
+["amount"] = 3207,
 },
 [1220] = {
 ["amount"] = 3293,
@@ -13642,24 +14457,22 @@ false,
 [3377] = {
 ["amount"] = 4500,
 },
-[3028] = {
-["relatedItemCount"] = 0,
+[2774] = {
+["amount"] = 23,
+},
+[2806] = {
 ["amount"] = 0,
 },
-[1792] = {
-["totalMax"] = 15000,
-["amount"] = 33,
-},
-[3418] = {
-["totalMax"] = 12,
+[3345] = {
 ["amount"] = 0,
 },
 [3378] = {
 ["totalMax"] = 8,
 ["amount"] = 8,
 },
-[3288] = {
-["amount"] = 0,
+[3028] = {
+["amount"] = 5,
+["relatedItemCount"] = 0,
 },
 [1602] = {
 ["amount"] = 0,
@@ -13668,20 +14481,17 @@ false,
 ["amount"] = 0,
 },
 [3379] = {
-["amount"] = 453,
+["amount"] = 468,
 },
-[1904] = {
-["totalEarned"] = 3510,
-["totalMax"] = 3510,
-["amount"] = 0,
+[3442] = {
+["totalEarned"] = 5,
+["amount"] = 5,
 },
 },
-["WeeklyResetTime"] = 1798603199,
+["IL"] = 290.8125,
 ["Warmode"] = false,
-["MythicKey"] = {
-},
+["GUID"] = "Player-1615-0B536A51",
 ["Level"] = 90,
-["Money"] = 6803798424,
 ["Warfront"] = {
 {
 ["scenario"] = {
@@ -13704,117 +14514,36 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 ["rewardWaiting"] = false,
 },
-["PlayedTotal"] = 34277248,
+["PlayedTotal"] = 34365604,
 ["Arena2v2rating"] = 0,
-["lastbossyelltime"] = 1798313439,
-["MaxXP"] = 99999999,
-["lastboss"] = "Высший мудрец Вирикс: Эпохальный ключ",
-["IL"] = 288,
+["lastbossyelltime"] = 1798587707,
+["Money"] = 6875533795,
 ["Calling"] = {
 {
 ["isCompleted"] = false,
-["title"] = "Испытания Ревендрета",
-["questID"] = 60449,
-["expiredTime"] = 1798430399,
+["title"] = "Буря в Утробе",
+["questID"] = 60455,
+["expiredTime"] = 1798689599,
 ["isOnQuest"] = false,
 },
 {
 ["isCompleted"] = false,
-["title"] = "Обучение войск",
-["questID"] = 60408,
-["expiredTime"] = 1798516799,
+["title"] = "Обучение в Бастионе",
+["questID"] = 60405,
+["expiredTime"] = 1798775999,
 ["isOnQuest"] = false,
 },
 {
 ["isCompleted"] = false,
-["title"] = "Призыв Бастиона",
-["questID"] = 60426,
-["expiredTime"] = 1798603199,
+["title"] = "Призыв Арденвельда",
+["questID"] = 60423,
+["expiredTime"] = 1798862399,
 ["isOnQuest"] = false,
 },
 ["unlocked"] = true,
-},
-["MythicPlusScore"] = 0,
-["BonusRoll"] = {
-{
-["name"] = "Шпили Ветрокрылых: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251094::::::::90:102::35:4:12801:13440:6652:12699::::::|h[Печать Неупокоенного сердца]|h|r",
-["time"] = 1779307935,
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Терраса Магистров: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251115::::::::90:102::35:5:12801:13440:6652:13668:12699::::::|h[Кольцо раздвоения]|h|r",
-["time"] = 1779305588,
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Терраса Магистров: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251109::::::::90:102::35:6:12801:13440:6652:12667:13577:12699::::::|h[Теневая маска захвата магии]|h|r",
-["time"] = 1779304059,
-["costCurrencyID"] = 3418,
-},
-{
-["time"] = 1778703520,
-["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251093::::::::90:102::35:5:12801:13440:41:13668:12699::::::|h[Отсутствие Света]|h|r",
-["costCurrencyID"] = 3418,
-},
-{
-["time"] = 1778700944,
-["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251204::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Шокеры ядротехника]|h|r",
-["costCurrencyID"] = 3418,
-},
-{
-["item"] = "|cnIQ4:|Hitem:251217::::::::90:105::35:5:12801:13440:6652:13668:12699::::::|h[Затенение Бездной]|h|r",
-["time"] = 1778315366,
-["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
-["costCurrencyID"] = 3418,
-},
-{
-["item"] = "|cnIQ4:|Hitem:251206::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Потоковый плащ]|h|r",
-["time"] = 1778178817,
-["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
-["costCurrencyID"] = 3418,
-},
-{
-["item"] = "|cnIQ4:|Hitem:251201::::::::90:102::35:4:12801:13440:6652:12701::::::|h[Универсальный инструмент сердцевинной искры]|h|r",
-["time"] = 1778177379,
-["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251216::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Жилет темного проклятия]|h|r",
-["time"] = 1777661935,
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
-["item"] = "|cnIQ4:|Hitem:251210::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Эспадрильи затмения]|h|r",
-["time"] = 1777660014,
-["costCurrencyID"] = 3418,
-},
-{
-["name"] = "Химерий Неприснившийся Бог: Эпохальный",
-["item"] = "|cnIQ4:|Hitem:249348::::::::90:102::6:2:13335:13354::::::|h[Дубленый цветок из провала Альн]|h|r",
-["time"] = 1776959796,
-["costCurrencyID"] = 3418,
-},
-},
-["PlayedLevel"] = 1349426,
-["SpecializationIDs"] = {
-102,
-103,
-104,
-105,
-},
-["GUID"] = "Player-1615-0B536A51",
-["Skills"] = {
 },
 ["Progress"] = {
 ["tww-free-chett-list"] = {
@@ -13827,13 +14556,13 @@ false,
 "Активируйте малые ключевые огни: 0/4",
 "Добудьте сияющие останки у существ (необязательно)",
 ["show"] = true,
-["isFinish"] = false,
-["isComplete"] = false,
+["numFulfilled"] = 0,
 ["numRequired"] = 4,
+["isComplete"] = false,
 ["leaderboardCount"] = 2,
 ["text"] = "0/4",
 ["objectiveType"] = "monster",
-["numFulfilled"] = 0,
+["isFinish"] = false,
 },
 ["df-shipment-of-goods"] = {
 ["show"] = true,
@@ -14133,7 +14862,7 @@ false,
 ["show"] = false,
 },
 ["mn-harandar-daily-wanted"] = {
-"Удушающие лозы: 0/1",
+"Шипоклыки Дионеи: 0/1",
 ["show"] = true,
 ["numFulfilled"] = 0,
 ["numRequired"] = 1,
@@ -14151,18 +14880,18 @@ false,
 },
 ["tww-siren-isle-weekly"] = {
 [84850] = {
-["show"] = false,
-},
-[84852] = {
 "Выполните задачи по борьбе за остров Сирен (0%)",
 ["show"] = true,
-["numFulfilled"] = 0,
-["numRequired"] = 100,
 ["isComplete"] = false,
 ["leaderboardCount"] = 1,
+["numRequired"] = 100,
+["isFinish"] = false,
 ["text"] = "0%",
 ["objectiveType"] = "progressbar",
-["isFinish"] = false,
+["numFulfilled"] = 0,
+},
+[84852] = {
+["show"] = false,
 },
 [83932] = {
 ["show"] = false,
@@ -14171,28 +14900,10 @@ false,
 ["show"] = false,
 },
 [84680] = {
-"Оживите неугомонные и беспокойные камни: 0/8",
-"Соленокровый ужас – убито: 0/8",
-"Морское чудовище – убито: 0/1",
-["show"] = true,
-["numFulfilled"] = 0,
-["numRequired"] = 8,
-["isComplete"] = false,
-["leaderboardCount"] = 3,
-["text"] = "0/8 0/8 0/1",
-["objectiveType"] = "monster",
-["isFinish"] = false,
+["show"] = false,
 },
 [84248] = {
-"Уничтожьте руны призыва: 0/5",
-["show"] = true,
-["numFulfilled"] = 0,
-["numRequired"] = 5,
-["isComplete"] = false,
-["leaderboardCount"] = 1,
-["text"] = "0/5",
-["objectiveType"] = "monster",
-["isFinish"] = false,
+["show"] = false,
 },
 [85589] = {
 ["show"] = false,
@@ -14214,7 +14925,16 @@ false,
 ["show"] = false,
 },
 [85051] = {
-["show"] = false,
+"Сопроводите Хлобыстикса, пока он обыскивает побережье (0%)",
+"Металлолом: 0/24",
+["show"] = true,
+["isComplete"] = false,
+["leaderboardCount"] = 2,
+["numRequired"] = 100,
+["isFinish"] = false,
+["text"] = "0% 0/24",
+["objectiveType"] = "progressbar",
+["numFulfilled"] = 0,
 },
 [84222] = {
 ["show"] = false,
@@ -14282,10 +15002,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 [70723] = {
@@ -14294,7 +15014,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
 },
@@ -14507,13 +15227,13 @@ false,
 ["show"] = false,
 },
 ["bfa-lesser-vision"] = {
-"Темный созерцатель – убито: 0/6",
+"Врата Бездны уничтожены: 0/3",
 ["show"] = true,
 ["numFulfilled"] = 0,
-["numRequired"] = 6,
+["numRequired"] = 3,
 ["isComplete"] = false,
 ["leaderboardCount"] = 1,
-["text"] = "0/6",
+["text"] = "0/3",
 ["objectiveType"] = "monster",
 ["isFinish"] = false,
 },
@@ -14537,7 +15257,15 @@ false,
 ["show"] = true,
 },
 ["mn-purging-the-vaults"] = {
-["show"] = false,
+"Выполняйте задачи в хранилищах Атал'Утека (0%)",
+["show"] = true,
+["numFulfilled"] = 0,
+["numRequired"] = 100,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["isFinish"] = false,
 },
 ["mn-special-assignments"] = {
 [93013] = {
@@ -14666,7 +15394,15 @@ false,
 },
 },
 ["mn-turn-back-the-surge"] = {
-["show"] = false,
+"Победите врага в проклятом натиске: 0/3",
+["show"] = true,
+["numFulfilled"] = 0,
+["numRequired"] = 3,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["text"] = "0/3",
+["objectiveType"] = "monster",
+["isFinish"] = false,
 },
 ["mn-saltherils-haven"] = {
 [92004] = {
@@ -14829,7 +15565,7 @@ false,
 },
 },
 ["sl-covenant-assault"] = {
-"Поговорите с лордом Герном: 0/1",
+"Поговорите с Дрекой у ворот цитадели Вечных Мук: 0/1",
 ["show"] = true,
 ["numFulfilled"] = 0,
 ["numRequired"] = 1,
@@ -15020,55 +15756,43 @@ false,
 ["delvers-bounty"] = {
 ["show"] = false,
 },
+["tww-the-call-of-the-worldsoul"] = {
+["show"] = false,
+},
 ["bfa-nzoth-assault"] = {
 ["show"] = true,
 [55350] = {
-"Заставьте аматетов отступить (0%)",
-["show"] = true,
-["numFulfilled"] = 0,
-["numRequired"] = 100,
-["isComplete"] = false,
-["leaderboardCount"] = 1,
-["text"] = "0%",
-["objectiveType"] = "progressbar",
-["isFinish"] = false,
+["show"] = false,
 },
 [57728] = {
-["show"] = false,
+"Рой богомолов прорежен (0%)",
+["show"] = true,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["numRequired"] = 100,
+["isFinish"] = false,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["numFulfilled"] = 0,
 },
 [56308] = {
 ["show"] = false,
 },
 [57157] = {
-["show"] = false,
+"Отразите нападение армии Н'Зота (0%)",
+["show"] = true,
+["isComplete"] = false,
+["leaderboardCount"] = 1,
+["numRequired"] = 100,
+["isFinish"] = false,
+["text"] = "0%",
+["objectiveType"] = "progressbar",
+["numFulfilled"] = 0,
 },
 [57008] = {
 ["show"] = false,
 },
 [56064] = {
-"Устраните порчу Н'Зота (0%)",
-["show"] = true,
-["numFulfilled"] = 0,
-["numRequired"] = 100,
-["isComplete"] = false,
-["leaderboardCount"] = 1,
-["text"] = "0%",
-["objectiveType"] = "progressbar",
-["isFinish"] = false,
-},
-},
-["tww-s3-weekly-cache"] = {
-["show"] = true,
-[91175] = {
-["show"] = false,
-},
-[91176] = {
-["show"] = false,
-},
-[91177] = {
-["show"] = false,
-},
-[91178] = {
 ["show"] = false,
 },
 },
@@ -15096,8 +15820,20 @@ false,
 ["df-the-superbloom"] = {
 ["show"] = false,
 },
-["tww-the-call-of-the-worldsoul"] = {
+["tww-s3-weekly-cache"] = {
+["show"] = true,
+[91175] = {
 ["show"] = false,
+},
+[91176] = {
+["show"] = false,
+},
+[91177] = {
+["show"] = false,
+},
+[91178] = {
+["show"] = false,
+},
 },
 ["The Severed Threads"] = {
 ["show"] = false,
@@ -15200,7 +15936,86 @@ false,
 ["show"] = false,
 },
 },
-["Show"] = "saved",
+["MythicPlusScore"] = 618,
+["BonusRoll"] = {
+{
+["item"] = "|cnIQ4:|Hitem:251094::::::::90:102::35:4:12801:13440:6652:12699::::::|h[Печать Неупокоенного сердца]|h|r",
+["time"] = 1779307935,
+["name"] = "Шпили Ветрокрылых: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:251115::::::::90:102::35:5:12801:13440:6652:13668:12699::::::|h[Кольцо раздвоения]|h|r",
+["time"] = 1779305588,
+["name"] = "Терраса Магистров: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:251109::::::::90:102::35:6:12801:13440:6652:12667:13577:12699::::::|h[Теневая маска захвата магии]|h|r",
+["time"] = 1779304059,
+["name"] = "Терраса Магистров: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:251093::::::::90:102::35:5:12801:13440:41:13668:12699::::::|h[Отсутствие Света]|h|r",
+["time"] = 1778703520,
+["costCurrencyID"] = 3418,
+},
+{
+["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:251204::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Шокеры ядротехника]|h|r",
+["time"] = 1778700944,
+["costCurrencyID"] = 3418,
+},
+{
+["time"] = 1778315366,
+["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:251217::::::::90:105::35:5:12801:13440:6652:13668:12699::::::|h[Затенение Бездной]|h|r",
+["costCurrencyID"] = 3418,
+},
+{
+["time"] = 1778178817,
+["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:251206::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Потоковый плащ]|h|r",
+["costCurrencyID"] = 3418,
+},
+{
+["time"] = 1778177379,
+["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
+["item"] = "|cnIQ4:|Hitem:251201::::::::90:102::35:4:12801:13440:6652:12701::::::|h[Универсальный инструмент сердцевинной искры]|h|r",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:251216::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Жилет темного проклятия]|h|r",
+["time"] = 1777661935,
+["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:251210::::::::90:102::35:5:12801:13440:6652:13577:12699::::::|h[Эспадрильи затмения]|h|r",
+["time"] = 1777660014,
+["name"] = "Узел Нексуса Зенас: Эпохальный ключ",
+["costCurrencyID"] = 3418,
+},
+{
+["item"] = "|cnIQ4:|Hitem:249348::::::::90:102::6:2:13335:13354::::::|h[Дубленый цветок из провала Альн]|h|r",
+["time"] = 1776959796,
+["name"] = "Химерий Неприснившийся Бог: Эпохальный",
+["costCurrencyID"] = 3418,
+},
+},
+["PlayedLevel"] = 1437782,
+["MythicKey"] = {
+["mapID"] = 399,
+["level"] = 10,
+["ResetTime"] = 1799207999,
+["link"] = "|cnIQ4:|Hkeystone:180653:399:10:162:9:10:0:0|h[Ключ: Рубиновые Омуты Жизни (10)]|h|r",
+},
+["Zone"] = "Луносвет",
+["DailyResetTime"] = 1798689599,
+["Order"] = 50,
+["Covenant"] = 4,
 },
 ["Прециза - Свежеватель Душ"] = {
 ["Arena3v3rating"] = 0,
@@ -15211,13 +16026,13 @@ false,
 ["days"] = {
 {
 ["questDone"] = 0,
-["isFinish"] = false,
 ["isComplete"] = false,
+["isFinish"] = false,
 },
 {
 ["questDone"] = 0,
-["isComplete"] = false,
 ["isFinish"] = false,
+["isComplete"] = false,
 },
 {
 ["questDone"] = 0,
@@ -15244,17 +16059,17 @@ false,
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798430399,
+["expiredTime"] = 1798689599,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798516799,
+["expiredTime"] = 1798775999,
 },
 {
 ["isCompleted"] = false,
 ["isOnQuest"] = false,
-["expiredTime"] = 1798603199,
+["expiredTime"] = 1798862399,
 },
 ["unlocked"] = true,
 },
@@ -15265,7 +16080,7 @@ false,
 ["Paragon"] = {
 },
 ["IL"] = 71.625,
-["WeeklyResetTime"] = 1798603199,
+["WeeklyResetTime"] = 1799207999,
 ["Zone"] = "Дорногал",
 ["Progress"] = {
 ["tww-free-chett-list"] = {
@@ -15690,10 +16505,10 @@ false,
 [70753] = {
 ["show"] = false,
 },
-[70754] = {
+[73162] = {
 ["show"] = false,
 },
-[72686] = {
+[70754] = {
 ["show"] = false,
 },
 [70723] = {
@@ -15702,7 +16517,7 @@ false,
 [70752] = {
 ["show"] = false,
 },
-[73162] = {
+[72686] = {
 ["show"] = false,
 },
 },
@@ -16708,7 +17523,7 @@ false,
 4,
 8,
 },
-["ResetTime"] = 1798603199,
+["ResetTime"] = 1799207999,
 },
 ["Money"] = 123885219,
 ["SpecializationIDs"] = {
@@ -16721,7 +17536,7 @@ false,
 ["PlayedLevel"] = 4654,
 ["Order"] = 50,
 ["LastSeen"] = 1797765311,
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Faction"] = "Horde",
 ["GUID"] = "Player-1604-0AA7EEE7",
 },
@@ -16731,61 +17546,61 @@ false,
 [6] = {
 {
 ["questID"] = {
-["Horde"] = 48639,
-["Alliance"] = 48639,
+["Horde"] = 42170,
+["Alliance"] = 42170,
 },
 ["questNeed"] = 4,
-["expiredTime"] = 1798430481,
+["expiredTime"] = 1798689645,
 },
 {
 ["questID"] = {
-["Horde"] = 48641,
-["Alliance"] = 48641,
+["Horde"] = 42233,
+["Alliance"] = 42233,
 },
 ["questNeed"] = 4,
-["expiredTime"] = 1798516881,
+["expiredTime"] = 1798776045,
 },
 {
 ["questID"] = {
-["Horde"] = 42234,
-["Alliance"] = 42234,
+["Horde"] = 48642,
+["Alliance"] = 48642,
 },
 ["questNeed"] = 4,
-["expiredTime"] = 1798603281,
+["expiredTime"] = 1798862445,
 },
 },
 [7] = {
 {
 ["questID"] = {
-["Horde"] = 50603,
-["Alliance"] = 50600,
+["Horde"] = 50598,
+["Alliance"] = 50599,
 },
 ["questNeed"] = 4,
-["expiredTime"] = 1798430481,
+["expiredTime"] = 1798689645,
 },
 {
 ["questID"] = {
-["Horde"] = 50604,
-["Alliance"] = 50604,
+["Horde"] = 50602,
+["Alliance"] = 50601,
 },
-["questNeed"] = 3,
-["expiredTime"] = 1798516881,
+["questNeed"] = 4,
+["expiredTime"] = 1798776045,
 },
 {
 ["questID"] = {
-["Horde"] = 56120,
-["Alliance"] = 56119,
+["Horde"] = 50606,
+["Alliance"] = 50605,
 },
 ["questNeed"] = 4,
-["expiredTime"] = 1798603281,
+["expiredTime"] = 1798862445,
 },
 },
 },
 ["Cache"] = {
 [43179] = "Маги Кирин-Тора в Даларане",
+[50602] = "Экспедиция Таланджи",
 [56120] = "Освобожденные",
-[42170] = "Ткачи Снов",
-[42420] = "Двор Фарондиса",
+[42234] = "Валарьяры",
 [48639] = "Армия Света",
 [50562] = "Защитники Азерот",
 [48641] = "Армия погибели Легиона",
@@ -16796,12 +17611,12 @@ false,
 [50599] = "Адмиралтейство Праудмуров",
 [50600] = "Орден Пылающих Углей",
 [50601] = "Возрождение Шторма",
-[50602] = "Экспедиция Таланджи",
+[42170] = "Ткачи Снов",
 [42233] = "Племена Крутогорья",
-[50604] = "Тортолланские искатели",
+[42420] = "Двор Фарондиса",
 [42421] = "Помраченные",
 [50606] = "Военная кампания Орды",
-[42234] = "Валарьяры",
+[50604] = "Тортолланские искатели",
 [50603] = "Жители Вол'дуна",
 [56119] = "Клинки Волн",
 },
@@ -17760,26 +18575,28 @@ false,
 ["Holiday"] = true,
 ["Show"] = "saved",
 },
-["Усадьба Уэйкрестов"] = {
-["LFDID"] = 2878,
-["Expansion"] = 7,
+["Дуэль декораторов 2 на 2"] = {
+["LFDID"] = 3180,
+["Expansion"] = 11,
 ["RecLevel"] = 10,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["10.2.5 - VS Mode - LFG Dungeon (OJF)"] = {
-["LFDID"] = 2484,
-["Expansion"] = 5,
+["Случайные островные экспедиции – эпохальный режим"] = {
+["Show"] = "saved",
+["Expansion"] = 7,
+["Scenario"] = true,
+["LFDID"] = 1891,
 ["Raid"] = false,
-["RecLevel"] = 1,
-["Show"] = "saved",
+["Random"] = true,
+["RecLevel"] = 50,
 },
-["Обломок"] = {
+["Решающие сражения: Вал"] = {
+["LFDID"] = 3189,
+["Expansion"] = 0,
 ["Show"] = "saved",
-["Expansion"] = 6,
-["WorldBoss"] = 1795,
-["RecLevel"] = 45,
 ["Raid"] = true,
+["RecLevel"] = 1,
 },
 ["Лабиринты Иглошкурых"] = {
 ["LFDID"] = 16,
@@ -17802,12 +18619,12 @@ false,
 ["Raid"] = true,
 ["Show"] = "saved",
 },
-["Гоблионе"] = {
+["Крепость Черной Ладьи"] = {
+["LFDID"] = 2868,
+["Expansion"] = 6,
+["RecLevel"] = 10,
+["Raid"] = false,
 ["Show"] = "saved",
-["Expansion"] = 10,
-["WorldBoss"] = 2683,
-["RecLevel"] = 80,
-["Raid"] = true,
 },
 ["\"Валинор\", Светоч Эпох"] = {
 ["Show"] = "saved",
@@ -17866,11 +18683,11 @@ false,
 ["Random"] = true,
 ["RecLevel"] = 20,
 },
-["Изумрудный Кошмар"] = {
-["LFDID"] = 2840,
-["Expansion"] = 6,
-["RecLevel"] = 20,
-["Raid"] = true,
+["Грим Батол"] = {
+["LFDID"] = 2730,
+["Expansion"] = 10,
+["RecLevel"] = 10,
+["Raid"] = false,
 ["Show"] = "saved",
 },
 ["Чертоги Камня"] = {
@@ -17880,11 +18697,11 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Дуэль декораторов"] = {
-["LFDID"] = 3243,
-["Expansion"] = 11,
+["Штурм Аметистовой крепости"] = {
+["LFDID"] = 2852,
+["Expansion"] = 6,
 ["RecLevel"] = 10,
-["Raid"] = true,
+["Raid"] = false,
 ["Show"] = "saved",
 },
 ["Случайный сценарий Mists of Pandaria"] = {
@@ -17896,20 +18713,20 @@ false,
 ["Random"] = true,
 ["RecLevel"] = 10,
 },
-["Случайное подземелье Burning Crusade (героич.)"] = {
+["Усадьба Уэйкрестов"] = {
+["LFDID"] = 2878,
+["Expansion"] = 7,
+["RecLevel"] = 10,
+["Raid"] = false,
 ["Show"] = "saved",
-["Expansion"] = 1,
-["LFDID"] = 260,
+},
+["Случайное героическое подземелье (3-й сезон The War Within)"] = {
+["Show"] = "saved",
+["Expansion"] = 10,
+["LFDID"] = 2993,
 ["Raid"] = false,
 ["Random"] = true,
-["RecLevel"] = 10,
-},
-["Залы Отражений"] = {
-["LFDID"] = 3066,
-["Expansion"] = 2,
-["RecLevel"] = 10,
-["Raid"] = false,
-["Show"] = "saved",
+["RecLevel"] = 80,
 },
 ["Нижетопь"] = {
 ["LFDID"] = 2327,
@@ -17949,12 +18766,12 @@ false,
 ["Random"] = true,
 ["RecLevel"] = 70,
 },
-["Капитан Нексуса Лет'ир (героич.)"] = {
-["Show"] = "saved",
+["Узел Нексуса Зенас"] = {
+["LFDID"] = 3122,
 ["Expansion"] = 11,
-["WorldBoss"] = 9017,
-["RecLevel"] = 90,
-["Raid"] = true,
+["Show"] = "saved",
+["RecLevel"] = 1,
+["Raid"] = false,
 },
 ["Очищение Стратхольма"] = {
 ["LFDID"] = 2992,
@@ -17963,12 +18780,12 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["\"Валинор\""] = {
+["Дуэль декораторов 1 на 1"] = {
+["LFDID"] = 3157,
+["Expansion"] = 11,
+["RecLevel"] = 10,
+["Raid"] = false,
 ["Show"] = "saved",
-["Expansion"] = 8,
-["WorldBoss"] = 2430,
-["RecLevel"] = 60,
-["Raid"] = true,
 },
 ["Цитадель Ночи"] = {
 ["LFDID"] = 2841,
@@ -18005,26 +18822,26 @@ false,
 ["RecLevel"] = 1,
 ["LFDID"] = 3234,
 },
-["Тренировочная площадка \"Низина Арати"] = {
-["LFDID"] = 3196,
-["Expansion"] = 10,
+["Предаксас"] = {
 ["Show"] = "saved",
-["Raid"] = true,
-["RecLevel"] = 30,
-},
-["Дуэль декораторов 2 на 2"] = {
-["LFDID"] = 3180,
 ["Expansion"] = 11,
-["RecLevel"] = 10,
-["Raid"] = false,
-["Show"] = "saved",
+["WorldBoss"] = 2828,
+["RecLevel"] = 90,
+["Raid"] = true,
 },
-["Огненная Пропасть"] = {
-["LFDID"] = 4,
-["Expansion"] = 0,
-["Raid"] = false,
-["RecLevel"] = 10,
+["Алтарь Клыков"] = {
+["LFDID"] = 3231,
+["Expansion"] = 11,
 ["Show"] = "saved",
+["RecLevel"] = 1,
+["Raid"] = false,
+},
+["Тренировочная площадка Большого Крюка"] = {
+["LFDID"] = 3358,
+["Expansion"] = 11,
+["Show"] = "saved",
+["RecLevel"] = 30,
+["Raid"] = false,
 },
 ["Случайное подземелье Lich King"] = {
 ["Show"] = "saved",
@@ -18059,15 +18876,23 @@ false,
 ["LFDID"] = 3361,
 ["Expansion"] = 11,
 ["Show"] = "saved",
-["RecLevel"] = 90,
 ["Raid"] = true,
+["Бимладен - Ревущий фьорд"] = {
+[250] = {
+["Expires"] = 0,
+["Extended"] = false,
+["Link"] = "|cffff8000|Hinstancelock:Player-1615-0B536A51:2987:250:1|h[Приливный грот]|h|r",
+["ID"] = 1214686097,
+["Locked"] = false,
 },
-["Случайное героическое подземелье (Midnight)"] = {
-["LFDID"] = 2747,
+},
+["RecLevel"] = 90,
+},
+["Тренировочная площадка арены Награнда"] = {
+["LFDID"] = 3357,
 ["Expansion"] = 11,
 ["Show"] = "saved",
-["RecLevel"] = 90,
-["Random"] = true,
+["RecLevel"] = 30,
 ["Raid"] = false,
 },
 ["Узилище"] = {
@@ -18077,26 +18902,33 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Случайное подземелье, путеш. во времени (Legion)"] = {
+["Шпили Ветрокрылых"] = {
+["LFDID"] = 3120,
+["Expansion"] = 11,
 ["Show"] = "saved",
-["Expansion"] = 6,
-["LFDID"] = 2274,
-["Holiday"] = true,
 ["Raid"] = false,
-["Random"] = true,
-["RecLevel"] = 10,
+["Сэйвмэн - Свежеватель Душ"] = {
+[23] = {
+["Expires"] = 0,
+["Extended"] = false,
+["Link"] = "|cffff8000|Hinstancelock:Player-1604-09765C91:2805:23:15|h[Шпили Ветрокрылых]|h|r",
+["ID"] = 602548064,
+["Locked"] = false,
 },
-["Налак"] = {
-["Show"] = "saved",
-["Expansion"] = 4,
-["WorldBoss"] = 814,
-["RecLevel"] = 35,
-["Raid"] = true,
+},
+["RecLevel"] = 1,
 },
 ["Паровое подземелье"] = {
 ["LFDID"] = 185,
 ["Expansion"] = 1,
 ["RecLevel"] = 10,
+["Raid"] = false,
+["Show"] = "saved",
+},
+["Храм Сетралисс"] = {
+["LFDID"] = 3225,
+["Expansion"] = 7,
+["RecLevel"] = 1,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
@@ -18137,26 +18969,27 @@ false,
 ["Random"] = true,
 ["RecLevel"] = 10,
 },
-["Крепость Черной Ладьи"] = {
-["LFDID"] = 2868,
+["Изумрудный Кошмар"] = {
+["LFDID"] = 2840,
 ["Expansion"] = 6,
-["RecLevel"] = 10,
+["RecLevel"] = 20,
+["Raid"] = true,
+["Show"] = "saved",
+},
+["Ордос"] = {
+["Show"] = "saved",
+["Expansion"] = 4,
+["WorldBoss"] = 861,
+["RecLevel"] = 35,
+["Raid"] = true,
+},
+["Случайное подземелье Shadowlands (героич.)"] = {
+["Show"] = "saved",
+["Expansion"] = 8,
+["LFDID"] = 2087,
 ["Raid"] = false,
-["Show"] = "saved",
-},
-["Отравленная бездна"] = {
-["LFDID"] = 3313,
-["Expansion"] = 11,
-["Show"] = "saved",
-["RecLevel"] = 90,
-["Raid"] = true,
-},
-["Решающие сражения: Вал"] = {
-["LFDID"] = 3189,
-["Expansion"] = 0,
-["Show"] = "saved",
-["Raid"] = true,
-["RecLevel"] = 1,
+["Random"] = true,
+["RecLevel"] = 60,
 },
 ["Гнев Тюремщика"] = {
 ["Show"] = "saved",
@@ -18172,11 +19005,11 @@ false,
 ["Raid"] = true,
 ["Show"] = "saved",
 },
-["Гробница королей"] = {
-["LFDID"] = 3230,
-["Expansion"] = 7,
-["RecLevel"] = 1,
-["Raid"] = false,
+["Сердце Страха"] = {
+["LFDID"] = 534,
+["Expansion"] = 4,
+["RecLevel"] = 35,
+["Raid"] = true,
 ["Show"] = "saved",
 },
 ["Забытый город - центральный сад"] = {
@@ -18231,11 +19064,11 @@ false,
 ["Holiday"] = true,
 ["Show"] = "saved",
 },
-["Гарнизон босс"] = {
+["Струнраан"] = {
 ["Show"] = "saved",
-["Expansion"] = 5,
-["WorldBoss"] = 9001,
-["RecLevel"] = 40,
+["Expansion"] = 9,
+["WorldBoss"] = 2515,
+["RecLevel"] = 70,
 ["Raid"] = true,
 },
 ["Окулус"] = {
@@ -18259,19 +19092,19 @@ false,
 ["RecLevel"] = 50,
 ["Raid"] = true,
 },
-["Цитадель Ледяной Короны"] = {
-["LFDID"] = 280,
-["Expansion"] = 2,
-["RecLevel"] = 30,
+["Пространствус Всепоглощающий"] = {
+["LFDID"] = 3072,
+["Expansion"] = 10,
+["Show"] = "saved",
+["RecLevel"] = 75,
 ["Raid"] = true,
-["Show"] = "saved",
 },
-["Узел Нексуса Зенас"] = {
-["LFDID"] = 3122,
-["Expansion"] = 11,
-["Show"] = "saved",
+["Расселина Темного Пламени"] = {
+["LFDID"] = 2809,
+["Expansion"] = 10,
 ["RecLevel"] = 1,
 ["Raid"] = false,
+["Show"] = "saved",
 },
 ["Чертоги Покаяния"] = {
 ["LFDID"] = 3080,
@@ -18294,30 +19127,31 @@ false,
 ["RecLevel"] = 10,
 ["Show"] = "saved",
 },
-["Струнраан"] = {
+["Случайное героическое подземелье (Midnight)"] = {
+["LFDID"] = 2747,
+["Expansion"] = 11,
 ["Show"] = "saved",
-["Expansion"] = 9,
-["WorldBoss"] = 2515,
-["RecLevel"] = 70,
+["RecLevel"] = 90,
+["Random"] = true,
+["Raid"] = false,
+},
+["Капитан Нексуса Лет'ир (героич.)"] = {
+["Show"] = "saved",
+["Expansion"] = 11,
+["WorldBoss"] = 9017,
+["RecLevel"] = 90,
 ["Raid"] = true,
 },
-["Тренировочная площадка Большого Крюка"] = {
-["LFDID"] = 3358,
-["Expansion"] = 11,
+["Налак"] = {
 ["Show"] = "saved",
-["RecLevel"] = 30,
-["Raid"] = false,
+["Expansion"] = 4,
+["WorldBoss"] = 814,
+["RecLevel"] = 35,
+["Raid"] = true,
 },
-["Дуэль декораторов 1 на 1"] = {
-["LFDID"] = 3157,
-["Expansion"] = 11,
-["RecLevel"] = 10,
-["Raid"] = false,
-["Show"] = "saved",
-},
-["Вечное Цветение"] = {
-["LFDID"] = 1972,
-["Expansion"] = 5,
+["Катакомбы Сурамара"] = {
+["LFDID"] = 2864,
+["Expansion"] = 6,
 ["RecLevel"] = 10,
 ["Raid"] = false,
 ["Show"] = "saved",
@@ -18329,10 +19163,10 @@ false,
 ["RecLevel"] = 10,
 ["Show"] = "saved",
 },
-["Дуэль декораторов 5 на 5"] = {
-["LFDID"] = 3168,
+["Берлога Налоракка"] = {
+["LFDID"] = 3235,
 ["Expansion"] = 11,
-["RecLevel"] = 10,
+["RecLevel"] = 1,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
@@ -18350,12 +19184,12 @@ false,
 ["Raid"] = true,
 ["Show"] = "saved",
 },
-["Иссохший Дж'им"] = {
+["Затонувший храм"] = {
+["LFDID"] = 28,
+["Expansion"] = 0,
+["Raid"] = false,
+["RecLevel"] = 10,
 ["Show"] = "saved",
-["Expansion"] = 6,
-["WorldBoss"] = 1796,
-["RecLevel"] = 45,
-["Raid"] = true,
 },
 ["Возвращение в Каражан"] = {
 ["LFDID"] = 1347,
@@ -18395,33 +19229,34 @@ false,
 ["Raid"] = true,
 ["Show"] = "saved",
 },
-["Храм Сетралисс"] = {
-["LFDID"] = 3225,
-["Expansion"] = 7,
-["RecLevel"] = 1,
-["Raid"] = false,
+["Случайное подземелье Battle For Azeroth (героич.)"] = {
 ["Show"] = "saved",
+["Expansion"] = 7,
+["LFDID"] = 1671,
+["Raid"] = false,
+["Random"] = true,
+["RecLevel"] = 50,
 },
-["Пространствус Всепоглощающий"] = {
-["LFDID"] = 3072,
+["Верхняя часть пика Черной горы"] = {
+["Show"] = "saved",
+["Expansion"] = 5,
+["LFDID"] = 1004,
+["RecLevel"] = 10,
+["Raid"] = false,
+},
+["Гарнизон босс"] = {
+["Show"] = "saved",
+["Expansion"] = 5,
+["WorldBoss"] = 9001,
+["RecLevel"] = 40,
+["Raid"] = true,
+},
+["Тренировочная площадка \"Низина Арати"] = {
+["LFDID"] = 3196,
 ["Expansion"] = 10,
 ["Show"] = "saved",
-["RecLevel"] = 75,
 ["Raid"] = true,
-},
-["Тренировочная площадка арены Награнда"] = {
-["LFDID"] = 3357,
-["Expansion"] = 11,
-["Show"] = "saved",
 ["RecLevel"] = 30,
-["Raid"] = false,
-},
-["Градовый голем"] = {
-["Show"] = "saved",
-["Expansion"] = 7,
-["WorldBoss"] = 2197,
-["RecLevel"] = 50,
-["Raid"] = true,
 },
 ["Ни'алота, Пробуждающийся Город"] = {
 ["LFDID"] = 2035,
@@ -18430,10 +19265,10 @@ false,
 ["Raid"] = true,
 ["Show"] = "saved",
 },
-["Предаксас"] = {
+["Император Пертинакс (обычн.)"] = {
 ["Show"] = "saved",
 ["Expansion"] = 11,
-["WorldBoss"] = 2828,
+["WorldBoss"] = 9014,
 ["RecLevel"] = 90,
 ["Raid"] = true,
 },
@@ -18444,11 +19279,11 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Грим Батол"] = {
-["LFDID"] = 2730,
-["Expansion"] = 10,
-["RecLevel"] = 10,
-["Raid"] = false,
+["Цитадель Ледяной Короны"] = {
+["LFDID"] = 280,
+["Expansion"] = 2,
+["RecLevel"] = 30,
+["Raid"] = true,
 ["Show"] = "saved",
 },
 ["Рассвет Бесконечности: подъем Дорнозму"] = {
@@ -18479,12 +19314,12 @@ false,
 ["RecLevel"] = 60,
 ["Raid"] = true,
 },
-["Ордос"] = {
+["Дуэль декораторов 5 на 5"] = {
+["LFDID"] = 3168,
+["Expansion"] = 11,
+["RecLevel"] = 10,
+["Raid"] = false,
 ["Show"] = "saved",
-["Expansion"] = 4,
-["WorldBoss"] = 861,
-["RecLevel"] = 35,
-["Raid"] = true,
 },
 ["Бастионы Адского Пламени"] = {
 ["LFDID"] = 188,
@@ -18500,13 +19335,12 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Случайное героическое подземелье (1-й сезон The War Within)"] = {
+["Обломок"] = {
 ["Show"] = "saved",
-["Expansion"] = 10,
-["LFDID"] = 2723,
-["Raid"] = false,
-["Random"] = true,
-["RecLevel"] = 80,
+["Expansion"] = 6,
+["WorldBoss"] = 1795,
+["RecLevel"] = 45,
+["Raid"] = true,
 },
 ["Логово Груула"] = {
 ["LFDID"] = 177,
@@ -18515,12 +19349,12 @@ false,
 ["RecLevel"] = 30,
 ["Show"] = "saved",
 },
-["Верхняя часть пика Черной горы"] = {
-["Show"] = "saved",
-["Expansion"] = 5,
-["LFDID"] = 1004,
+["Вершина Смерча"] = {
+["LFDID"] = 1147,
+["Expansion"] = 3,
 ["RecLevel"] = 10,
 ["Raid"] = false,
+["Show"] = "saved",
 },
 ["Солнечный Колодец"] = {
 ["LFDID"] = 199,
@@ -18544,34 +19378,33 @@ false,
 ["Random"] = true,
 ["RecLevel"] = 10,
 },
-["Орта"] = {
-["Show"] = "saved",
-["Expansion"] = 10,
-["WorldBoss"] = 2625,
-["RecLevel"] = 80,
-["Raid"] = true,
-},
-["Алтарь Клыков"] = {
-["LFDID"] = 3231,
-["Expansion"] = 11,
-["Show"] = "saved",
-["RecLevel"] = 1,
+["Вечное Цветение"] = {
+["LFDID"] = 1972,
+["Expansion"] = 5,
+["RecLevel"] = 10,
 ["Raid"] = false,
-},
-["Случайные островные экспедиции – эпохальный режим"] = {
 ["Show"] = "saved",
-["Expansion"] = 7,
-["Scenario"] = true,
-["LFDID"] = 1891,
+},
+["Кай'жу Газ'рилла"] = {
+["LFDID"] = 306,
+["Expansion"] = 0,
+["RecLevel"] = 10,
 ["Raid"] = false,
-["Random"] = true,
-["RecLevel"] = 50,
+["Holiday"] = true,
+["Show"] = "saved",
 },
 ["Воспоминания Азерот: Wrath of the Lich King"] = {
 ["LFDID"] = 2017,
 ["Expansion"] = 7,
 ["Raid"] = true,
 ["RecLevel"] = 30,
+["Show"] = "saved",
+},
+["Залы Отражений"] = {
+["LFDID"] = 3066,
+["Expansion"] = 2,
+["RecLevel"] = 10,
+["Raid"] = false,
 ["Show"] = "saved",
 },
 ["Крепость Барадин"] = {
@@ -18944,20 +19777,11 @@ false,
 ["Show"] = "saved",
 },
 ["Гнездовье"] = {
-["Show"] = "saved",
-["Expansion"] = 10,
 ["LFDID"] = 2808,
+["Expansion"] = 10,
 ["Raid"] = false,
-["Бимладен - Ревущий фьорд"] = {
-[23] = {
-["Expires"] = 0,
-["Extended"] = false,
-["Link"] = "|cffff8000|Hinstancelock:Player-1615-0B536A51:2648:23:0|h[Гнездовье]|h|r",
-["ID"] = 529732548,
-["Locked"] = false,
-},
-},
 ["RecLevel"] = 1,
+["Show"] = "saved",
 },
 ["Тренировочная площадка \"Сверкающие копи\""] = {
 ["LFDID"] = 3209,
@@ -19313,10 +20137,10 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Кай'жу Газ'рилла"] = {
-["LFDID"] = 306,
+["Повелитель Холода Ахун"] = {
+["LFDID"] = 286,
 ["Expansion"] = 0,
-["RecLevel"] = 10,
+["RecLevel"] = 1,
 ["Raid"] = false,
 ["Holiday"] = true,
 ["Show"] = "saved",
@@ -19328,12 +20152,12 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Затонувший храм"] = {
-["LFDID"] = 28,
-["Expansion"] = 0,
-["Raid"] = false,
-["RecLevel"] = 10,
+["Отравленная бездна"] = {
+["LFDID"] = 3313,
+["Expansion"] = 11,
 ["Show"] = "saved",
+["RecLevel"] = 90,
+["Raid"] = true,
 },
 ["Нитхегг"] = {
 ["Show"] = "saved",
@@ -19342,19 +20166,18 @@ false,
 ["RecLevel"] = 45,
 ["Raid"] = true,
 },
-["Случайное героическое подземелье (3-й сезон The War Within)"] = {
-["Show"] = "saved",
-["Expansion"] = 10,
-["LFDID"] = 2993,
-["Raid"] = false,
-["Random"] = true,
-["RecLevel"] = 80,
-},
-["Штурм Аметистовой крепости"] = {
-["LFDID"] = 2852,
-["Expansion"] = 6,
+["Дуэль декораторов"] = {
+["LFDID"] = 3243,
+["Expansion"] = 11,
 ["RecLevel"] = 10,
+["Raid"] = true,
+["Show"] = "saved",
+},
+["10.2.5 - VS Mode - LFG Dungeon (OJF)"] = {
+["LFDID"] = 2484,
+["Expansion"] = 5,
 ["Raid"] = false,
+["RecLevel"] = 1,
 ["Show"] = "saved",
 },
 ["Святилище Господства"] = {
@@ -19378,11 +20201,11 @@ false,
 ["RecLevel"] = 35,
 ["Raid"] = true,
 },
-["Галеон"] = {
+["Иссохший Дж'им"] = {
 ["Show"] = "saved",
-["Expansion"] = 4,
-["WorldBoss"] = 725,
-["RecLevel"] = 35,
+["Expansion"] = 6,
+["WorldBoss"] = 1796,
+["RecLevel"] = 45,
 ["Raid"] = true,
 },
 ["Тренировочная площадка \"Сверкающие копи"] = {
@@ -19399,19 +20222,19 @@ false,
 ["RecLevel"] = 45,
 ["Raid"] = true,
 },
-["Вершина Смерча"] = {
-["LFDID"] = 1147,
-["Expansion"] = 3,
-["RecLevel"] = 10,
-["Raid"] = false,
+["Градовый голем"] = {
 ["Show"] = "saved",
+["Expansion"] = 7,
+["WorldBoss"] = 2197,
+["RecLevel"] = 50,
+["Raid"] = true,
 },
-["Катакомбы Сурамара"] = {
-["LFDID"] = 2864,
-["Expansion"] = 6,
-["RecLevel"] = 10,
-["Raid"] = false,
+["Орта"] = {
 ["Show"] = "saved",
+["Expansion"] = 10,
+["WorldBoss"] = 2625,
+["RecLevel"] = 80,
+["Raid"] = true,
 },
 ["Бруталл"] = {
 ["Show"] = "saved",
@@ -19427,27 +20250,18 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Шпили Ветрокрылых"] = {
-["LFDID"] = 3120,
-["Expansion"] = 11,
+["Галеон"] = {
 ["Show"] = "saved",
-["Raid"] = false,
-["Сэйвмэн - Свежеватель Душ"] = {
-[23] = {
-["Expires"] = 0,
-["Extended"] = false,
-["Link"] = "|cffff8000|Hinstancelock:Player-1604-09765C91:2805:23:15|h[Шпили Ветрокрылых]|h|r",
-["ID"] = 602548064,
-["Locked"] = false,
+["Expansion"] = 4,
+["WorldBoss"] = 725,
+["RecLevel"] = 35,
+["Raid"] = true,
 },
-},
-["RecLevel"] = 1,
-},
-["Мор'гет Мучитель проклятых"] = {
+["Госпожа Фолнуна"] = {
 ["Show"] = "saved",
-["Expansion"] = 8,
-["WorldBoss"] = 9012,
-["RecLevel"] = 60,
+["Expansion"] = 6,
+["WorldBoss"] = 2010,
+["RecLevel"] = 45,
 ["Raid"] = true,
 },
 ["Случайное подземелье Mists of Pandaria"] = {
@@ -19472,12 +20286,13 @@ false,
 ["Raid"] = true,
 ["RecLevel"] = 80,
 },
-["Император Пертинакс (обычн.)"] = {
+["Случайное героическое подземелье (1-й сезон The War Within)"] = {
 ["Show"] = "saved",
-["Expansion"] = 11,
-["WorldBoss"] = 9014,
-["RecLevel"] = 90,
-["Raid"] = true,
+["Expansion"] = 10,
+["LFDID"] = 2723,
+["Raid"] = false,
+["Random"] = true,
+["RecLevel"] = 80,
 },
 ["Глубины Черной горы"] = {
 ["LFDID"] = 2754,
@@ -19501,13 +20316,12 @@ false,
 ["RecLevel"] = 10,
 ["Show"] = "saved",
 },
-["Случайное героическое подземелье (2-й сезон Midnight)"] = {
-["LFDID"] = 3226,
-["Expansion"] = 11,
+["Камнеельник"] = {
 ["Show"] = "saved",
+["Expansion"] = 11,
+["WorldBoss"] = 2782,
 ["RecLevel"] = 90,
-["Random"] = true,
-["Raid"] = false,
+["Raid"] = true,
 },
 ["Время Сумерек"] = {
 ["LFDID"] = 3130,
@@ -19523,13 +20337,12 @@ false,
 ["RecLevel"] = 50,
 ["Raid"] = true,
 },
-["Случайное подземелье Battle For Azeroth (героич.)"] = {
+["Гоблионе"] = {
 ["Show"] = "saved",
-["Expansion"] = 7,
-["LFDID"] = 1671,
-["Raid"] = false,
-["Random"] = true,
-["RecLevel"] = 50,
+["Expansion"] = 10,
+["WorldBoss"] = 2683,
+["RecLevel"] = 80,
+["Raid"] = true,
 },
 ["Зул'Фаррак"] = {
 ["LFDID"] = 2640,
@@ -19545,12 +20358,12 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Гнездовье (версия из задания)"] = {
-["LFDID"] = 2657,
-["Expansion"] = 10,
-["Raid"] = false,
-["RecLevel"] = 70,
+["\"Валинор\""] = {
 ["Show"] = "saved",
+["Expansion"] = 8,
+["WorldBoss"] = 2430,
+["RecLevel"] = 60,
+["Raid"] = true,
 },
 ["Слепящая долина"] = {
 ["Show"] = "saved",
@@ -19559,19 +20372,19 @@ false,
 ["RecLevel"] = 1,
 ["LFDID"] = 3232,
 },
-["Камнеельник"] = {
-["Show"] = "saved",
-["Expansion"] = 11,
-["WorldBoss"] = 2782,
-["RecLevel"] = 90,
-["Raid"] = true,
-},
-["Берлога Налоракка"] = {
-["LFDID"] = 3235,
-["Expansion"] = 11,
+["Гробница королей"] = {
+["LFDID"] = 3230,
+["Expansion"] = 7,
 ["RecLevel"] = 1,
 ["Raid"] = false,
 ["Show"] = "saved",
+},
+["Мор'гет Мучитель проклятых"] = {
+["Show"] = "saved",
+["Expansion"] = 8,
+["WorldBoss"] = 9012,
+["RecLevel"] = 60,
+["Raid"] = true,
 },
 ["Амирдрассил, Надежда Сна"] = {
 ["LFDID"] = 2504,
@@ -19580,20 +20393,20 @@ false,
 ["Raid"] = true,
 ["Show"] = "saved",
 },
-["Повелитель Холода Ахун"] = {
-["LFDID"] = 286,
+["Огненная Пропасть"] = {
+["LFDID"] = 4,
 ["Expansion"] = 0,
-["RecLevel"] = 1,
 ["Raid"] = false,
-["Holiday"] = true,
+["RecLevel"] = 10,
 ["Show"] = "saved",
 },
-["Госпожа Фолнуна"] = {
+["Случайное подземелье Burning Crusade (героич.)"] = {
 ["Show"] = "saved",
-["Expansion"] = 6,
-["WorldBoss"] = 2010,
-["RecLevel"] = 45,
-["Raid"] = true,
+["Expansion"] = 1,
+["LFDID"] = 260,
+["Raid"] = false,
+["Random"] = true,
+["RecLevel"] = 10,
 },
 ["Тренировочная площадка \"Битва за Гилнеас\""] = {
 ["LFDID"] = 3207,
@@ -19609,12 +20422,13 @@ false,
 ["Raid"] = false,
 ["Show"] = "saved",
 },
-["Сердце Страха"] = {
-["LFDID"] = 534,
-["Expansion"] = 4,
-["RecLevel"] = 35,
-["Raid"] = true,
+["Случайное героическое подземелье (2-й сезон Midnight)"] = {
+["LFDID"] = 3226,
+["Expansion"] = 11,
 ["Show"] = "saved",
+["RecLevel"] = 90,
+["Random"] = true,
+["Raid"] = false,
 },
 ["Случайное героическое подземелье (1-й сезон Midnight)"] = {
 ["Show"] = "saved",
@@ -19624,13 +20438,14 @@ false,
 ["Random"] = true,
 ["RecLevel"] = 90,
 },
-["Случайное подземелье Shadowlands (героич.)"] = {
+["Случайное подземелье, путеш. во времени (Legion)"] = {
 ["Show"] = "saved",
-["Expansion"] = 8,
-["LFDID"] = 2087,
+["Expansion"] = 6,
+["LFDID"] = 2274,
+["Holiday"] = true,
 ["Raid"] = false,
 ["Random"] = true,
-["RecLevel"] = 60,
+["RecLevel"] = 10,
 },
 ["Огненные Недра"] = {
 ["LFDID"] = 48,
@@ -19660,11 +20475,11 @@ false,
 ["RecLevel"] = 70,
 ["Raid"] = true,
 },
-["Расселина Темного Пламени"] = {
-["LFDID"] = 2809,
+["Гнездовье (версия из задания)"] = {
+["LFDID"] = 2657,
 ["Expansion"] = 10,
-["RecLevel"] = 1,
 ["Raid"] = false,
+["RecLevel"] = 70,
 ["Show"] = "saved",
 },
 ["Наксрамас"] = {
@@ -19682,16 +20497,16 @@ false,
 ["Show"] = "saved",
 },
 },
-["histGeneration"] = 1564,
+["histGeneration"] = 1635,
 ["Warfront"] = {
 {
 ["contributing"] = false,
-["restTime"] = 1799004429,
+["restTime"] = 0,
 ["captureSide"] = "Alliance",
 },
 {
 ["contributing"] = false,
-["restTime"] = 1798999379,
+["restTime"] = 0,
 ["captureSide"] = "Horde",
 },
 },
@@ -19704,15 +20519,15 @@ false,
 ["Currency3377"] = false,
 ["Emissary6"] = false,
 ["TrackBonus"] = true,
-["Currency3264"] = false,
+["Currency3056"] = false,
 ["Currency3319"] = false,
 ["Currency3261"] = false,
 ["Currency3008"] = false,
 ["Currency3260"] = false,
 ["Currency3363"] = false,
 ["HistoryText"] = false,
-["NewFirst"] = true,
-["posx"] = 748.2958984375,
+["ShowCategories"] = false,
+["posx"] = 1032.295776367188,
 ["Currency3141"] = false,
 ["Currency3258"] = false,
 ["Currency3278"] = false,
@@ -19720,9 +20535,9 @@ false,
 ["Currency3392"] = false,
 ["Currency3509"] = true,
 ["Currency2588"] = true,
-["Currency3356"] = false,
-["AugmentBonus"] = true,
-["Currency3376"] = false,
+["TimewornMythicKey"] = false,
+["Currency3256"] = false,
+["RowHighlight"] = 0.1,
 ["Scale"] = 1,
 ["TrackParagon"] = false,
 ["TrackDeserter"] = false,
@@ -19735,61 +20550,61 @@ false,
 ["CategorySpaces"] = false,
 ["Currency3378"] = true,
 ["Currency3212"] = true,
-["AbbreviateKeystone"] = true,
+["ShowExpired"] = false,
 ["Currency3259"] = false,
 ["Currency3379"] = false,
 ["Currency3310"] = false,
-["MythicKey"] = true,
-["Currency3393"] = false,
-["TimewornMythicKey"] = false,
+["ConnectedRealms"] = "group",
+["Warfront2"] = false,
+["Currency3508"] = true,
 ["DebugMode"] = false,
 ["ReverseInstances"] = false,
-["Currency3290"] = false,
+["Currency3376"] = false,
 ["CurrencyMax"] = false,
 ["ServerOnly"] = false,
 ["CombineWorldBosses"] = false,
 ["Currency3443"] = true,
 ["Currency3446"] = true,
 ["Currency3286"] = false,
-["ShowCategories"] = false,
+["Currency3400"] = false,
 ["ReportResets"] = false,
 ["Currency3265"] = false,
 ["Currency3448"] = true,
 ["Currency515"] = true,
-["Currency3508"] = true,
+["Currency3356"] = false,
 ["CategorySort"] = "EXPANSION",
 ["ShowSoloCategory"] = false,
 ["ShowServer"] = false,
-["Currency3056"] = false,
-["Currency3442"] = true,
-["Currency3269"] = false,
+["NumberFormat"] = true,
+["Warfront1"] = false,
+["EmissaryShowCompleted"] = false,
 ["RaidsFirst"] = true,
-["posy"] = 357.0701293945313,
+["posy"] = 503.0701293945313,
 ["Currency3284"] = false,
 ["CombineCalling"] = false,
 ["Currency3266"] = false,
+["AugmentBonus"] = true,
+["ServerSort"] = true,
 ["MythicKeyBest"] = true,
-["Warfront2"] = false,
-["SelfAlways"] = false,
 ["CurrencyEarned"] = true,
 ["Currency3341"] = false,
 ["Currency3263"] = false,
 ["CurrencyValueColor"] = true,
-["Currency3400"] = false,
-["Currency3288"] = false,
-["ConnectedRealms"] = "group",
-["Currency3256"] = false,
+["NewFirst"] = true,
+["Currency3262"] = false,
+["MythicKey"] = true,
+["EmissaryFullName"] = false,
 ["ShowHints"] = true,
 ["LimitWarn"] = true,
 ["Calling"] = false,
 ["Currency3149"] = false,
-["RowHighlight"] = 0.1,
-["ServerSort"] = true,
+["Currency3290"] = false,
+["Currency3393"] = false,
 ["Currency3405"] = false,
 ["ShowHoliday"] = false,
 ["Currency3257"] = false,
-["Warfront1"] = false,
-["EmissaryShowCompleted"] = false,
+["Currency3442"] = true,
+["Currency3269"] = false,
 ["TrackLFG"] = false,
 ["KeystoneReportTarget"] = "EXPORT",
 ["CallingShowCompleted"] = false,
@@ -19797,19 +20612,19 @@ false,
 ["Currency2815"] = false,
 ["Currency3345"] = true,
 ["Currency3444"] = true,
-["EmissaryFullName"] = false,
-["Currency3262"] = false,
-["Emissary7"] = false,
-["TrackWeeklyQuests"] = false,
-["Currency3343"] = false,
-["NumberFormat"] = true,
-["FitToScreen"] = true,
-["Currency3445"] = true,
-["ShowExpired"] = false,
+["Currency3288"] = false,
 ["Currency3028"] = false,
+["Emissary7"] = false,
+["SelfAlways"] = false,
+["Currency3343"] = false,
+["AbbreviateKeystone"] = true,
+["FitToScreen"] = true,
+["Currency3264"] = false,
+["Currency3445"] = true,
+["SelfFirst"] = true,
 ["Currency3385"] = false,
 ["TrackPlayed"] = false,
-["SelfFirst"] = true,
+["TrackWeeklyQuests"] = false,
 ["TrackSkills"] = false,
 ["Currency3347"] = true,
 ["Currency3316"] = false,
@@ -19873,8 +20688,8 @@ false,
 0,
 0,
 },
+["R8Text"] = "KILLED/TOTALM",
 ["R7Indicator"] = "BLANK",
-["R2Text"] = "KILLED/TOTAL",
 ["R8Indicator"] = "BLANK",
 ["R0Text"] = "KILLED/TOTAL",
 ["R0Color"] = {
@@ -19882,12 +20697,8 @@ false,
 0.6,
 0,
 },
+["R6Text"] = "KILLED/TOTAL",
 ["R1Indicator"] = "BLANK",
-["R2Color"] = {
-0.6,
-0,
-0,
-},
 ["R3Indicator"] = "BLANK",
 ["R7ClassColor"] = true,
 ["R5Indicator"] = "BLANK",
@@ -19901,13 +20712,17 @@ false,
 ["R3ClassColor"] = true,
 ["R3Text"] = "KILLED/TOTALH",
 ["R5ClassColor"] = true,
-["R6Text"] = "KILLED/TOTAL",
+["R2Color"] = {
+0.6,
+0,
+0,
+},
 ["D3Color"] = {
 1,
 0,
 0,
 },
-["R8Text"] = "KILLED/TOTALM",
+["R2Text"] = "KILLED/TOTAL",
 ["D2Text"] = "KILLED/TOTALH",
 ["D3Text"] = "KILLED/TOTALM",
 ["R2Indicator"] = "BLANK",
@@ -19915,19 +20730,24 @@ false,
 ["R0ClassColor"] = true,
 },
 ["History"] = {
+["Бимладен - Ревущий фьорд:Закоулок душегубов:party:1:1635"] = {
+["last"] = 1798670332,
+["create"] = 1798665999,
+["desc"] = "Бимладен: Закоулок душегубов - Обычный",
+},
 },
 ["DBVersion"] = 12,
 ["QuestDB"] = {
 ["Daily"] = {
 [54137] = -1,
 [92012] = -1,
-[95290] = 2405,
+[53701] = -1,
 [61075] = -1,
 [60762] = -1,
 [61079] = -1,
 [60646] = -1,
 [92013] = -1,
-[61765] = -1,
+[95290] = 2405,
 [91966] = -1,
 [90962] = -1,
 [51982] = -1,
@@ -19935,23 +20755,23 @@ false,
 [91982] = -1,
 [53939] = -1,
 [54132] = -1,
-[91998] = -1,
+[54134] = -1,
 [58168] = -1,
 [54138] = -1,
 [92010] = -1,
-[53701] = -1,
+[61765] = -1,
 [62214] = -1,
 [53711] = -1,
 [61088] = -1,
 [60775] = -1,
 [53885] = -1,
 [95304] = 2405,
-[54134] = -1,
+[63206] = -1,
 [62234] = -1,
 [58167] = -1,
 [61104] = -1,
 [91970] = -1,
-[63206] = -1,
+[91998] = -1,
 [58151] = -1,
 [61103] = -1,
 [58155] = -1,
@@ -19975,95 +20795,96 @@ false,
 [66937] = -1,
 [62452] = -1,
 [72175] = -1,
-[93612] = -1,
+[93013] = -1,
 [82491] = -1,
-[60242] = -1,
+[82510] = -1,
 [89294] = -1,
 [66363] = -1,
 [52951] = -1,
 [48911] = -1,
-[52952] = -1,
-[81649] = -1,
-[78915] = -1,
+[59019] = -1,
+[48912] = -1,
+[66938] = -1,
+[82492] = -1,
 [93766] = -1,
-[95842] = -1,
-[70616] = -1,
-[93605] = -1,
+[60249] = -1,
+[83531] = -1,
 [66364] = -1,
+[79226] = -1,
 [76169] = -1,
-[70539] = -1,
-[91052] = -1,
-[82507] = -1,
+[78427] = -1,
+[93607] = -1,
+[93758] = 2393,
 [92649] = -1,
 [75307] = -1,
 [82493] = -1,
 [93767] = -1,
 [95843] = -1,
-[93758] = 2393,
 [40173] = -1,
 [93600] = -1,
-[57008] = -1,
 [62449] = -1,
-[32640] = -1,
+[57008] = -1,
+[91237] = 2444,
+[66940] = -1,
 [85879] = -1,
 [56050] = -1,
 [70613] = -1,
 [78821] = -1,
-[92650] = -1,
+[92139] = -1,
 [75308] = -1,
 [82494] = -1,
 [76394] = -1,
-[91245] = 2413,
-[91237] = 2444,
+[60250] = -1,
 [81632] = -1,
 [83229] = -1,
 [79173] = -1,
 [66941] = -1,
 [70582] = -1,
 [70614] = -1,
-[75309] = -1,
+[60244] = -1,
+[70199] = -1,
 [82495] = -1,
 [93769] = -1,
 [80004] = -1,
-[60243] = -1,
-[76733] = -1,
-[93424] = -1,
-[86775] = -1,
+[59017] = -1,
+[83532] = -1,
+[96995] = -1,
 [52953] = -1,
 [83358] = -1,
-[70615] = -1,
+[93610] = -1,
 [70200] = -1,
 [82496] = -1,
 [60251] = -1,
 [57728] = -1,
+[83363] = -1,
 [70935] = -1,
-[66952] = -1,
 [66943] = -1,
 [83359] = -1,
 [93611] = -1,
-[70201] = -1,
-[82497] = -1,
-["expires"] = 1798603199,
 [78656] = -1,
+[70201] = -1,
+[70233] = -1,
+["expires"] = 1799207999,
+[81649] = -1,
 [91855] = -1,
-[83531] = -1,
 [32641] = -1,
-[89492] = -1,
+[83360] = -1,
 [70617] = -1,
+[93608] = -1,
 [91121] = 2405,
-[40786] = -1,
-[70234] = -1,
+[70202] = -1,
+[82498] = -1,
 [56148] = -1,
 [60252] = -1,
 [84127] = -1,
-[93752] = -1,
+[84129] = -1,
 [72438] = -1,
-[52954] = -1,
-[76122] = -1,
+[78915] = -1,
 [66945] = -1,
 [87417] = -1,
-[70586] = -1,
-[93613] = -1,
+[56308] = -1,
+[70618] = -1,
+[91245] = 2413,
 [82946] = -1,
 [55350] = -1,
 [82499] = -1,
@@ -20072,8 +20893,7 @@ false,
 [84128] = -1,
 [72407] = -1,
 [82659] = -1,
-[93610] = -1,
-[82509] = -1,
+[66891] = -1,
 [82787] = -1,
 [75665] = -1,
 [70587] = -1,
@@ -20085,22 +20905,22 @@ false,
 [60253] = -1,
 [81574] = -1,
 [89293] = -1,
+[70586] = -1,
 [93423] = -1,
-[83363] = -1,
-[82778] = -1,
+[86775] = -1,
 [59018] = -1,
 [87419] = -1,
-[82852] = -1,
+[62441] = -1,
 [70620] = -1,
 [82501] = -1,
 [84130] = -1,
-[94446] = 2393,
-[53435] = -1,
+[93424] = -1,
+[66884] = -1,
+[70203] = -1,
 [52956] = -1,
 [70557] = -1,
-[70589] = -1,
+[83364] = -1,
 [91093] = -1,
-[70235] = -1,
 [82502] = -1,
 [77935] = -1,
 [60254] = -1,
@@ -20108,15 +20928,15 @@ false,
 [72410] = -1,
 [93425] = -1,
 [66949] = -1,
-[83333] = -1,
+[70558] = -1,
 [83365] = -1,
 [72155] = -1,
 [78319] = -1,
-[70750] = -1,
+[82503] = -1,
 [84132] = -1,
 [93426] = -1,
 [53436] = -1,
-[52957] = -1,
+[66950] = -1,
 [87422] = -1,
 [83366] = -1,
 [72156] = -1,
@@ -20125,25 +20945,26 @@ false,
 [91255] = 2395,
 [84133] = -1,
 [94385] = -1,
+[95024] = 2512,
 [66951] = -1,
-[70560] = -1,
+[87423] = -1,
 [70592] = -1,
 [72157] = -1,
 [52782] = -1,
 [75351] = -1,
 [91256] = 2395,
 [94386] = -1,
-[66938] = -1,
+[60242] = -1,
 [83240] = -1,
 [79216] = -1,
 [70561] = -1,
 [70593] = -1,
 [72158] = -1,
 [75288] = -1,
-[82506] = -1,
-[91225] = 2437,
+[70753] = -1,
+[62284] = -1,
 [60256] = -1,
-[66953] = -1,
+[70530] = -1,
 [70562] = -1,
 [70594] = -1,
 [72159] = -1,
@@ -20155,120 +20976,120 @@ false,
 [55498] = -1,
 [70531] = -1,
 [70563] = -1,
-[89502] = -1,
+[70595] = -1,
 [79346] = -1,
 [70723] = -1,
-[82508] = -1,
+[83530] = -1,
 [62285] = -1,
 [60257] = -1,
 [93910] = -1,
-[66891] = -1,
+[76600] = -1,
 [70532] = -1,
 [70564] = -1,
 [62445] = -1,
 [33334] = -1,
 [93751] = -1,
 [91228] = 2395,
-[66940] = -1,
+[93605] = -1,
 [93911] = 2393,
 [55499] = -1,
 [70533] = -1,
 [70565] = -1,
-[70618] = -1,
+[70616] = -1,
 [82414] = -1,
-[96995] = -1,
-[70233] = -1,
-[56649] = -1,
+[70235] = -1,
+[76122] = -1,
+[93752] = -1,
 [62286] = -1,
 [91261] = 2413,
 [80562] = -1,
-[83360] = -1,
+[75309] = -1,
 [93912] = 2393,
-[45563] = -1,
-[60255] = -1,
+[70589] = -1,
+[93613] = -1,
 [93497] = -1,
 [48910] = -1,
-[70530] = -1,
+[70559] = -1,
 [93593] = -1,
-[76600] = -1,
+[82507] = -1,
 [64522] = -1,
-[60249] = -1,
+[80671] = -1,
 [82511] = -1,
 [91230] = 2395,
 [91262] = 2395,
-[70203] = -1,
+[52944] = -1,
 [56969] = -1,
 [93913] = 2393,
 [91390] = -1,
 [79158] = -1,
-[48912] = -1,
+[84776] = -1,
 [70567] = -1,
-[70202] = -1,
-[92139] = -1,
-[82512] = -1,
-[62287] = -1,
-[66884] = -1,
-[93013] = -1,
-[62284] = -1,
-[82504] = -1,
+[66942] = -1,
+[82778] = -1,
+[56650] = -1,
+[60243] = -1,
+[70750] = -1,
+[52954] = -1,
+[52957] = -1,
+[82506] = -1,
 [94457] = -1,
-[70754] = -1,
+[70615] = -1,
 [70568] = -1,
 [93595] = -1,
 [93627] = -1,
-[66942] = -1,
+[89492] = -1,
 [82449] = -1,
 [72428] = -1,
 [93755] = -1,
-[56650] = -1,
-[83364] = -1,
 [64710] = -1,
+[91052] = -1,
+[83362] = -1,
 [88805] = -1,
-[47148] = -1,
-[52958] = -1,
-[93244] = -1,
-[66944] = -1,
+[56648] = -1,
+[56649] = -1,
+[82497] = -1,
+[83333] = -1,
 [70569] = -1,
-[92063] = -1,
+[76733] = -1,
 [93628] = -1,
-[82492] = -1,
-[82505] = -1,
+[94446] = 2393,
+[93753] = -1,
 [82482] = -1,
 [93756] = -1,
 [91233] = 2413,
-[70752] = -1,
+[78933] = -1,
 [93852] = -1,
-[70199] = -1,
-[59017] = -1,
+[93244] = -1,
+[72427] = -1,
 [82706] = -1,
 [66897] = -1,
-[83530] = -1,
-[83532] = -1,
+[40168] = -1,
+[82504] = -1,
 [83345] = -1,
 [82355] = -1,
-[66950] = -1,
-[91796] = -1,
+[66953] = -1,
+[70560] = -1,
 [82483] = -1,
 [93757] = -1,
 [89222] = -1,
-[56308] = -1,
+[82508] = -1,
 [86731] = -1,
 [93438] = -1,
 [80184] = -1,
-[80671] = -1,
-[79226] = -1,
+[47148] = -1,
+[85869] = -1,
 [70571] = -1,
 [93598] = 2393,
-[70753] = -1,
+[53435] = -1,
 [91107] = 2413,
 [82452] = -1,
 [72423] = -1,
 [82516] = -1,
 [60245] = -1,
 [89223] = -1,
-[87423] = -1,
-[84129] = -1,
-[60244] = -1,
+[80672] = -1,
+[92650] = -1,
+[40786] = -1,
 [80185] = -1,
 [70540] = -1,
 [83347] = -1,
@@ -20291,67 +21112,67 @@ false,
 [85488] = -1,
 [91236] = 2405,
 [82486] = -1,
-[72427] = -1,
+[91796] = -1,
 [60246] = -1,
-[85869] = -1,
-[70558] = -1,
+[70539] = -1,
+[62287] = -1,
 [80187] = -1,
 [83285] = -1,
-[78427] = -1,
+[89502] = -1,
 [62450] = -1,
-[56648] = -1,
+[62288] = -1,
 [93754] = -1,
 [75301] = -1,
 [82487] = -1,
-[93614] = -1,
+[70752] = -1,
 [91238] = 2437,
-[62288] = -1,
-[82503] = -1,
+[82509] = -1,
+[92063] = -1,
 [93889] = -1,
 [82679] = -1,
 [80188] = -1,
 [52949] = -1,
-[83362] = -1,
+[52958] = -1,
 [89514] = -1,
 [72172] = -1,
-[78933] = -1,
+[93614] = -1,
 [82488] = -1,
 [55121] = -1,
 [60247] = -1,
-[60250] = -1,
-[59019] = -1,
+[82505] = -1,
+[82512] = -1,
 [93890] = -1,
-[80672] = -1,
+[95842] = -1,
 [80189] = -1,
 [66935] = -1,
-[93753] = -1,
-[84776] = -1,
-[40168] = -1,
-[72173] = -1,
+[70754] = -1,
 [87424] = -1,
-[70559] = -1,
+[60255] = -1,
+[72173] = -1,
+[66952] = -1,
+[45563] = -1,
 [82489] = -1,
-[62441] = -1,
-[82510] = -1,
-[93607] = -1,
+[93612] = -1,
+[82852] = -1,
+[70234] = -1,
 [93891] = -1,
-[52944] = -1,
+[32640] = -1,
 [81691] = -1,
 [95520] = -1,
 [52950] = -1,
 [70545] = -1,
-[70595] = -1,
+[91225] = 2437,
 [56064] = -1,
 [85460] = -1,
-[72686] = -1,
+[66944] = -1,
 [75304] = -1,
 [82490] = -1,
 [60248] = -1,
 [76997] = -1,
 [93892] = -1,
-[82498] = -1,
+[52952] = -1,
 [80670] = -1,
-[93608] = -1,
+[72686] = -1,
 },
 ["AccountWeekly"] = {
 [80592] = -1,
@@ -20364,7 +21185,7 @@ false,
 [45539] = -1,
 [89268] = -1,
 [72528] = -1,
-["expires"] = 1798603199,
+["expires"] = 1799207999,
 [84370] = -1,
 [54186] = -1,
 [56492] = -1,
@@ -20446,13 +21267,13 @@ false,
 ["df-trial-of-elements"] = false,
 ["df-services-requested"] = false,
 ["delvers-bounty"] = false,
+["bfa-nzoth-assault"] = false,
 ["tww-s3-weekly-cache"] = false,
-["tww-the-call-of-the-worldsoul"] = false,
 ["tww-reduce-reuse-resell"] = false,
 ["df-secured-shipment"] = false,
 ["df-community-feast"] = false,
 ["df-dreamsurge"] = false,
-["bfa-nzoth-assault"] = false,
+["tww-the-call-of-the-worldsoul"] = false,
 ["df-grand-hunt"] = false,
 ["df-researchers-under-fire"] = false,
 ["df-the-superbloom"] = false,
@@ -20543,13 +21364,13 @@ false,
 ["df-trial-of-elements"] = 50,
 ["df-services-requested"] = 50,
 ["delvers-bounty"] = 50,
+["bfa-nzoth-assault"] = 50,
 ["tww-s3-weekly-cache"] = 50,
-["tww-the-call-of-the-worldsoul"] = 50,
 ["tww-reduce-reuse-resell"] = 50,
 ["df-secured-shipment"] = 50,
 ["df-community-feast"] = 50,
 ["df-dreamsurge"] = 50,
-["bfa-nzoth-assault"] = 50,
+["tww-the-call-of-the-worldsoul"] = 50,
 ["df-grand-hunt"] = 50,
 ["df-researchers-under-fire"] = 50,
 ["df-the-superbloom"] = 50,
@@ -20568,7 +21389,7 @@ false,
 ["User"] = {
 },
 },
-["DailyResetTime"] = 1798430399,
+["DailyResetTime"] = 1798689599,
 ["Quests"] = {
 },
 ["RealmMap"] = {
